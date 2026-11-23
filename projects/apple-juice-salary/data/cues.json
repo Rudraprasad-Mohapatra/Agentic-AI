@@ -1,0 +1,45 @@
+{
+ "duration": 21.741,
+ "cues": [
+  {
+   "t": 0.3,
+   "type": "whoosh"
+  },
+  {
+   "t": 4.7,
+   "type": "whoosh"
+  },
+  {
+   "t": 5,
+   "type": "ding"
+  },
+  {
+   "t": 7.2,
+   "type": "alarm"
+  },
+  {
+   "t": 10.6,
+   "type": "sparkle"
+  },
+  {
+   "t": 12.2,
+   "type": "tock"
+  },
+  {
+   "t": 14.3,
+   "type": "whoosh"
+  },
+  {
+   "t": 16.3,
+   "type": "gulp"
+  },
+  {
+   "t": 17.5,
+   "type": "thud"
+  },
+  {
+   "t": 18,
+   "type": "sparkle"
+  }
+ ]
+}

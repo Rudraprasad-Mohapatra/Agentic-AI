@@ -1,0 +1,41 @@
+{
+  "title": "With Your Current Salary What Apple Product Can You Buy? (Desi Edition)",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.40,
+  "outro": 3.44,
+  "gap": 0.85,
+  "music": "bounce",
+  "lines": [
+    {
+      "i": 0,
+      "text": "Bro, with your current salary, which Apple product can you buy?",
+      "voice": "am_michael",
+      "caps": "Bro, with your CURRENT SALARY... | which APPLE product can you buy? 🍎"
+    },
+    {
+      "i": 1,
+      "text": "Hmm... iPhone 16 is one point five lakhs. Let me check my UPI balance.",
+      "voice": "am_puck",
+      "caps": "iPhone 16 is 1.5 LAKHS... | Let me check my UPI balance! 🤔💸"
+    },
+    {
+      "i": 2,
+      "text": "Apple juice!",
+      "voice": "am_puck",
+      "caps": "APPLE JUICE! 🧃✨"
+    },
+    {
+      "i": 3,
+      "text": "...the one litre carton?",
+      "voice": "am_michael",
+      "caps": "...the ONE-LITRE carton? 😐"
+    },
+    {
+      "i": 4,
+      "text": "Ten rupee mini pack. If the canteen bhaiya gives discount.",
+      "voice": "am_puck",
+      "caps": "₹10 mini pack! | If canteen bhaiya gives DISCOUNT! 💀"
+    }
+  ]
+}

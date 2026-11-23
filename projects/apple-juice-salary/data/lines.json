@@ -1,0 +1,42 @@
+{
+ "duration": 21.741,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Bro, with your current salary, which Apple product can you buy?",
+   "start": 0.4,
+   "end": 3.914,
+   "voice": "am_michael"
+  },
+  {
+   "i": 1,
+   "text": "Hmm... iPhone 16 is one point five lakhs. Let me check my UPI balance.",
+   "start": 4.764,
+   "end": 9.812,
+   "voice": "am_puck"
+  },
+  {
+   "i": 2,
+   "text": "Apple juice!",
+   "start": 10.662,
+   "end": 11.42,
+   "voice": "am_puck"
+  },
+  {
+   "i": 3,
+   "text": "...the one litre carton?",
+   "start": 12.27,
+   "end": 13.487,
+   "voice": "am_michael"
+  },
+  {
+   "i": 4,
+   "text": "Ten rupee mini pack. If the canteen bhaiya gives discount.",
+   "start": 14.337,
+   "end": 17.451,
+   "voice": "am_puck"
+  }
+ ]
+}
