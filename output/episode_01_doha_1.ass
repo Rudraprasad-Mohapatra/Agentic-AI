@@ -15,13 +15,33 @@ Style: BottomSub,Nirmala UI,30,&H00FFFFFF,&H00000000,&H000A0E14,&H80000000,0,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.00,0:00:06.61,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\Nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
 Dialogue: 0,0:00:00.00,0:00:06.61,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}हनुमान चालीसा के पहले दोहे का असली और गहरा रहस्य\N{\b0\c&HE0E0E0&}The true meaning and deep mystery of Hanuman Chalisa's 1st Doha
-Dialogue: 0,0:00:06.61,0:00:17.25,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
-Dialogue: 0,0:00:06.61,0:00:17.25,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}पहली पंक्ति: सरोज यानी कमल, और रज यानी चरणों की पावन धूल\N{\b0\c&HE0E0E0&}Line 1: Saroja means Lotus, and Raja means Sacred Dust
-Dialogue: 0,0:00:17.25,0:00:27.39,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
-Dialogue: 0,0:00:17.25,0:00:27.39,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}मुकुरु यानी दर्पण — गुरु चरणों की धूल से मन के दर्पण को स्वच्छ करना\N{\b0\c&HE0E0E0&}Mukuru means Mirror — Cleansing the mind with Guru's dust
-Dialogue: 0,0:00:27.39,0:00:37.60,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
-Dialogue: 0,0:00:27.39,0:00:37.60,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}दूसरी पंक्ति: बरनउँ यानी गुणगान — प्रभु श्री राम का निर्मल चरित्र\N{\b0\c&HE0E0E0&}Line 2: Baranau means Singing Praise — The pure glory of Shri Rama
-Dialogue: 0,0:00:37.60,0:00:48.70,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
-Dialogue: 0,0:00:37.60,0:00:48.70,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}दायकु फल चारि — यह यश हमें चारों फल: धर्म, अर्थ, काम और मोक्ष देता है\N{\b0\c&HE0E0E0&}Dayaku Phala Chari — Bestowing the 4 fruits: Dharma, Artha, Kama, Moksha
-Dialogue: 0,0:00:48.70,0:00:56.15,TopVerse,,0,0,0,,{\c&H37AFD4&}अगला भाग: दोहा २ — बुद्धिहीन तनु जानिके,\Nसुमिरौ पवन-कुमार...
-Dialogue: 0,0:00:48.70,0:00:56.15,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}भाग २: बुद्धिहीन तनु जानिके... देखने के लिए सब्सक्राइब करें\N{\b0\c&HE0E0E0&}Subscribe for Part 2: Doha 2 — Buddhiheen Tanu Janike
+Dialogue: 0,0:00:06.61,0:00:09.41,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:06.61,0:00:09.41,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}पहली पंक्ति: श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\N{\b0\c&HE0E0E0&}Line 1: Shri Guru Charana Saroja Raja, Nija Manu Mukuru Sudhari.
+Dialogue: 0,0:00:09.41,0:00:12.31,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:09.41,0:00:12.31,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}सरोज यानी कमल - गुरु के कमल रूपी कोमल चरण\N{\b0\c&HE0E0E0&}Saroja means Lotus - The sacred lotus feet of the Guru
+Dialogue: 0,0:00:12.31,0:00:14.81,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:12.31,0:00:14.81,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}रज यानी पावन धूलि - अहंकार मिटाने वाली पवित्र रज\N{\b0\c&HE0E0E0&}Raja means Sacred Dust - Divine pollen cleansing the ego
+Dialogue: 0,0:00:14.81,0:00:17.25,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:14.81,0:00:17.25,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}गुरु चरणों की धूलि को माथे पर धारण करना\N{\b0\c&HE0E0E0&}Anointing the forehead with the dust of Guru's feet
+Dialogue: 0,0:00:17.25,0:00:20.05,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:17.25,0:00:20.05,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}मुकुरु यानी दर्पण - हमारा मन एक आईना है\N{\b0\c&HE0E0E0&}Mukuru means Mirror - The mind is a reflective mirror
+Dialogue: 0,0:00:20.05,0:00:23.55,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:20.05,0:00:23.55,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}सुधारि यानी साफ़ करना - पावन धूलि से दर्पण को पोंछना\N{\b0\c&HE0E0E0&}Sudhari means Cleansing - Wiping clean with sacred dust
+Dialogue: 0,0:00:23.55,0:00:27.39,TopVerse,,0,0,0,,{\c&H37AFD4&}श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।
+Dialogue: 0,0:00:23.55,0:00:27.39,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}गुरु कृपा से मन के दर्पण को स्वच्छ करना\N{\b0\c&HE0E0E0&}Cleansing the clouded mind with Guru's divine grace
+Dialogue: 0,0:00:27.39,0:00:30.89,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+Dialogue: 0,0:00:27.39,0:00:30.89,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}दूसरी पंक्ति: बरनउँ यानी गुणगान - प्रभु श्री राम का निर्मल चरित्र\N{\b0\c&HE0E0E0&}Line 2: Baranau means Singing Praise - The pure glory of Shri Rama
+Dialogue: 0,0:00:30.89,0:00:34.09,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+Dialogue: 0,0:00:30.89,0:00:34.09,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}बरनउँ यानी गुणगान - प्रभु के पावन चरित्र का कीर्तन\N{\b0\c&HE0E0E0&}Baranau means Singing Praise - Chanting divine glory
+Dialogue: 0,0:00:34.09,0:00:37.60,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+Dialogue: 0,0:00:34.09,0:00:37.60,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}रघुबर बिमल जसु - प्रभु श्री राम का निर्मल यश\N{\b0\c&HE0E0E0&}Raghubara Bimala Jasu - The pure, untainted glory of Shri Ram
+Dialogue: 0,0:00:37.60,0:00:41.40,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+Dialogue: 0,0:00:37.60,0:00:41.40,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}दायकु फल चारि - जीवन के चारों फल प्रदान करने वाला\N{\b0\c&HE0E0E0&}Dayaku Phala Chari - Bestowing the four fruits of life
+Dialogue: 0,0:00:41.40,0:00:44.90,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+Dialogue: 0,0:00:41.40,0:00:44.90,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}धर्म, अर्थ, काम, और मोक्ष की पूर्ण प्राप्ति\N{\b0\c&HE0E0E0&}Righteousness, Wealth, Purposeful Desire, and Spiritual Liberation
+Dialogue: 0,0:00:44.90,0:00:48.70,TopVerse,,0,0,0,,{\c&H37AFD4&}बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥
+Dialogue: 0,0:00:44.90,0:00:48.70,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}पवित्र स्मरण से जीवन में पूर्णता और शांति\N{\b0\c&HE0E0E0&}Divine remembrance grants inner fulfillment and peace
+Dialogue: 0,0:00:48.70,0:00:52.20,TopVerse,,0,0,0,,{\c&H37AFD4&}अगला भाग: दोहा २ - बुद्धिहीन तनु जानिके,\Nसुमिरौ पवन-कुमार...
+Dialogue: 0,0:00:48.70,0:00:52.20,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}भाग २: बुद्धिहीन तनु जानिके... देखने के लिए सब्सक्राइब करें\N{\b0\c&HE0E0E0&}Subscribe for Part 2: Doha 2 - Buddhiheen Tanu Janike
+Dialogue: 0,0:00:52.20,0:00:56.15,TopVerse,,0,0,0,,{\c&H37AFD4&}अगला भाग: दोहा २ - बुद्धिहीन तनु जानिके,\Nसुमिरौ पवन-कुमार...
+Dialogue: 0,0:00:52.20,0:00:56.15,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}चैनल को सब्सक्राइब करें - जय श्री राम!\N{\b0\c&HE0E0E0&}Subscribe to the channel - Jai Shree Ram!

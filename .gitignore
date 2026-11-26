@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+output/.tmp*
+output/test_start_check/
+.vscode/
