@@ -6,7 +6,7 @@
     "title_english": "Opening Doha 2: Surrender of Human Ego & Prayer for Divine Virtues",
     "doha_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।\nबल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
     "doha_transliteration": "Buddhiheen Tanu Janike, Sumirau Pavana-Kumara.\nBala Budhi Bidya Dehu Mohi, Harahu Kalesa Bikara.",
-    "total_duration_sec": 163.59,
+    "total_duration_sec": 150.99,
     "aspect_ratio": "9:16 (1080x1920 vertical reel, 16:9 widescreen letterbox)",
     "framerate": 30
   },
@@ -14,7 +14,7 @@
     {
       "id": "01a",
       "parent_beat": "01",
-      "duration": 3.82,
+      "duration": 2.0,
       "narration_script": "बुद्धिहीन तनु जानिके (Devotional Recitation)",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "बुद्धिहीन तनु जानिके - अपने सीमित ज्ञान और देह-भाव का बोध",
@@ -28,7 +28,7 @@
     {
       "id": "01b",
       "parent_beat": "01",
-      "duration": 3.82,
+      "duration": 2.0,
       "narration_script": "सुमिरौ (Devotional Recitation)",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "सुमिरौ पवन-कुमार - पवनपुत्र श्री हनुमान का पावन स्मरण",
@@ -42,7 +42,7 @@
     {
       "id": "01c",
       "parent_beat": "01",
-      "duration": 3.81,
+      "duration": 1.96,
       "narration_script": "पवन-कुमार (Devotional Recitation)",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "पवन-कुमार - प्राण-वायु के स्वामी संकटमोचन",
@@ -56,7 +56,7 @@
     {
       "id": "02a",
       "parent_beat": "02",
-      "duration": 4.6,
+      "duration": 4.2,
       "narration_script": "चलिए, इस दोहे को अब बहुत ध्यान से समझते हैं।",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "चलिए, इस दोहे को अब बहुत ध्यान से समझते हैं",
@@ -70,7 +70,7 @@
     {
       "id": "02b",
       "parent_beat": "02",
-      "duration": 4.1,
+      "duration": 4.0,
       "narration_script": "'बुद्धिहीन तनु जानिके'...",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "'बुद्धिहीन तनु जानिके' यानी स्वयं को सीमित समझ वाला मानना",
@@ -84,7 +84,7 @@
     {
       "id": "02c",
       "parent_beat": "02",
-      "duration": 4.1,
+      "duration": 4.0,
       "narration_script": "...यानी तुलसीदास जी कह रहे हैं कि मैं स्वयं को सीमित बुद्धि और समझ वाला मानता हूँ।",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "तुलसीदास जी कहते हैं: मैं सीमित बुद्धि और समझ वाला हूँ",
@@ -154,7 +154,7 @@
     {
       "id": "03a",
       "parent_beat": "03",
-      "duration": 4.35,
+      "duration": 4.0,
       "narration_script": "'सुमिरौं पवन-कुमार' यानी हे पवनपुत्र हनुमान जी...",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "'सुमिरौं पवन-कुमार' - हे पवनपुत्र हनुमान जी",
@@ -168,7 +168,7 @@
     {
       "id": "03b",
       "parent_beat": "03",
-      "duration": 4.35,
+      "duration": 4.0,
       "narration_script": "...मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ।",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ",
@@ -182,7 +182,7 @@
     {
       "id": "03c",
       "parent_beat": "03",
-      "duration": 3.5,
+      "duration": 3.8,
       "narration_script": "अब समझिए, तुलसीदास जी हनुमान जी को क्यों याद कर रहे हैं?",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "तुलसीदास जी हनुमान जी को क्यों याद कर रहे हैं?",
@@ -196,7 +196,7 @@
     {
       "id": "03d",
       "parent_beat": "03",
-      "duration": 2.9,
+      "duration": 3.1,
       "narration_script": "क्योंकि उन्हें अपनी सीमाओं का एहसास है...",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "क्योंकि उन्हें अपनी मानवीय सीमाओं का गहरा एहसास है...",
@@ -210,7 +210,7 @@
     {
       "id": "03e",
       "parent_beat": "03",
-      "duration": 3.35,
+      "duration": 3.4,
       "narration_script": "...और वे जानते हैं कि सही मार्ग पर चलने के लिए...",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "...और वे जानते हैं कि धर्म के सही मार्ग पर चलने के लिए...",
@@ -224,7 +224,7 @@
     {
       "id": "03f",
       "parent_beat": "03",
-      "duration": 3.35,
+      "duration": 3.4,
       "narration_script": "...ईश्वर की कृपा और मार्गदर्शन आवश्यक है।",
       "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
       "subtitle_hindi": "ईश्वर की कृपा और मार्गदर्शन अनिवार्य है",
@@ -238,7 +238,7 @@
     {
       "id": "04a",
       "parent_beat": "04",
-      "duration": 3.69,
+      "duration": 2.1,
       "narration_script": "बल (Devotional Recitation)",
       "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
       "subtitle_hindi": "बल - वज्र के समान अटूट आत्मिक और शारीरिक शक्ति",
@@ -252,7 +252,7 @@
     {
       "id": "04b",
       "parent_beat": "04",
-      "duration": 3.69,
+      "duration": 2.1,
       "narration_script": "बुधि (Devotional Recitation)",
       "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
       "subtitle_hindi": "बुद्धि - सत्य और असत्य का भेद करने वाला विवेक",
@@ -266,7 +266,7 @@
     {
       "id": "04c",
       "parent_beat": "04",
-      "duration": 3.69,
+      "duration": 2.1,
       "narration_script": "बिद्या देहु मोहि (Devotional Recitation)",
       "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
       "subtitle_hindi": "विद्या - आत्मज्ञान और अज्ञानता का नाश करने वाला बोध",
@@ -280,7 +280,7 @@
     {
       "id": "04d",
       "parent_beat": "04",
-      "duration": 3.68,
+      "duration": 2.04,
       "narration_script": "हरहु कलेस बिकार (Devotional Recitation)",
       "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
       "subtitle_hindi": "हरहु कलेस बिकार - मन के समस्त दुःख और विकारों का नाश",

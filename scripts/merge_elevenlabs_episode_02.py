@@ -34,8 +34,8 @@ OUTPUT_DIR = BASE_DIR / "output"
 STORYBOARD_FILE = BASE_DIR / "episode_02_doha_2_hariharan.json"
 
 AI_DIR = AUDIO_DIR / "ai_doha_recitation"
-AI_L1_WAV = AI_DIR / "ai_doha2_line1.wav"
-AI_L2_WAV = AI_DIR / "ai_doha2_line2.wav"
+AI_L1_WAV = AI_DIR / "tight_doha2_line1.wav" if (AI_DIR / "tight_doha2_line1.wav").exists() else AI_DIR / "ai_doha2_line1.wav"
+AI_L2_WAV = AI_DIR / "tight_doha2_line2.wav" if (AI_DIR / "tight_doha2_line2.wav").exists() else AI_DIR / "ai_doha2_line2.wav"
 MASTER_VOICEOVER = AUDIO_DIR / "voiceover_episode_02_hariharan.mp3"
 BGM_FILE = AUDIO_DIR / "tanpura_flute_bgm.mp3"
 
@@ -111,25 +111,25 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-i", str(src_l1), "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h1_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     subprocess.run(["ffmpeg", "-y", "-i", str(src_l2), "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h2_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # 3. Post-Process Vocal Slices with Audio Pauses & Acoustic Buffers
-    # Segment 2: Part 1 Narration (with 0.8s lead acoustic breath + 0.6s tail breath)
+    # 3. Post-Process Vocal Slices with Audio Pauses & Acoustic Buffers (Zero Dead Air)
+    # Segment 2: Part 1 Narration (0.3s lead breath + 0.4s tail breath = 49.20s total)
     p1_master = tmp_dir / "02_part1_master.mp3"
     subprocess.run([
         "ffmpeg", "-y", "-i", str(raw_p1),
-        "-af", "adelay=800|800,apad=pad_dur=0.60",
+        "-af", "adelay=300|300,apad=pad_dur=0.40",
         "-ar", "44100", "-ac", "2", "-b:a", "192k", str(p1_master)
     ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # Segment 4: Part 2 Narration (with 0.8s lead acoustic breath + 1.30s Spiritual Reverence Pause!)
+    # Segment 4: Part 2 Narration (0.3s lead breath + 1.80s Reverence Pause = 78.60s total)
     # User Request: "during the ending of 2nd doha explanation & asking to follow & subscribe small pause should be their"
     p2_master = tmp_dir / "04_part2_master.mp3"
     subprocess.run([
         "ffmpeg", "-y", "-i", str(raw_p2),
-        "-af", "adelay=800|800,apad=pad_dur=1.30",
+        "-af", "adelay=300|300,apad=pad_dur=1.80",
         "-ar", "44100", "-ac", "2", "-b:a", "192k", str(p2_master)
     ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # Segment 5: Call to Action (Share & Subscribe) with 0.5s pause before final chant
+    # Segment 5: Call to Action (Share & Subscribe) (0.50s pause)
     cta_master = tmp_dir / "05_cta_master.mp3"
     subprocess.run([
         "ffmpeg", "-y", "-i", str(raw_cta),
@@ -137,11 +137,11 @@ def main():
         "-ar", "44100", "-ac", "2", "-b:a", "192k", str(cta_master)
     ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # Segment 6: Final "Jai Shree Ram!" with 1.0s outro decay buffer
+    # Segment 6: Final "Jai Shree Ram!" with 1.028s outro decay buffer
     outro_master = tmp_dir / "06_outro_master.mp3"
     subprocess.run([
         "ffmpeg", "-y", "-i", str(raw_outro),
-        "-af", "apad=pad_dur=1.00",
+        "-af", "apad=pad_dur=1.028",
         "-ar", "44100", "-ac", "2", "-b:a", "192k", str(outro_master)
     ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 

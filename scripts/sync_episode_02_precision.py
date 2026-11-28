@@ -15,11 +15,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SB_PATH = BASE_DIR / "episode_02_doha_2_hariharan.json"
 
 ALL_SHOTS = [
-    # Beat 01: Sacred Doha Line 1 Recitation (0.00s - 11.45s)
+    # Beat 01: Sacred Doha Line 1 Recitation (0.00s - 5.96s)
     {
         "id": "01a",
         "parent_beat": "01",
-        "duration": 3.82,
+        "duration": 2.00,
         "narration_script": "बुद्धिहीन तनु जानिके (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "बुद्धिहीन तनु जानिके - अपने सीमित ज्ञान और देह-भाव का बोध",
@@ -33,7 +33,7 @@ ALL_SHOTS = [
     {
         "id": "01b",
         "parent_beat": "01",
-        "duration": 3.82,
+        "duration": 2.00,
         "narration_script": "सुमिरौ (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "सुमिरौ पवन-कुमार - पवनपुत्र श्री हनुमान का पावन स्मरण",
@@ -47,7 +47,7 @@ ALL_SHOTS = [
     {
         "id": "01c",
         "parent_beat": "01",
-        "duration": 3.81,
+        "duration": 1.96,
         "narration_script": "पवन-कुमार (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "पवन-कुमार - प्राण-वायु के स्वामी संकटमोचन",
@@ -59,11 +59,11 @@ ALL_SHOTS = [
         "file": "ep2_01c_pavan_putra_celestial_wind_vortex.mp4"
     },
 
-    # Beat 02 & 03: Part 1 Narration (Line 1 Teaching, 11.45s - 61.35s = 49.90s)
+    # Beat 02 & 03: Part 1 Narration (Line 1 Teaching, 5.96s - 55.16s = 49.20s)
     {
         "id": "02a",
         "parent_beat": "02",
-        "duration": 4.60,
+        "duration": 4.20,
         "narration_script": "चलिए, इस दोहे को अब बहुत ध्यान से समझते हैं।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "चलिए, इस दोहे को अब बहुत ध्यान से समझते हैं",
@@ -77,7 +77,7 @@ ALL_SHOTS = [
     {
         "id": "02b",
         "parent_beat": "02",
-        "duration": 4.10,
+        "duration": 4.00,
         "narration_script": "'बुद्धिहीन तनु जानिके'...",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "'बुद्धिहीन तनु जानिके' यानी स्वयं को सीमित समझ वाला मानना",
@@ -91,7 +91,7 @@ ALL_SHOTS = [
     {
         "id": "02c",
         "parent_beat": "02",
-        "duration": 4.10,
+        "duration": 4.00,
         "narration_script": "...यानी तुलसीदास जी कह रहे हैं कि मैं स्वयं को सीमित बुद्धि और समझ वाला मानता हूँ।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "तुलसीदास जी कहते हैं: मैं सीमित बुद्धि और समझ वाला हूँ",
@@ -161,7 +161,7 @@ ALL_SHOTS = [
     {
         "id": "03a",
         "parent_beat": "03",
-        "duration": 4.35,
+        "duration": 4.00,
         "narration_script": "'सुमिरौं पवन-कुमार' यानी हे पवनपुत्र हनुमान जी...",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "'सुमिरौं पवन-कुमार' - हे पवनपुत्र हनुमान जी",
@@ -175,7 +175,7 @@ ALL_SHOTS = [
     {
         "id": "03b",
         "parent_beat": "03",
-        "duration": 4.35,
+        "duration": 4.00,
         "narration_script": "...मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ",
@@ -189,7 +189,7 @@ ALL_SHOTS = [
     {
         "id": "03c",
         "parent_beat": "03",
-        "duration": 3.50,
+        "duration": 3.80,
         "narration_script": "अब समझिए, तुलसीदास जी हनुमान जी को क्यों याद कर रहे हैं?",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "तुलसीदास जी हनुमान जी को क्यों याद कर रहे हैं?",
@@ -203,7 +203,7 @@ ALL_SHOTS = [
     {
         "id": "03d",
         "parent_beat": "03",
-        "duration": 2.90,
+        "duration": 3.10,
         "narration_script": "क्योंकि उन्हें अपनी सीमाओं का एहसास है...",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "क्योंकि उन्हें अपनी मानवीय सीमाओं का गहरा एहसास है...",
@@ -217,7 +217,7 @@ ALL_SHOTS = [
     {
         "id": "03e",
         "parent_beat": "03",
-        "duration": 3.35,
+        "duration": 3.40,
         "narration_script": "...और वे जानते हैं कि सही मार्ग पर चलने के लिए...",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "...और वे जानते हैं कि धर्म के सही मार्ग पर चलने के लिए...",
@@ -231,7 +231,7 @@ ALL_SHOTS = [
     {
         "id": "03f",
         "parent_beat": "03",
-        "duration": 3.35,
+        "duration": 3.40,
         "narration_script": "...ईश्वर की कृपा और मार्गदर्शन आवश्यक है।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "ईश्वर की कृपा और मार्गदर्शन अनिवार्य है",
@@ -243,11 +243,11 @@ ALL_SHOTS = [
         "file": "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4"
     },
 
-    # Beat 04: Sacred Doha Line 2 Recitation (61.35s - 76.10s = 14.75s)
+    # Beat 04: Sacred Doha Line 2 Recitation (55.16s - 63.50s = 8.34s)
     {
         "id": "04a",
         "parent_beat": "04",
-        "duration": 3.69,
+        "duration": 2.10,
         "narration_script": "बल (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "बल - वज्र के समान अटूट आत्मिक और शारीरिक शक्ति",
@@ -261,7 +261,7 @@ ALL_SHOTS = [
     {
         "id": "04b",
         "parent_beat": "04",
-        "duration": 3.69,
+        "duration": 2.10,
         "narration_script": "बुधि (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "बुद्धि - सत्य और असत्य का भेद करने वाला विवेक",
@@ -275,7 +275,7 @@ ALL_SHOTS = [
     {
         "id": "04c",
         "parent_beat": "04",
-        "duration": 3.69,
+        "duration": 2.10,
         "narration_script": "बिद्या देहु मोहि (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "विद्या - आत्मज्ञान और अज्ञानता का नाश करने वाला बोध",
@@ -289,7 +289,7 @@ ALL_SHOTS = [
     {
         "id": "04d",
         "parent_beat": "04",
-        "duration": 3.68,
+        "duration": 2.04,
         "narration_script": "हरहु कलेस बिकार (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "हरहु कलेस बिकार - मन के समस्त दुःख और विकारों का नाश",
@@ -301,7 +301,7 @@ ALL_SHOTS = [
         "file": "ep2_04d_yajna_fire_consuming_kalesa.mp4"
     },
 
-    # Beat 05 & 06: Part 2 Narration (Line 2 Teaching & 4 Virtues, 76.10s - 154.70s = 78.60s)
+    # Beat 05 & 06: Part 2 Narration (Line 2 Teaching & 4 Virtues, 63.50s - 142.10s = 78.60s)
     {
         "id": "05a",
         "parent_beat": "05",
