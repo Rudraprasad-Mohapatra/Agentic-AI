@@ -238,14 +238,9 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
         clip_durations.append(req_dur)
         raw_dur = get_clip_duration(raw_clip)
 
-        input_flags = []
         if raw_dur > 0 and raw_dur < req_dur:
             slow_factor = req_dur / raw_dur
-            if slow_factor <= 1.25:
-                setpts_filter = f"setpts={slow_factor:.4f}*PTS,"
-            else:
-                input_flags = ["-stream_loop", "-1"]
-                setpts_filter = ""
+            setpts_filter = f"setpts={slow_factor:.4f}*PTS,"
         else:
             setpts_filter = ""
 
@@ -269,7 +264,6 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
 
         cmd = [
             "ffmpeg", "-y",
-            *input_flags,
             "-i", str(raw_clip),
             "-vf", vf_chain,
             "-t", f"{req_dur:.3f}",
