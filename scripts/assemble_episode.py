@@ -67,14 +67,11 @@ def generate_subtitles(storyboard_data: dict, aspect_ratio: str = "9:16", sb_nam
     shots = storyboard_data.get("shots", [])
 
     is_16x9 = (aspect_ratio == "16:9")
-    is_exp = ("experiment" in sb_name.lower() or "hariharan" in sb_name.lower())
+    aspect_tag = "16x9" if is_16x9 else "9x16"
+    sb_stem = Path(sb_name).stem if sb_name else "episode_01_doha_1"
 
-    if is_exp:
-        srt_file = OUTPUT_DIR / ("episode_01_doha_1_hariharan_experiment_16x9.srt" if is_16x9 else "episode_01_doha_1_hariharan_experiment_9x16.srt")
-        ass_file = OUTPUT_DIR / ("episode_01_doha_1_hariharan_experiment_16x9.ass" if is_16x9 else "episode_01_doha_1_hariharan_experiment_9x16.ass")
-    else:
-        srt_file = OUTPUT_DIR / ("episode_01_doha_1_16x9.srt" if is_16x9 else "episode_01_doha_1.srt")
-        ass_file = OUTPUT_DIR / ("episode_01_doha_1_16x9.ass" if is_16x9 else "episode_01_doha_1.ass")
+    srt_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.srt"
+    ass_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.ass"
 
     # 1. Generate SRT File
     srt_lines = []
@@ -97,7 +94,7 @@ def generate_subtitles(storyboard_data: dict, aspect_ratio: str = "9:16", sb_nam
     # 2. Generate ASS File (16:9 landscape: 1920x1080 | 9:16 vertical: 1080x1920)
     if is_16x9:
         ass_header = r"""[Script Info]
-Title: Hanuman Chalisa Episode 1 Subtitles (16:9 Landscape)
+Title: Hanuman Chalisa Subtitles (16:9 Landscape)
 ScriptType: v4.00+
 WrapStyle: 0
 ScaledBorderAndShadow: yes
@@ -106,15 +103,15 @@ PlayResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: TopVerse,Nirmala UI,32,&H0037AFD4,&H00000000,&H000A0E14,&H80000000,0,0,0,0,100,100,0,0,1,2,1,8,100,100,45,1
-Style: BottomSub,Nirmala UI,28,&H00FFFFFF,&H00000000,&H000A0E14,&H80000000,0,0,0,0,100,100,0,0,1,2,1,2,80,80,55,1
+Style: TopVerse,Nirmala UI,34,&H0037AFD4,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,8,140,140,55,1
+Style: BottomSub,Nirmala UI,30,&H00FFFFFF,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,2,120,120,65,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     else:
         ass_header = r"""[Script Info]
-Title: Hanuman Chalisa Episode 1 Subtitles (9:16 Vertical)
+Title: Hanuman Chalisa Subtitles (9:16 Vertical Safe Zones)
 ScriptType: v4.00+
 WrapStyle: 0
 ScaledBorderAndShadow: yes
@@ -123,8 +120,8 @@ PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: TopVerse,Nirmala UI,38,&H0037AFD4,&H00000000,&H000A0E14,&H80000000,0,0,0,0,100,100,0,0,1,2,1,8,70,70,330,1
-Style: BottomSub,Nirmala UI,30,&H00FFFFFF,&H00000000,&H000A0E14,&H80000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,380,1
+Style: TopVerse,Nirmala UI,40,&H0037AFD4,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,8,120,120,320,1
+Style: BottomSub,Nirmala UI,32,&H00FFFFFF,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,2,120,120,380,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -171,50 +168,27 @@ def get_clip_duration(file_path: Path) -> float:
         return 0.0
 
 def find_or_create_clip(shot: dict, idx: int) -> Path:
-    """Finds exact multi-cut clip, matches parent beat clip, or creates an atmospheric placeholder."""
+    """Finds exact multi-cut clip, matches explicit fallback clip, or creates an atmospheric placeholder."""
     shot_id = shot.get("id", f"{idx:02d}")
     default_filename = shot.get("file", f"{shot_id}.mp4")
-    parent_beat = shot.get("parent_beat", shot_id[:2])
+    exist_src_name = shot.get("existing_source_file", "")
     target_dur = float(shot.get("duration", 2.5))
 
-    # 1. Exact match
+    # 1. Exact match on shot's custom file
     exact = RAW_CLIPS_DIR / default_filename
     if exact.exists():
         return exact
 
-    # 2. Glob match for shot_id (e.g. 01a_*.mp4)
-    matches = list(RAW_CLIPS_DIR.glob(f"{shot_id}*.mp4"))
+    # 2. Match on explicit existing_source_file if declared in storyboard
+    if exist_src_name:
+        exist_src = RAW_CLIPS_DIR / exist_src_name
+        if exist_src.exists():
+            return exist_src
+
+    # 3. Exact glob match for shot_id (e.g. ep2_01b*.mp4 or 01a_*.mp4)
+    matches = list(RAW_CLIPS_DIR.glob(f"*{shot_id}*.mp4"))
     if matches:
         return sorted(matches)[0]
-
-    # 3. Parent beat match (e.g. if 01a.mp4 is missing but 01_Camera...mp4 exists, use parent!)
-    parent_matches = list(RAW_CLIPS_DIR.glob(f"{parent_beat}*.mp4"))
-    if parent_matches:
-        parent_clip = sorted(parent_matches)[0]
-        # Slice or slow parent to match
-        sliced_clip = TMP_DIR / f"sliced_{shot_id}.mp4"
-        if not sliced_clip.exists():
-            print(f"[i] Using parent beat clip '{parent_clip.name}' for Shot {shot_id} ({target_dur:.2f}s)")
-            p_dur = get_clip_duration(parent_clip)
-            # Offset based on letter suffix (a=0s, b=1s, c=2s, d=3s)
-            offset = 0.0
-            if len(shot_id) > 2 and shot_id[2].isalpha():
-                offset = (ord(shot_id[2].lower()) - ord('a')) * 1.2
-                if offset + target_dur > p_dur:
-                    offset = max(0.0, p_dur - target_dur)
-
-            cmd = [
-                "ffmpeg", "-y",
-                "-ss", f"{offset:.2f}",
-                "-i", str(parent_clip),
-                "-t", f"{target_dur:.3f}",
-                "-c:v", "libx264",
-                "-an",
-                str(sliced_clip)
-            ]
-            subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            if sliced_clip.exists():
-                return sliced_clip
 
     # 4. Atmospheric placeholder if raw AI clip not yet rendered
     placeholder_clip = TMP_DIR / f"ph_{shot_id}.mp4"
@@ -264,9 +238,14 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
         clip_durations.append(req_dur)
         raw_dur = get_clip_duration(raw_clip)
 
+        input_flags = []
         if raw_dur > 0 and raw_dur < req_dur:
             slow_factor = req_dur / raw_dur
-            setpts_filter = f"setpts={slow_factor:.4f}*PTS,"
+            if slow_factor <= 1.25:
+                setpts_filter = f"setpts={slow_factor:.4f}*PTS,"
+            else:
+                input_flags = ["-stream_loop", "-1"]
+                setpts_filter = ""
         else:
             setpts_filter = ""
 
@@ -290,6 +269,7 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
 
         cmd = [
             "ffmpeg", "-y",
+            *input_flags,
             "-i", str(raw_clip),
             "-vf", vf_chain,
             "-t", f"{req_dur:.3f}",
@@ -335,32 +315,38 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
     run_cmd(cmd_xfade, f"Assembling {N} cinematic B-roll transitions [{aspect_tag}]")
     return crossfaded_video
 
-def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "") -> Path:
-    """Burns ASS subtitles, overlays transparent channel logo bug to conceal AI watermark, and mixes audio tracks."""
-    is_exp = ("experiment" in sb_name.lower() or "hariharan" in sb_name.lower())
-    vo_file = (AUDIO_DIR / "voiceover_hariharan_experiment.mp3") if is_exp else VOICEOVER_FILE
+def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = False) -> Path:
+    """Burns ASS subtitles, overlays transparent channel logo bug to conceal AI watermark, and maps clean unimpacted audio."""
+    sb_stem = Path(sb_name).stem if sb_name else "episode_01_doha_1"
+    is_16x9 = (aspect_ratio == "16:9")
+    aspect_tag = "16x9" if is_16x9 else "9x16"
+
+    # Dynamic voiceover matching
+    if (AUDIO_DIR / f"voiceover_{sb_stem}.mp3").exists():
+        vo_file = AUDIO_DIR / f"voiceover_{sb_stem}.mp3"
+    elif "02" in sb_stem and (AUDIO_DIR / "voiceover_episode_02_hariharan.mp3").exists():
+        vo_file = AUDIO_DIR / "voiceover_episode_02_hariharan.mp3"
+    elif ("experiment" in sb_stem or "hariharan" in sb_stem) and (AUDIO_DIR / "voiceover_hariharan_experiment.mp3").exists():
+        vo_file = AUDIO_DIR / "voiceover_hariharan_experiment.mp3"
+    else:
+        vo_file = VOICEOVER_FILE
 
     vo_exists = vo_file.exists()
     bgm_exists = BGM_FILE.exists()
     sfx_exists = SFX_FILE.exists()
     logo_exists = LOGO_FILE.exists()
 
-    is_16x9 = (aspect_ratio == "16:9")
-    if is_exp:
-        final_output_file = OUTPUT_DIR / ("episode_01_doha_1_hariharan_experiment_16x9.mp4" if is_16x9 else "episode_01_doha_1_hariharan_experiment_9x16.mp4")
-    else:
-        final_output_file = OUTPUT_DIR / ("episode_01_doha_1_16x9_final.mp4" if is_16x9 else "episode_01_doha_1_final.mp4")
+    final_output_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.mp4"
 
     if ass_path is None:
-        if is_exp:
-            ass_path = OUTPUT_DIR / ("episode_01_doha_1_hariharan_experiment_16x9.ass" if is_16x9 else "episode_01_doha_1_hariharan_experiment_9x16.ass")
-        else:
-            ass_path = OUTPUT_DIR / ("episode_01_doha_1_16x9.ass" if is_16x9 else "episode_01_doha_1.ass")
+        ass_path = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.ass"
 
     if vo_exists:
         print(f"[✓] Found voiceover track: {vo_file.name}")
-    if bgm_exists:
-        print(f"[✓] Found background music track: {BGM_FILE.name}")
+    if use_bgm and bgm_exists:
+        print(f"[✓] Background music enabled: {BGM_FILE.name}")
+    else:
+        print(f"[✓] Pure Voiceover Mode (No Background Music, Audio 100% Unimpacted)")
     if sfx_exists:
         print(f"[✓] Found Foley SFX track: {SFX_FILE.name}")
     if logo_exists:
@@ -374,11 +360,12 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
 
     vo_idx = None
     bgm_idx = None
-    if vo_exists and bgm_exists:
+    if vo_exists:
         cmd.extend(["-i", str(vo_file)])
         vo_idx = input_count
         input_count += 1
 
+    if use_bgm and bgm_exists:
         cmd.extend(["-stream_loop", "-1", "-i", str(BGM_FILE)])
         bgm_idx = input_count
         input_count += 1
@@ -422,7 +409,12 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
         filter_complex_parts.append(audio_chain)
         cmd.extend(["-filter_complex", ";".join(filter_complex_parts)])
         cmd.extend(["-map", "[v_out]", "-map", "[a_out]"])
-        cmd.extend(["-c:a", "aac", "-b:a", "192k"])
+        cmd.extend(["-c:a", "aac", "-b:a", "320k"])
+    elif vo_idx is not None:
+        # PURE UNIMPACTED AUDIO (Direct Voiceover, Zero BGM, Zero amix volume loss)
+        cmd.extend(["-filter_complex", ";".join(filter_complex_parts)])
+        cmd.extend(["-map", "[v_out]", "-map", f"{vo_idx}:a"])
+        cmd.extend(["-c:a", "aac", "-b:a", "320k"])
     else:
         cmd.extend(["-filter_complex", ";".join(filter_complex_parts)])
         cmd.extend(["-map", "[v_out]"])
@@ -440,19 +432,20 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
     print(f"\n[✓] Exported Master Video: {final_output_file}")
     return final_output_file
 
-def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_name: str = "") -> Path:
+def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_name: str = "", use_bgm: bool = False) -> Path:
     print(f"\n" + "=" * 65)
     print(f" >>> ASSEMBLING CINEMATIC FORMAT: {aspect} ({sb_name}) <<<")
     print("=" * 65)
     ass_path = generate_subtitles(storyboard_data, aspect_ratio=aspect, sb_name=sb_name)
     norm_video = normalize_and_concat_clips(storyboard_data, aspect_ratio=aspect)
-    out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name)
+    out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name, use_bgm=use_bgm)
     return out_video
 
 def main():
     parser = argparse.ArgumentParser(description="Assemble multi-cut episode of Hanuman Chalisa Series")
     parser.add_argument("storyboard", nargs="?", default="episode_01_doha_1_take2.json", help="Storyboard JSON path")
     parser.add_argument("--aspect", choices=["9:16", "16:9", "both"], default="16:9", help="Export aspect ratio (default: 16:9)")
+    parser.add_argument("--with-bgm", action="store_true", default=False, help="Include background music (default: False, pure unimpacted voice)")
     args = parser.parse_args()
 
     sb_path = BASE_DIR / args.storyboard if not Path(args.storyboard).is_absolute() else Path(args.storyboard)
@@ -468,13 +461,14 @@ def main():
     print(f" Storyboard: {sb_path.name}")
     print(f" Total Cuts: {len(storyboard_data.get('shots', []))} | Runtime: {total_dur:.2f}s")
     print(f" Target Format(s): {args.aspect}")
+    print(f" Background Music: {'ENABLED' if args.with_bgm else 'DISABLED (Pure Voiceover, Audio Unimpacted)'}")
     print("=" * 65)
 
     outputs = []
     if args.aspect in ["16:9", "both"]:
-        outputs.append(assemble_aspect(storyboard_data, total_dur, "16:9", sb_name=sb_path.name))
+        outputs.append(assemble_aspect(storyboard_data, total_dur, "16:9", sb_name=sb_path.name, use_bgm=args.with_bgm))
     if args.aspect in ["9:16", "both"]:
-        outputs.append(assemble_aspect(storyboard_data, total_dur, "9:16", sb_name=sb_path.name))
+        outputs.append(assemble_aspect(storyboard_data, total_dur, "9:16", sb_name=sb_path.name, use_bgm=args.with_bgm))
 
     shutil.rmtree(TMP_DIR, ignore_errors=True)
     print("\n" + "=" * 65)

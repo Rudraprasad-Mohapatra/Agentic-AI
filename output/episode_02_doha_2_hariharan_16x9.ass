@@ -1,0 +1,75 @@
+[Script Info]
+Title: Hanuman Chalisa Subtitles (16:9 Landscape)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TopVerse,Nirmala UI,34,&H0037AFD4,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,8,140,140,55,1
+Style: BottomSub,Nirmala UI,30,&H00FFFFFF,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,2,120,120,65,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.82,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:00.00,0:00:03.82,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}बुद्धिहीन तनु जानिके - अपने सीमित ज्ञान और देह-भाव का बोध\N{\b0\c&HE0E0E0&}Buddhiheen Tanu Janike - Acknowledging mortal limitations
+Dialogue: 0,0:00:03.82,0:00:07.64,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:03.82,0:00:07.64,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}सुमिरौ पवन-कुमार - पवनपुत्र श्री हनुमान का पावन स्मरण\N{\b0\c&HE0E0E0&}Sumirau Pavana-Kumara - Meditating upon the Son of the Wind
+Dialogue: 0,0:00:07.64,0:00:11.45,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:07.64,0:00:11.45,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}पवन-कुमार - प्राण-वायु के स्वामी संकटमोचन\N{\b0\c&HE0E0E0&}Pavana-Kumara - Lord of the Life-Breath and Dispeller of Sorrows
+Dialogue: 0,0:00:11.45,0:00:16.05,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:11.45,0:00:16.05,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}चलिए, इस दोहे को अब बहुत ध्यान से समझते हैं\N{\b0\c&HE0E0E0&}Let us understand this sacred Doha with deep reverence
+Dialogue: 0,0:00:16.05,0:00:24.25,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:16.05,0:00:24.25,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'बुद्धिहीन तनु जानिके' यानी मैं स्वयं को सीमित समझ वाला मानता हूँ\N{\b0\c&HE0E0E0&}Buddhiheen Tanu Janike - I consider myself limited in intellect
+Dialogue: 0,0:00:24.25,0:00:27.85,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:24.25,0:00:27.85,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}मुझे सब कुछ नहीं आता, मेरा ज्ञान अधूरा है\N{\b0\c&HE0E0E0&}I do not know everything; my knowledge is incomplete
+Dialogue: 0,0:00:27.85,0:00:39.55,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:27.85,0:00:39.55,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}भगवान के सामने ज्ञान और अहंकार छोड़कर विनम्र भाव से जाना चाहिए\N{\b0\c&HE0E0E0&}Surrender intellectual pride and approach God with humility
+Dialogue: 0,0:00:39.55,0:00:48.25,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:39.55,0:00:48.25,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'सुमिरौं पवन-कुमार' यानी हे पवनपुत्र, मैं आपकी शरण में आता हूँ\N{\b0\c&HE0E0E0&}Sumirau Pavana-Kumara - O Hanuman, I take refuge in You
+Dialogue: 0,0:00:48.25,0:00:51.75,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:48.25,0:00:51.75,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}तुलसीदास जी हनुमान जी को क्यों याद कर रहे हैं?\N{\b0\c&HE0E0E0&}Why does Tulsidas invoke Lord Hanuman?
+Dialogue: 0,0:00:51.75,0:00:54.65,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:51.75,0:00:54.65,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}क्योंकि उन्हें अपनी मानवीय सीमाओं का गहरा एहसास है...\N{\b0\c&HE0E0E0&}Because he is acutely aware of human limitations...
+Dialogue: 0,0:00:54.65,0:01:01.35,TopVerse,,0,0,0,,{\c&H37AFD4&}बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।
+Dialogue: 0,0:00:54.65,0:01:01.35,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}सही मार्ग पर चलने के लिए ईश्वर की कृपा और मार्गदर्शन आवश्यक है\N{\b0\c&HE0E0E0&}Divine grace and guidance are essential to walk the righteous path
+Dialogue: 0,0:01:01.35,0:01:05.04,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:01.35,0:01:05.04,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}बल - वज्र के समान अटूट आत्मिक और शारीरिक शक्ति\N{\b0\c&HE0E0E0&}Bala - Indomitable spiritual and physical strength
+Dialogue: 0,0:01:05.04,0:01:08.73,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:05.04,0:01:08.73,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}बुद्धि - सत्य और असत्य का भेद करने वाला विवेक\N{\b0\c&HE0E0E0&}Budhi - Sharp discernment and luminous clarity of mind
+Dialogue: 0,0:01:08.73,0:01:12.42,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:08.73,0:01:12.42,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}विद्या - आत्मज्ञान और अज्ञानता का नाश करने वाला बोध\N{\b0\c&HE0E0E0&}Bidya - Sacred Vedic knowledge that dispels ignorance
+Dialogue: 0,0:01:12.42,0:01:16.10,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:12.42,0:01:16.10,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}हरहु कलेस बिकार - मन के समस्त दुःख और विकारों का नाश\N{\b0\c&HE0E0E0&}Harahu Kalesa Bikara - Burning away all suffering and impurities
+Dialogue: 0,0:01:16.10,0:01:24.20,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:16.10,0:01:24.20,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}दूसरी पंक्ति: तुलसीदास जी हनुमान जी से चार महत्वपूर्ण बातें माँगते हैं\N{\b0\c&HE0E0E0&}Line 2: Tulsidas asks Hanuman for four vital blessings
+Dialogue: 0,0:01:24.20,0:01:29.80,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:24.20,0:01:29.80,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'बल' यानी शरीर और मन की शक्ति, ताकि हम कठिनाइयों से लड़ सकें\N{\b0\c&HE0E0E0&}'Bala' is strength of body and mind to face adversity
+Dialogue: 0,0:01:29.80,0:01:35.60,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:29.80,0:01:35.60,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'बुद्धि' यानी सही-गलत में भेद और सही निर्णय लेने की क्षमता\N{\b0\c&HE0E0E0&}'Budhi' is wisdom to discern right from wrong and decide wisely
+Dialogue: 0,0:01:35.60,0:01:39.95,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:35.60,0:01:39.95,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'विद्या' यानी सच्चा ज्ञान, जो हमें अज्ञानता से बाहर निकालता है\N{\b0\c&HE0E0E0&}'Vidya' is true knowledge that liberates us from ignorance
+Dialogue: 0,0:01:39.95,0:01:44.90,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:39.95,0:01:44.90,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'देहु मोहि' यानी हे प्रभु, मुझे ये तीनों गुण प्रदान कीजिए\N{\b0\c&HE0E0E0&}'Dehu Mohi' means Lord, grant these three virtues unto me
+Dialogue: 0,0:01:44.90,0:01:50.75,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:44.90,0:01:50.75,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'हरहु कलेस बिकार' - 'हरहु' यानी दूर कर दीजिए\N{\b0\c&HE0E0E0&}'Harahu Kalesa Bikara' - 'Harahu' means eradicate completely
+Dialogue: 0,0:01:50.75,0:02:01.95,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:01:50.75,0:02:01.95,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}'कलेस' यानी कष्ट, और 'बिकार' यानी क्रोध, लोभ, मोह और अहंकार\N{\b0\c&HE0E0E0&}'Kalesa' is suffering; 'Bikara' is anger, greed, ego and lust
+Dialogue: 0,0:02:01.95,0:02:21.15,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:02:01.95,0:02:21.15,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}हे प्रभु! शक्ति, बुद्धि, ज्ञान दीजिए और सारे कष्ट दूर कर दीजिए\N{\b0\c&HE0E0E0&}Lord! Grant me strength, wisdom, truth and dispel all my sorrows
+Dialogue: 0,0:02:21.15,0:02:26.35,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:02:21.15,0:02:26.35,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}दोहे का सार: भगवान से केवल सांसारिक सुख नहीं माँगना चाहिए...\N{\b0\c&HE0E0E0&}Essence: Do not pray merely for worldly comforts...
+Dialogue: 0,0:02:26.35,0:02:30.10,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:02:26.35,0:02:30.10,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}...बल्कि वह शक्ति, बुद्धि और ज्ञान भी माँगना चाहिए...\N{\b0\c&HE0E0E0&}...but pray for that strength, wisdom and knowledge...
+Dialogue: 0,0:02:30.10,0:02:33.40,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:02:30.10,0:02:33.40,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}...जिससे हम जीवन की हर परिस्थिति का सामना कर सकें\N{\b0\c&HE0E0E0&}...so that we can overcome every situation in life
+Dialogue: 0,0:02:33.40,0:02:34.70,TopVerse,,0,0,0,,{\c&H37AFD4&}बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥
+Dialogue: 0,0:02:33.40,0:02:34.70,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}संकटमोचन श्री हनुमान का परम शांत और अभय स्वरूप\N{\b0\c&HE0E0E0&}Hanuman's serene and fear-dispelling divine presence
+Dialogue: 0,0:02:34.70,0:02:37.85,TopVerse,,0,0,0,,{\c&H37AFD4&}अगला भाग: चौपाई १ - जय हनुमान ज्ञान गुन सागर...
+Dialogue: 0,0:02:34.70,0:02:37.85,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}अगर यह अर्थ आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें,\N{\b0\c&HE0E0E0&}If this meaning touched your heart, share with loved ones,
+Dialogue: 0,0:02:37.85,0:02:41.00,TopVerse,,0,0,0,,{\c&H37AFD4&}अगला भाग: चौपाई १ - जय हनुमान ज्ञान गुन सागर...
+Dialogue: 0,0:02:37.85,0:02:41.00,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}...और चैनल को सब्सक्राइब करें।\N{\b0\c&HE0E0E0&}...and subscribe for upcoming Chaupais.
+Dialogue: 0,0:02:41.00,0:02:43.59,TopVerse,,0,0,0,,{\c&H37AFD4&}अगला भाग: चौपाई १ - जय हनुमान ज्ञान गुन सागर...
+Dialogue: 0,0:02:41.00,0:02:43.59,BottomSub,,0,0,0,,{\b1\c&HFFFFFF&}जय श्री राम! जय वीर हनुमान!\N{\b0\c&HE0E0E0&}Jai Shree Ram! Victory to Lord Hanuman!

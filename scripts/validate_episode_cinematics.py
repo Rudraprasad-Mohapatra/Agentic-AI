@@ -62,6 +62,19 @@ def audit_storyboard(json_path: Path):
     print(f" Average Shot Duration: {avg_dur:.2f}s (Min: {min_dur:.2f}s, Max: {max_dur:.2f}s)")
     print("-" * 70)
 
+    # 0. Frame-1 Hook Check (Gulshan Kumar Hook Law)
+    first_shot = shots[0] if shots else {}
+    first_script = first_shot.get("narration_script", "").lower()
+    banned_greetings = ["आज हम जानेंगे", "हेलो दोस्तों", "इस वीडियो में", "आज हम सुनेंगे", "आज हम समझेंगे"]
+    if any(bg in first_script for bg in banned_greetings):
+        score -= 25
+        warnings.append(
+            "FRAME-1 HOOK VIOLATION: Video opens with an AI voice greeting! Viewers swipe away in 2s. "
+            "Must open immediately on Beat 1 (0.00s) with Gulshan Kumar / Hariharan chanting and glowing visual of Lord Hanuman."
+        )
+    else:
+        passes.append("Frame-1 Hook: Video opens directly on sacred chanting and glowing visual (zero AI greeting).")
+
     # 1. Pacing & Cut Frequency Check
     if total_dur >= 40 and total_shots < 10:
         score -= 25
