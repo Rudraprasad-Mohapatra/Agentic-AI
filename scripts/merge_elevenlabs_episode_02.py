@@ -33,8 +33,9 @@ EL_DIR = AUDIO_DIR / "elevenlabs"
 OUTPUT_DIR = BASE_DIR / "output"
 STORYBOARD_FILE = BASE_DIR / "episode_02_doha_2_hariharan.json"
 
-H_L1_WAV = AUDIO_DIR / "hariharan_doha2_line1.wav"
-H_L2_WAV = AUDIO_DIR / "hariharan_doha2_line2.wav"
+AI_DIR = AUDIO_DIR / "ai_doha_recitation"
+AI_L1_WAV = AI_DIR / "ai_doha2_line1.wav"
+AI_L2_WAV = AI_DIR / "ai_doha2_line2.wav"
 MASTER_VOICEOVER = AUDIO_DIR / "voiceover_episode_02_hariharan.mp3"
 BGM_FILE = AUDIO_DIR / "tanpura_flute_bgm.mp3"
 
@@ -53,9 +54,14 @@ def main():
     print(" 🎬 Intelligent ElevenLabs Audio Merge & Post-Production Editor")
     print("=" * 68)
 
-    if not H_L1_WAV.exists() or not H_L2_WAV.exists():
-        print(f"[!] Error: Master Hariharan WAVs not found in {AUDIO_DIR}")
+    src_l1 = (EL_DIR / "doha_line1.mp3") if (EL_DIR / "doha_line1.mp3").exists() else AI_L1_WAV
+    src_l2 = (EL_DIR / "doha_line2.mp3") if (EL_DIR / "doha_line2.mp3").exists() else AI_L2_WAV
+
+    if not src_l1.exists() or not src_l2.exists():
+        print(f"[!] Master AI Doha recitation WAVs not found in {AI_DIR}")
         sys.exit(1)
+
+    print(f"[✓] Using Clean AI Doha Recitation: {src_l1.name} & {src_l2.name} (Zero Copyright)")
 
     EL_DIR.mkdir(parents=True, exist_ok=True)
     tmp_dir = AUDIO_DIR / ".tmp_merge_el"
@@ -99,13 +105,11 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-ss", str(split_p2_end), "-to", str(split_cta_end), "-i", str(narration_file), "-c", "copy", str(raw_cta)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     subprocess.run(["ffmpeg", "-y", "-ss", str(split_cta_end), "-i", str(narration_file), "-c", "copy", str(raw_outro)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # 2. Convert Hariharan Singing Masters with Anti-Copyright Harmonic Shift
-    # (Micro pitch shift +19 cents + warm room harmonics to prevent YouTube Content ID false match)
-    h1_mp3 = tmp_dir / "01_hariharan_line1.mp3"
-    h2_mp3 = tmp_dir / "03_hariharan_line2.mp3"
-    anti_copyright_af = "rubberband=pitch=1.011,equalizer=f=180:t=q:w=1.2:g=1.5,aecho=0.8:0.85:25:0.10"
-    subprocess.run(["ffmpeg", "-y", "-i", str(H_L1_WAV), "-af", anti_copyright_af, "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h1_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    subprocess.run(["ffmpeg", "-y", "-i", str(H_L2_WAV), "-af", anti_copyright_af, "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h2_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    # 2. Convert AI Doha Recitation Masters (100% Original AI Voiceover - Zero Commercial Audio - Zero Copyright)
+    h1_mp3 = tmp_dir / "01_ai_doha_line1.mp3"
+    h2_mp3 = tmp_dir / "03_ai_doha_line2.mp3"
+    subprocess.run(["ffmpeg", "-y", "-i", str(src_l1), "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h1_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.run(["ffmpeg", "-y", "-i", str(src_l2), "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h2_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
     # 3. Post-Process Vocal Slices with Audio Pauses & Acoustic Buffers
     # Segment 2: Part 1 Narration (with 0.8s lead acoustic breath + 0.6s tail breath)
@@ -177,9 +181,9 @@ def main():
     dur_outro = get_audio_duration(outro_master)
 
     print("\n" + "=" * 68)
-    print(f" [✓] Segment 1 (Hariharan Line 1):     {dur_h1:.2f}s  (Frame 1 Hook)")
+    print(f" [✓] Segment 1 (AI Doha Line 1):       {dur_h1:.2f}s  (Frame 1 Sacred Recitation)")
     print(f" [✓] Segment 2 (Part 1 Teacher Voice): {dur_p1:.2f}s  (+0.8s lead, +0.6s gap)")
-    print(f" [✓] Segment 3 (Hariharan Line 2):     {dur_h2:.2f}s")
+    print(f" [✓] Segment 3 (AI Doha Line 2):       {dur_h2:.2f}s  (Sacred Prayer Recitation)")
     print(f" [✓] Segment 4 (Part 2 Teacher Voice): {dur_p2:.2f}s  (+1.30s Spiritual Pause)")
     print(f" [✓] Segment 5 (CTA Follow/Subscribe): {dur_cta:.2f}s  (+0.5s pause)")
     print(f" [✓] Segment 6 (Jai Shree Ram Outro):  {dur_outro:.2f}s  (+1.0s fadeout)")

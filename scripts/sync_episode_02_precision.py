@@ -15,12 +15,12 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SB_PATH = BASE_DIR / "episode_02_doha_2_hariharan.json"
 
 ALL_SHOTS = [
-    # Beat 01: Hariharan Line 1 Chanting (0.00s - 11.45s)
+    # Beat 01: Sacred Doha Line 1 Recitation (0.00s - 11.45s)
     {
         "id": "01a",
         "parent_beat": "01",
         "duration": 3.82,
-        "narration_script": "बुद्धिहीन तनु जानिके (Sung by Hariharan)",
+        "narration_script": "बुद्धिहीन तनु जानिके (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "बुद्धिहीन तनु जानिके - अपने सीमित ज्ञान और देह-भाव का बोध",
         "subtitle_english": "Buddhiheen Tanu Janike - Acknowledging mortal limitations",
@@ -34,7 +34,7 @@ ALL_SHOTS = [
         "id": "01b",
         "parent_beat": "01",
         "duration": 3.82,
-        "narration_script": "सुमिरौ (Sung by Hariharan)",
+        "narration_script": "सुमिरौ (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "सुमिरौ पवन-कुमार - पवनपुत्र श्री हनुमान का पावन स्मरण",
         "subtitle_english": "Sumirau Pavana-Kumara - Meditating upon the Son of the Wind",
@@ -48,7 +48,7 @@ ALL_SHOTS = [
         "id": "01c",
         "parent_beat": "01",
         "duration": 3.81,
-        "narration_script": "पवन-कुमार (Sung by Hariharan)",
+        "narration_script": "पवन-कुमार (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "पवन-कुमार - प्राण-वायु के स्वामी संकटमोचन",
         "subtitle_english": "Pavana-Kumara - Lord of the Life-Breath and Dispeller of Sorrows",
@@ -243,12 +243,12 @@ ALL_SHOTS = [
         "file": "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4"
     },
 
-    # Beat 04: Hariharan Line 2 Chanting (61.35s - 76.10s = 14.75s)
+    # Beat 04: Sacred Doha Line 2 Recitation (61.35s - 76.10s = 14.75s)
     {
         "id": "04a",
         "parent_beat": "04",
         "duration": 3.69,
-        "narration_script": "बल (Sung by Hariharan)",
+        "narration_script": "बल (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "बल - वज्र के समान अटूट आत्मिक और शारीरिक शक्ति",
         "subtitle_english": "Bala - Indomitable spiritual and physical strength",
@@ -262,7 +262,7 @@ ALL_SHOTS = [
         "id": "04b",
         "parent_beat": "04",
         "duration": 3.69,
-        "narration_script": "बुधि (Sung by Hariharan)",
+        "narration_script": "बुधि (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "बुद्धि - सत्य और असत्य का भेद करने वाला विवेक",
         "subtitle_english": "Budhi - Sharp discernment and luminous clarity of mind",
@@ -276,7 +276,7 @@ ALL_SHOTS = [
         "id": "04c",
         "parent_beat": "04",
         "duration": 3.69,
-        "narration_script": "बिद्या देहु मोहि (Sung by Hariharan)",
+        "narration_script": "बिद्या देहु मोहि (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "विद्या - आत्मज्ञान और अज्ञानता का नाश करने वाला बोध",
         "subtitle_english": "Bidya - Sacred Vedic knowledge that dispels ignorance",
@@ -290,7 +290,7 @@ ALL_SHOTS = [
         "id": "04d",
         "parent_beat": "04",
         "duration": 3.68,
-        "narration_script": "हरहु कलेस बिकार (Sung by Hariharan)",
+        "narration_script": "हरहु कलेस बिकार (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "हरहु कलेस बिकार - मन के समस्त दुःख और विकारों का नाश",
         "subtitle_english": "Harahu Kalesa Bikara - Burning away all suffering and impurities",
