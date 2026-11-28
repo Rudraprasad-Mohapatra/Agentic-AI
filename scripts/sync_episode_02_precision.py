@@ -2,9 +2,10 @@
 """
 scripts/sync_episode_02_precision.py
 Updates episode_02_doha_2_hariharan.json with millisecond-exact speech recognition
-timestamps, restored Bala-Budhi-Vidya alignment for the synthesis prayer,
-zero repetitive loops, and cinematic slow-motion pacing.
-Also regenerates 16:9 and 9:16 ASS and SRT subtitles.
+timestamps matching the fresh ElevenLabs Doha audio (144.78s), completely removes
+the lotus/sacred symbols clip (05_Glowing_sacred_symbols_orbit_a2fb7aeb.mp4),
+restores thematic Lord Hanuman & Ayodhya temple visuals,
+and regenerates 16:9 and 9:16 ASS and SRT subtitles.
 """
 
 import json
@@ -15,11 +16,11 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SB_PATH = BASE_DIR / "episode_02_doha_2_hariharan.json"
 
 ALL_SHOTS = [
-    # Beat 01: Sacred Doha Line 1 Recitation (0.00s - 5.96s)
+    # Beat 01: Fresh ElevenLabs Doha Line 1 Recitation (0.00s - 3.85s)
     {
         "id": "01a",
         "parent_beat": "01",
-        "duration": 2.00,
+        "duration": 1.30,
         "narration_script": "बुद्धिहीन तनु जानिके (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "बुद्धिहीन तनु जानिके - अपने सीमित ज्ञान और देह-भाव का बोध",
@@ -33,7 +34,7 @@ ALL_SHOTS = [
     {
         "id": "01b",
         "parent_beat": "01",
-        "duration": 2.00,
+        "duration": 1.25,
         "narration_script": "सुमिरौ (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "सुमिरौ पवन-कुमार - पवनपुत्र श्री हनुमान का पावन स्मरण",
@@ -47,7 +48,7 @@ ALL_SHOTS = [
     {
         "id": "01c",
         "parent_beat": "01",
-        "duration": 1.96,
+        "duration": 1.30,
         "narration_script": "पवन-कुमार (Devotional Recitation)",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "पवन-कुमार - प्राण-वायु के स्वामी संकटमोचन",
@@ -59,7 +60,7 @@ ALL_SHOTS = [
         "file": "ep2_01c_pavan_putra_celestial_wind_vortex.mp4"
     },
 
-    # Beat 02 & 03: Part 1 Narration (Line 1 Teaching, 5.96s - 55.16s = 49.20s)
+    # Beat 02 & 03: Part 1 Narration (Line 1 Teaching, 3.85s - 53.05s = 49.20s)
     {
         "id": "02a",
         "parent_beat": "02",
@@ -98,8 +99,8 @@ ALL_SHOTS = [
         "subtitle_english": "Tulsidas says: I consider myself limited in understanding",
         "shot_scale": "Atmospheric Wide Metaphor",
         "camera_vector": "Slow backward dolly revealing vast dark hall",
-        "motion_prompt": "Slow backward camera dolly pulling away from the lone flame revealing vast shadowy stone hall with floating dust particles",
-        "keyframe_prompt": "Cinematic wide shot of solitary small clay diya burning with fragile golden flame in colossal shadowy ancient stone temple hall, 35mm grain",
+        "motion_prompt": "Slow backward camera dolly pulling away from lone flickering diya flame in vast cosmic temple hall with glowing dust motes",
+        "keyframe_prompt": "Cinematic wide shot of tiny clay diya flame burning inside colossal shadowy temple stone hall, infinite darkness, 35mm grain",
         "file": "ep2_02c_single_diya_infinite_darkness.mp4"
     },
     {
@@ -109,11 +110,11 @@ ALL_SHOTS = [
         "narration_script": "मुझे सब कुछ नहीं आता, मेरा ज्ञान अधूरा है।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "मुझे सब कुछ नहीं आता, मेरा ज्ञान अधूरा है",
-        "subtitle_english": "I do not know everything; my knowledge is incomplete",
-        "shot_scale": "Atmospheric Seeker Journey",
-        "camera_vector": "Tracking forward through misty path",
-        "motion_prompt": "Slow forward tracking dolly following pilgrim footsteps as heavy morning mist and incense smoke swirl gently",
-        "keyframe_prompt": "Cinematic wide shot of pilgrim walking forward along ancient stone mountain stairway wrapped in dense mist, 35mm grain",
+        "subtitle_english": "I do not know all, my worldly knowledge is incomplete",
+        "shot_scale": "Wide Atmospheric Mist Walk",
+        "camera_vector": "Tracking dolly behind pilgrim in mist",
+        "motion_prompt": "Slow tracking dolly following lone pilgrim walking on wet stone mountain steps through dense mist as faint golden temple glow reveals path",
+        "keyframe_prompt": "Wide cinematic shot of humble pilgrim walking through dense morning mist on ancient stone mountain path, golden light beacon ahead, 35mm grain",
         "file": "ep2_03b_seeker_walking_through_mist.mp4"
     },
     {
@@ -123,11 +124,11 @@ ALL_SHOTS = [
         "narration_script": "यहाँ तुलसीदास जी हमें एक बहुत बड़ी सीख देते हैं।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "यहाँ तुलसीदास जी हमें एक बहुत बड़ी सीख देते हैं",
-        "subtitle_english": "Here Tulsidas imparts a profound spiritual lesson",
-        "shot_scale": "Golden Spiritual Illumination",
-        "camera_vector": "Slow forward glide into blessing light",
-        "motion_prompt": "Slow forward tracking glide as golden blessing light illuminates temple stone corridor and floating dust motes",
-        "keyframe_prompt": "Medium cinematic shot of golden spiritual blessing light washing over meditating devotee inside stone temple corridor, warm embers, 35mm grain",
+        "subtitle_english": "Here, Tulsidas ji imparts a profound spiritual lesson",
+        "shot_scale": "Macro Ray Illumination",
+        "camera_vector": "Slow camera crane down into open palms",
+        "motion_prompt": "Slow camera crane down into devotee open cupped palms receiving warm volumetric light beams from above with dust motes",
+        "keyframe_prompt": "Cinematic shot of devotee cupped hands receiving radiant golden divine sunlight from temple high window, floating dust motes, 35mm grain",
         "file": "05c_golden_blessing_light_devotee.mp4"
     },
     {
@@ -136,12 +137,12 @@ ALL_SHOTS = [
         "duration": 4.00,
         "narration_script": "जब हम भगवान के सामने प्रार्थना करते हैं, तो हमें अपने ज्ञान और अहंकार का घमंड छोड़कर...",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
-        "subtitle_hindi": "भगवान के सामने ज्ञान और अहंकार का घमंड छोड़ना चाहिए",
-        "subtitle_english": "Surrender intellectual pride and ego before God",
-        "shot_scale": "Metaphorical Spiritual Transformation",
-        "camera_vector": "Tracking push as shadow dissolves",
-        "motion_prompt": "Smooth tracking push-in as dark shadowy edges evaporate cleanly into sparkling golden embers and incense smoke",
-        "keyframe_prompt": "Ethereal cinematic shot of dark shadow silhouette of human pride gently disintegrating into golden dust particles and smoke, 35mm grain",
+        "subtitle_hindi": "भगवान के सामने ज्ञान और अहंकार का घमंड त्यागें...",
+        "subtitle_english": "When we pray, we must shed all pride of intellect and ego...",
+        "shot_scale": "Dissolving Metaphorical Silhouette",
+        "camera_vector": "Push-in toward evaporating shadow",
+        "motion_prompt": "Slow tracking push-in as dark human ego silhouette gently disintegrates into floating golden embers and fragrant incense smoke",
+        "keyframe_prompt": "Ethereal cinematic shot of dark shadowy human ego silhouette dissolving cleanly into golden glowing embers, revealing peaceful seeker, 35mm grain",
         "file": "ep2_02d_dissolving_shadow_of_human_ego.mp4"
     },
     {
@@ -151,11 +152,11 @@ ALL_SHOTS = [
         "narration_script": "...विनम्र भाव से जाना चाहिए।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
         "subtitle_hindi": "विनम्र भाव से भगवान की शरण में जाना चाहिए",
-        "subtitle_english": "Approach the Divine with sincere humility",
-        "shot_scale": "Devotional Surrender Ground View",
-        "camera_vector": "Gentle downward tilt on bowing devotee",
-        "motion_prompt": "Slow steady downward tilt holding on joined hands and forehead resting against cold stone floor with scattering flame reflections",
-        "keyframe_prompt": "Close-up of devotee in saffron cloth bowing humbly against black basalt temple stone, jasmine petals, warm lamp embers, 35mm grain",
+        "subtitle_english": "...and approach the Divine with pure humility",
+        "shot_scale": "Medium Devotional Bow",
+        "camera_vector": "Gentle tilt down following forehead to floor",
+        "motion_prompt": "Gentle camera tilt down following the humble bow, holding steady as forehead rests against sacred temple floor with curling incense smoke",
+        "keyframe_prompt": "Cinematic shot of humble devotee in saffron cloth bowing deeply until forehead touches ancient black basalt stone floor, warm lamp embers, 35mm grain",
         "file": "ep2_02a_devotee_bowing_floor_surrender.mp4"
     },
     {
@@ -164,12 +165,12 @@ ALL_SHOTS = [
         "duration": 4.00,
         "narration_script": "'सुमिरौं पवन-कुमार' यानी हे पवनपुत्र हनुमान जी...",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
-        "subtitle_hindi": "'सुमिरौं पवन-कुमार' - हे पवनपुत्र हनुमान जी",
-        "subtitle_english": "'Sumirau Pavana-Kumara' - O Son of the Celestial Wind",
-        "shot_scale": "Dynamic Nature Sweeping Wind",
-        "camera_vector": "Forward tracking rush following golden breeze",
-        "motion_prompt": "Camera tracking forward rush following swirling ribbon of golden wind through temple banyan tree with drifting dust",
-        "keyframe_prompt": "Cinematic low-angle shot of golden wind sweeping through ancient temple courtyard, saffron leaves dancing, glowing dust motes, 35mm grain",
+        "subtitle_hindi": "'सुमिरौं पवन-कुमार' - हे पवनपुत्र हनुमान जी...",
+        "subtitle_english": "Sumirau Pavana-Kumara - O Hanuman, Son of the Wind...",
+        "shot_scale": "Celestial Wind Metaphor",
+        "camera_vector": "Forward tracking following swirling golden wind",
+        "motion_prompt": "Camera tracking forward following swirling ribbon of golden celestial wind through ancient carved stone pillars with glowing dust motes",
+        "keyframe_prompt": "Cinematic low-angle shot of golden wind currents sweeping through ancient stone temple courtyard, floating saffron leaves and embers, 35mm grain",
         "file": "ep2_03a_pavan_putra_wind_over_pilgrim.mp4"
     },
     {
@@ -178,12 +179,12 @@ ALL_SHOTS = [
         "duration": 4.00,
         "narration_script": "...मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ।",
         "lyric_devanagari": "बुद्धिहीन तनु जानिके, सुमिरौ पवन-कुमार।",
-        "subtitle_hindi": "मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ",
-        "subtitle_english": "I remember You and surrender at Your lotus feet",
-        "shot_scale": "Close-Up Hero Countenance",
-        "camera_vector": "Slow push-in on loving divine expression",
-        "motion_prompt": "Slow gentle dolly push into Lord Hanuman serene countenance as soft incense smoke curls gently across the altar",
-        "keyframe_prompt": "Cinematic close-up portrait of Lord Hanuman looking with profound compassion, golden mukut catching warm fire flame, 35mm grain",
+        "subtitle_hindi": "...मैं आपका स्मरण करता हूँ, आपकी शरण में आता हूँ",
+        "subtitle_english": "...I remember you and take unconditional refuge in you",
+        "shot_scale": "Compassionate Close-Up",
+        "camera_vector": "Slow tilt down from mukut to compassionate eyes",
+        "motion_prompt": "Slow reverent tilt down from ornate golden mukut to Hanuman compassionate eyes reflecting warm temple diya flames",
+        "keyframe_prompt": "Cinematic close-up portrait of Lord Hanuman looking with profound unconditional grace and love, ornate golden mukut, 35mm grain",
         "file": "04_God_Lord_Hanuman_looking_up_serenely_b0383910.mp4"
     },
     {
@@ -243,11 +244,11 @@ ALL_SHOTS = [
         "file": "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4"
     },
 
-    # Beat 04: Sacred Doha Line 2 Recitation (55.16s - 63.50s = 8.34s)
+    # Beat 04: Fresh ElevenLabs Doha Line 2 Recitation (53.05s - 57.77s = 4.72s)
     {
         "id": "04a",
         "parent_beat": "04",
-        "duration": 2.10,
+        "duration": 1.10,
         "narration_script": "बल (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "बल - वज्र के समान अटूट आत्मिक और शारीरिक शक्ति",
@@ -261,7 +262,7 @@ ALL_SHOTS = [
     {
         "id": "04b",
         "parent_beat": "04",
-        "duration": 2.10,
+        "duration": 1.05,
         "narration_script": "बुधि (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "बुद्धि - सत्य और असत्य का भेद करने वाला विवेक",
@@ -275,7 +276,7 @@ ALL_SHOTS = [
     {
         "id": "04c",
         "parent_beat": "04",
-        "duration": 2.10,
+        "duration": 1.20,
         "narration_script": "बिद्या देहु मोहि (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "विद्या - आत्मज्ञान और अज्ञानता का नाश करने वाला बोध",
@@ -289,7 +290,7 @@ ALL_SHOTS = [
     {
         "id": "04d",
         "parent_beat": "04",
-        "duration": 2.04,
+        "duration": 1.37,
         "narration_script": "हरहु कलेस बिकार (Devotional Recitation)",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "हरहु कलेस बिकार - मन के समस्त दुःख और विकारों का नाश",
@@ -301,20 +302,21 @@ ALL_SHOTS = [
         "file": "ep2_04d_yajna_fire_consuming_kalesa.mp4"
     },
 
-    # Beat 05 & 06: Part 2 Narration (Line 2 Teaching & 4 Virtues, 63.50s - 142.10s = 78.60s)
+    # Beat 05 & 06: Part 2 Narration (Line 2 Teaching & 4 Virtues, 57.77s - 135.92s = 78.15s)
+    # Shot 05a REPLACED: Removed lotus/conch clip (05_Glowing_sacred_symbols_orbit_a2fb7aeb.mp4), replaced with Lord Hanuman Golden Aura!
     {
         "id": "05a",
         "parent_beat": "05",
-        "duration": 3.90,
+        "duration": 3.80,
         "narration_script": "अब इस दोहे की दूसरी पंक्ति समझिए...",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "अब इस दोहे की दूसरी पंक्ति को समझिए...",
         "subtitle_english": "Now let us understand the second line of the Doha...",
-        "shot_scale": "Sacred Emblem Orbit",
-        "camera_vector": "Orbital tracking around floating sacred energies",
-        "motion_prompt": "Rotational orbital tracking circling floating sacred golden symbols with ribbons of golden prana and dust particles",
-        "keyframe_prompt": "Cinematic shot of floating luminous spiritual emblems above temple altar, glowing Vajra, brass flame, lotus scroll, 35mm grain",
-        "file": "05_Glowing_sacred_symbols_orbit_a2fb7aeb.mp4"
+        "shot_scale": "Divine Golden Protection & Wisdom",
+        "camera_vector": "Reverent slow push-in toward Lord Hanuman golden aura",
+        "motion_prompt": "Slow reverent dolly push toward Lord Hanuman radiating warm golden protective aura and boundless compassion in ancient sanctum",
+        "keyframe_prompt": "Cinematic medium portrait of Lord Hanuman in golden protective aura, chiseled features, serene divine eyes, 35mm grain",
+        "file": "ep2_07c_hanuman_golden_protective_aura.mp4"
     },
     {
         "id": "05b",
@@ -322,12 +324,12 @@ ALL_SHOTS = [
         "duration": 4.20,
         "narration_script": "...जहाँ तुलसीदास जी हनुमान जी से चार बहुत महत्वपूर्ण बातें माँगते हैं।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
-        "subtitle_hindi": "जहाँ तुलसीदास जी हनुमान जी से चार महत्वपूर्ण वरदान माँगते हैं",
-        "subtitle_english": "Where Tulsidas asks Hanuman for four essential blessings",
-        "shot_scale": "Heroic Countenance Grace",
-        "camera_vector": "Gentle dolly push into Hanuman's serene presence",
-        "motion_prompt": "Gentle dolly push towards Lord Hanuman tranquil countenance as curling incense smoke drifts past altar flame",
-        "keyframe_prompt": "Close-up of Lord Hanuman looking with profound grace, golden mukut reflecting warm 3200K firelight, stone background, 35mm grain",
+        "subtitle_hindi": "जहाँ तुलसीदास जी हनुमान जी से चार महत्वपूर्ण बातें माँगते हैं",
+        "subtitle_english": "Where Tulsidas asks Hanuman for four essential virtues",
+        "shot_scale": "Compassionate Reverence",
+        "camera_vector": "Slow tilt down onto divine countenance",
+        "motion_prompt": "Slow cinematic tilt down onto Lord Hanuman loving face as warm firelight glistens on golden mukut with floating incense smoke",
+        "keyframe_prompt": "Cinematic shot of Lord Hanuman looking with infinite kindness, golden mukut, warm temple diya reflections, 35mm grain",
         "file": "04_God_Lord_Hanuman_looking_up_serenely_b0383910.mp4"
     },
     {
@@ -337,11 +339,11 @@ ALL_SHOTS = [
         "narration_script": "'बल' यानी शरीर और मन की शक्ति, ताकि हम कठिनाइयों का सामना कर सकें।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "'बल' यानी शरीर और मन की अटूट शक्ति, कठिनाइयों से लड़ने हेतु",
-        "subtitle_english": "'Bala' is steadfast strength of body and mind to face adversity",
-        "shot_scale": "Heroic Medium Resilience",
-        "camera_vector": "Slow orbital arc around resolute figure",
-        "motion_prompt": "Slow orbital arc around steadfast devotee as mountain wind and storm swirl without shaking their resolve, dust motes drifting",
-        "keyframe_prompt": "Cinematic medium shot of devotee in saffron cloth standing atop ancient stone cliff facing fierce wind, calm face, 35mm grain",
+        "subtitle_english": "Bala - Spiritual and physical strength to face all hardships",
+        "shot_scale": "Medium Warrior Monk Heroic",
+        "camera_vector": "Low-angle tracking tilt upward into storm",
+        "motion_prompt": "Dynamic low-angle upward tilt tracking warrior monk standing unshaken on mountain peak facing fierce howling winds with amber embers",
+        "keyframe_prompt": "Cinematic medium shot of spiritual seeker standing immovable against mountain wind on ancient stone pass, saffron dhoti, 35mm grain",
         "file": "ep2_05b_warrior_monk_standing_resolute.mp4"
     },
     {
@@ -351,11 +353,11 @@ ALL_SHOTS = [
         "narration_script": "'बुद्धि' यानी सही और गलत में अंतर समझने और सही निर्णय लेने की क्षमता।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "'बुद्धि' यानी सही-गलत का भेद और सही निर्णय लेने की क्षमता",
-        "subtitle_english": "'Budhi' is clarity to discern right from wrong and decide wisely",
+        "subtitle_english": "Budhi - Luminous wisdom to discern right from wrong",
         "shot_scale": "Extreme Macro Eye Discernment",
-        "camera_vector": "Slow intense push-in on pupil reflection",
-        "motion_prompt": "Slow intense push-in on steady reflection of sacred brass diya flame inside tranquil human pupil with warm flame embers",
-        "keyframe_prompt": "Extreme macro cinematic shot of serene human eye, pupil reflecting unwavering diya flame, iris texture, temple soot, 35mm grain",
+        "camera_vector": "Extreme macro push into iris reflection",
+        "motion_prompt": "Extreme macro zoom push into serene human eye as iris reflects a steady golden diya flame with dust particles",
+        "keyframe_prompt": "Macro shot of calm, focused spiritual eye reflecting a single golden temple flame in pupil, micro-details of iris, 35mm grain",
         "file": "ep2_05c_macro_eye_reflecting_steady_flame.mp4"
     },
     {
@@ -365,11 +367,11 @@ ALL_SHOTS = [
         "narration_script": "'विद्या' यानी सच्चा ज्ञान, जो हमें अज्ञानता से बाहर निकालता है।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "'विद्या' यानी सच्चा ज्ञान, जो हमें अज्ञानता से बाहर निकालता है",
-        "subtitle_english": "'Vidya' is true knowledge that liberates us from darkness",
-        "shot_scale": "High-Angle Illumination",
-        "camera_vector": "Crane down into sunlit scripture",
-        "motion_prompt": "Camera tilts and cranes down into open sunlit Sanskrit scroll as golden morning sunbeam expands across stone desk with dust",
-        "keyframe_prompt": "Cinematic high-angle shot inside stone temple alcove as dazzling shaft of sunlight strikes open scripture scroll, swirling dust, 35mm grain",
+        "subtitle_english": "Vidya - True knowledge that liberates us from ignorance",
+        "shot_scale": "Macro Illuminated Text",
+        "camera_vector": "Macro tracking pan across sunlit slokas",
+        "motion_prompt": "Macro tracking pan as warm golden sunlight beam sweeps across ancient Sanskrit palm-leaf manuscript with rising incense smoke",
+        "keyframe_prompt": "Cinematic macro shot of ancient palm leaf scripture bathed in warm golden dawn light, Sanskrit text glowing, 35mm grain",
         "file": "ep2_05d_sunlight_illuminating_sacred_scroll.mp4"
     },
     {
@@ -379,11 +381,11 @@ ALL_SHOTS = [
         "narration_script": "'देहु मोहि' यानी हे प्रभु, मुझे ये तीनों गुण प्रदान कीजिए।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "'देहु मोहि' यानी हे प्रभु, मुझे ये तीनों गुण प्रदान कीजिए",
-        "subtitle_english": "'Dehu Mohi' means Lord, bestow these three virtues upon me",
-        "shot_scale": "Medium Spiritual Blessing",
-        "camera_vector": "Dolly forward into golden blessing light",
-        "motion_prompt": "Camera tracking dolly forward as golden spiritual blessing light washes over devotee in prayer with floating embers",
-        "keyframe_prompt": "Medium shot of golden blessing light showering meditating devotee inside stone temple hallway, illuminated dust particles, 35mm grain",
+        "subtitle_english": "Dehu Mohi - O Lord, bestow these three supreme qualities upon me",
+        "shot_scale": "Macro Devotional Cupped Hands",
+        "camera_vector": "Crane tilt down into illuminated palms",
+        "motion_prompt": "Slow crane tilt down onto open praying palms filled with golden light and drifting flower petals with dust particles",
+        "keyframe_prompt": "Cinematic shot of devotee open cupped palms receiving radiant golden sunlight from above, floating jasmine petals, 35mm grain",
         "file": "05c_golden_blessing_light_devotee.mp4"
     },
     {
@@ -393,11 +395,11 @@ ALL_SHOTS = [
         "narration_script": "इसके बाद वे कहते हैं... 'हरहु कलेस बिकार'। 'हरहु' यानी दूर कर दीजिए।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "'हरहु कलेस बिकार' - 'हरहु' यानी दूर कर दीजिए",
-        "subtitle_english": "'Harahu Kalesa Bikara' - 'Harahu' means eradicate completely",
-        "shot_scale": "Dramatic Breaking Sky Storm",
-        "camera_vector": "Sweeping crane upward into breaking clouds",
-        "motion_prompt": "Sweeping crane movement upward toward breaking black storm clouds as solar rays pierce through dissolving smoke into golden vapor",
-        "keyframe_prompt": "Dramatic cinematic time-lapse of heavy black storm clouds above temple spires cracking open, massive golden sunbeam, 35mm grain",
+        "subtitle_english": "Harahu Kalesa Bikara - 'Harahu' means dispel and remove",
+        "shot_scale": "Atmospheric Storm Skies Breaking",
+        "camera_vector": "Time-lapse upward tilt as clouds dissipate",
+        "motion_prompt": "Dynamic upward tilt as dark churning storm clouds break apart revealing brilliant golden sunbeams piercing through with dust motes",
+        "keyframe_prompt": "Cinematic skyward shot of ominous dark gray storm clouds over ancient temple shikhara suddenly pierced by blinding golden god rays, 35mm grain",
         "file": "ep2_06a_dark_storm_clouds_churning_kalesa.mp4"
     },
     {
@@ -406,12 +408,12 @@ ALL_SHOTS = [
         "duration": 4.20,
         "narration_script": "'कलेस' यानी जीवन के दुख, परेशानियाँ और मानसिक कष्ट।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
-        "subtitle_hindi": "'कलेस' यानी जीवन के समस्त दुख, परेशानियाँ और मानसिक कष्ट",
-        "subtitle_english": "'Kalesa' means worldly sufferings, grief and mental anguish",
-        "shot_scale": "Epic Pilgrim In Storm",
-        "camera_vector": "Steadicam tracking alongside pilgrim facing blizzard",
-        "motion_prompt": "Steadicam tracking dolly alongside pilgrim advancing steadily through howling wind and blizzard with warm glowing aura",
-        "keyframe_prompt": "Epic medium shot of traveler walking steadily along high stone mountain ledge in snowstorm, hands folded, dust motes, 35mm grain",
+        "subtitle_hindi": "'कलेस' यानी जीवन के समस्त दुख, परेशानियाँ और मानसिक संताप",
+        "subtitle_english": "Kalesa - The sufferings, afflictions, and mental torments of life",
+        "shot_scale": "Steadfast Pilgrim in Storm",
+        "camera_vector": "Tracking profile beside determined pilgrim",
+        "motion_prompt": "Steadicam tracking beside pilgrim marching forward through heavy mountain mist and wind with calm resolute expression",
+        "keyframe_prompt": "Cinematic side-profile shot of humble pilgrim walking purposefully through misty mountain pass, wind billowing saffron robes, 35mm grain",
         "file": "ep2_07b_pilgrim_walking_boldly_in_storm.mp4"
     },
     {
@@ -421,11 +423,11 @@ ALL_SHOTS = [
         "narration_script": "और 'बिकार' यानी हमारे मन की बुराइयाँ...",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "और 'बिकार' यानी हमारे मन की आंतरिक बुराइयाँ...",
-        "subtitle_english": "And 'Bikara' are our internal mental vices...",
-        "shot_scale": "Dissolving Inner Vice Shadow",
-        "camera_vector": "Slow tracking push into dissolving shadow",
-        "motion_prompt": "Tracking push forward as dark shadowy silhouettes of inner vices dissolve into soft smoke and embers",
-        "keyframe_prompt": "Cinematic visual of dark shadowy human ego figures dissolving into golden dust motes, stone background, 35mm grain",
+        "subtitle_english": "And Bikara - The inner corruptions and toxic tendencies of mind...",
+        "shot_scale": "Dissolving Metaphorical Silhouette",
+        "camera_vector": "Slow push-in toward dissipating darkness",
+        "motion_prompt": "Slow camera push-in as dark shadowy human ego silhouette gently disintegrates into floating golden embers with curling smoke",
+        "keyframe_prompt": "Ethereal cinematic shot of dark shadowy human ego silhouette dissolving cleanly into golden glowing embers, 35mm grain",
         "file": "ep2_02d_dissolving_shadow_of_human_ego.mp4"
     },
     {
@@ -435,15 +437,13 @@ ALL_SHOTS = [
         "narration_script": "...जैसे क्रोध, लोभ, मोह और अहंकार।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "...जैसे क्रोध, लोभ, मोह और अहंकार",
-        "subtitle_english": "...such as anger, greed, attachment and arrogance",
-        "shot_scale": "Kinetic Sacred Fire Consuming Smoke",
-        "camera_vector": "Fast macro zoom into embers consuming dark smoke",
-        "motion_prompt": "Fast macro zoom-in as dark smoky tendrils touch roaring fire coals and vaporize into dazzling golden sparks",
-        "keyframe_prompt": "Cinematic close-up of dark smoke tendrils being drawn toward Vedic havan flame coals, vaporizing into embers, stone altar, 35mm grain",
+        "subtitle_english": "...such as anger, greed, blind attachment, and arrogance",
+        "shot_scale": "Purifying Fire Vaporization",
+        "camera_vector": "Fast push-in into leaping flames",
+        "motion_prompt": "Fast dynamic camera push-in into blazing havan kund as golden flames instantly vaporize dark shadowy smoke with sparkling embers",
+        "keyframe_prompt": "Cinematic shot of roaring sacred Vedic Yajna fire inside stone courtyard, ghee offering burst, glowing embers, 35mm grain",
         "file": "ep2_06b_havan_flame_vaporizing_dark_smoke.mp4"
     },
-
-    # Restored Grand Synthesis Prayer: Bala, Budhi, Vidya, Harahu Kalesa Bikara (121.95s - 141.15s)
     {
         "id": "06d",
         "parent_beat": "06",
@@ -451,11 +451,11 @@ ALL_SHOTS = [
         "narration_script": "यानी तुलसीदास जी हनुमान जी से प्रार्थना कर रहे हैं:",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "यानी तुलसीदास जी हनुमान जी से प्रार्थना कर रहे हैं:",
-        "subtitle_english": "Thus Tulsidas prays unto Lord Hanuman:",
-        "shot_scale": "Sanctum Reverent Push",
-        "camera_vector": "Dolly forward towards glowing inner sanctum",
-        "motion_prompt": "Majestic slow dolly push towards glowing brass lamp altar with flame embers and incense smoke drifting",
-        "keyframe_prompt": "Cinematic shot of Lord Hanuman inside ancient sandstone temple sanctum, ornate brass diyas, floating incense smoke, 35mm grain",
+        "subtitle_english": "Thus Tulsidas prays to Lord Hanuman:",
+        "shot_scale": "Establishing Altar Push-in",
+        "camera_vector": "Majestic slow dolly push into sanctum",
+        "motion_prompt": "Majestic slow dolly push forward towards the glowing brass lamp altar with flame embers and incense smoke drifting",
+        "keyframe_prompt": "Cinematic establishing shot of Lord Hanuman inside ancient sandstone temple sanctum, ornate brass diyas, floating incense smoke, 35mm grain",
         "file": "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4"
     },
     {
@@ -464,10 +464,10 @@ ALL_SHOTS = [
         "duration": 3.50,
         "narration_script": "हे प्रभु! मुझे इतनी शक्ति दीजिए कि मैं कठिनाइयों से लड़ सकूँ,",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
-        "subtitle_hindi": "हे प्रभु! मुझे इतनी शक्ति (बल) दीजिए कि कठिनाइयों से लड़ सकूँ",
-        "subtitle_english": "O Lord! Grant me strength (Bala) to face all difficulties",
-        "shot_scale": "Golden Gada Thunder Strength",
-        "camera_vector": "Low-angle upward tracking along glowing gada",
+        "subtitle_hindi": "हे प्रभु! मुझे इतनी शक्ति (बल) दीजिए कि मैं कठिनाइयों से लड़ सकूँ,",
+        "subtitle_english": "O Lord! Grant me strength to confront all adversities,",
+        "shot_scale": "Golden Gada Divine Strength",
+        "camera_vector": "Low-angle upward tilt along glowing gada",
         "motion_prompt": "Dynamic low-angle upward tilt tracking along glowing golden gada shaft with pulsing flame veins and drifting embers",
         "keyframe_prompt": "Cinematic low-angle tracking shot of Lord Hanuman massive ornate golden Gada standing upright on black stone dais, 35mm grain",
         "file": "ep2_04a_golden_gada_vajra_strength.mp4"
@@ -478,9 +478,9 @@ ALL_SHOTS = [
         "duration": 3.40,
         "narration_script": "इतनी बुद्धि दीजिए कि मैं सही रास्ता चुन सकूँ,",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
-        "subtitle_hindi": "इतनी बुद्धि (विवेक) दीजिए कि सही रास्ता चुन सकूँ",
-        "subtitle_english": "Grant me wisdom (Budhi) to choose the righteous path",
-        "shot_scale": "Macro Flame Kinetic Wisdom",
+        "subtitle_hindi": "इतनी बुद्धि (विवेक) दीजिए कि सही रास्ता चुन सकूँ,",
+        "subtitle_english": "Grant me wisdom to always choose the righteous path,",
+        "shot_scale": "Macro Flame of Budhi",
         "camera_vector": "Slow tilt down onto steady flame",
         "motion_prompt": "Slow macro tracking tilt down toward glowing brass diya flame with embers rising in slow motion against deep stone shadows",
         "keyframe_prompt": "Extreme macro cinematic shot of heavy brass temple diya flame blazing steadily on stone altar, glowing embers, 35mm grain",
@@ -490,12 +490,12 @@ ALL_SHOTS = [
         "id": "06g",
         "parent_beat": "06",
         "duration": 3.60,
-        "narration_script": "इतना ज्ञान दीजिए कि मैं अज्ञानता से मुक्त हो सकूँ,",
+        "narration_script": "इतना ज्ञान दीजिए कि मैं अज्ञानता से मुक्त हो सकूँ...",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
-        "subtitle_hindi": "इतना ज्ञान (विद्या) दीजिए कि अज्ञानता से मुक्त हो सकूँ",
-        "subtitle_english": "Grant me knowledge (Vidya) to be free from ignorance",
-        "shot_scale": "Macro Ancient Manuscript Illumination",
-        "camera_vector": "Gliding macro dolly across glowing Sanskrit slokas",
+        "subtitle_hindi": "इतना ज्ञान (विद्या) दीजिए कि अज्ञानता से मुक्त हो सकूँ...",
+        "subtitle_english": "Bestow such knowledge that I may be freed from ignorance...",
+        "shot_scale": "Macro Manuscript of Vidya",
+        "camera_vector": "Gliding macro dolly across Sanskrit slokas",
         "motion_prompt": "Smooth macro dolly glide across ancient palm leaf manuscripts with glowing golden letters and curling incense smoke",
         "keyframe_prompt": "Cinematic macro shot of ancient palm-leaf manuscripts inscribed with golden Sanskrit slokas, sandalwood paste, stone desk, 35mm grain",
         "file": "ep2_04c_sacred_palm_leaf_scriptures_vidya.mp4"
@@ -515,11 +515,11 @@ ALL_SHOTS = [
         "file": "ep2_06c_crystal_water_droplet_calm_basin.mp4"
     },
 
-    # Beat 07 & 08: Core Essence & Spiritual Pause (141.15s - 154.70s)
+    # Beat 07 & 08: Core Essence & Spiritual Pause (122.92s - 135.92s = 13.00s)
     {
         "id": "07a",
         "parent_beat": "07",
-        "duration": 5.20,
+        "duration": 5.10,
         "narration_script": "इस पूरे दोहे का सार यही है कि भगवान से केवल सुख नहीं माँगना चाहिए...",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "दोहे का सार: भगवान से केवल सांसारिक सुख नहीं माँगना चाहिए...",
@@ -547,16 +547,16 @@ ALL_SHOTS = [
     {
         "id": "07c",
         "parent_beat": "07",
-        "duration": 3.30,
+        "duration": 3.05,
         "narration_script": "...जिससे हम जीवन की हर परिस्थिति का सामना कर सकें।",
         "lyric_devanagari": "बल बुधि बिद्या देहु मोहि, हरहु कलेस बिकार॥",
         "subtitle_hindi": "...जिससे हम जीवन की हर विषम परिस्थिति का सामना कर सकें",
         "subtitle_english": "...so that we can face every circumstance in life with poise",
-        "shot_scale": "Monumental Cosmic Guardianship",
-        "camera_vector": "Sweeping crane pull-back revealing golden shield",
-        "motion_prompt": "Sweeping epic crane pull-back revealing vast scale of Lord Hanuman protective golden shield over temple valley with amber clouds",
-        "keyframe_prompt": "Majestic wide shot of Lord Hanuman standing tall atop mountain pass at sunset, dome of radiant energy enveloping valley, 35mm grain",
-        "file": "ep2_07c_hanuman_golden_protective_aura.mp4"
+        "shot_scale": "Ayodhya Sunrise Spire Horizon",
+        "camera_vector": "Sweeping crane upward into dawn sun piercing darkness",
+        "motion_prompt": "Slow sweeping crane rise past carved temple spires as golden morning sun blazes with floating incense smoke",
+        "keyframe_prompt": "Epic panoramic sunrise over ancient sandstone temple spires of Ayodhya, golden sunbeams through purple mist, 35mm grain",
+        "file": "04c_ayodhya_temple_spires_sunrise.mp4"
     },
     {
         "id": "08a",
@@ -573,7 +573,7 @@ ALL_SHOTS = [
         "file": "ep2_08a_hanuman_close_face_serene_grace.mp4"
     },
 
-    # Beat 09: CTA & Outro (154.70s - 163.59s)
+    # Beat 09: CTA & Outro (135.92s - 144.78s = 8.86s)
     {
         "id": "09a",
         "parent_beat": "09",
@@ -605,7 +605,7 @@ ALL_SHOTS = [
     {
         "id": "09c",
         "parent_beat": "09",
-        "duration": 2.59,
+        "duration": 2.56,
         "narration_script": "जय श्री राम!",
         "lyric_devanagari": "अगला भाग: चौपाई १ - जय हनुमान ज्ञान गुन सागर...",
         "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
@@ -618,24 +618,128 @@ ALL_SHOTS = [
     }
 ]
 
+def format_srt_timestamp(seconds: float) -> str:
+    millis = int(round((seconds - int(seconds)) * 1000))
+    s = int(seconds)
+    m, s = divmod(s, 60)
+    h, m = divmod(m, 60)
+    return f"{h:02d}:{m:02d}:{s:02d},{millis:03d}"
+
+def format_ass_timestamp(seconds: float) -> str:
+    cs = int(round((seconds - int(seconds)) * 100))
+    s = int(seconds)
+    m, s = divmod(s, 60)
+    h, m = divmod(m, 60)
+    return f"{h:d}:{m:02d}:{s:02d}.{cs:02d}"
+
+def generate_subtitles_for_aspect(aspect_ratio: str = "16:9"):
+    OUTPUT_DIR = BASE_DIR / "output"
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    is_16x9 = (aspect_ratio == "16:9")
+    aspect_tag = "16x9" if is_16x9 else "9x16"
+    sb_stem = "episode_02_doha_2_hariharan"
+
+    srt_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.srt"
+    ass_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.ass"
+
+    # 1. SRT
+    srt_lines = []
+    current_sec = 0.0
+    for idx, s in enumerate(ALL_SHOTS, 1):
+        dur = float(s.get("duration", 2.5))
+        start_str = format_srt_timestamp(current_sec)
+        end_str = format_srt_timestamp(current_sec + dur)
+        current_sec += dur
+
+        h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
+        e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
+        srt_lines.append(f"{idx}")
+        srt_lines.append(f"{start_str} --> {end_str}")
+        srt_lines.append(f"{h_sub}\n{e_sub}\n")
+
+    srt_file.write_text("\n".join(srt_lines), encoding="utf-8")
+    print(f"[✓] Generated SRT subtitle file [{aspect_ratio}]: {srt_file}")
+
+    # 2. ASS
+    if is_16x9:
+        ass_header = r"""[Script Info]
+Title: Hanuman Chalisa Subtitles (16:9 Landscape)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,30,1
+Style: DohaTop,Arial,36,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,8,40,40,35,1
+Style: HindiBottom,Arial,32,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,40,40,45,1
+Style: EnglishTrans,Arial,22,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    else:
+        ass_header = r"""[Script Info]
+Title: Hanuman Chalisa Subtitles (9:16 Vertical Safe Zones)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: DohaTop,Arial,38,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2,8,60,60,330,1
+Style: HindiBottom,Arial,36,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,2,60,60,400,1
+Style: EnglishTrans,Arial,24,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,350,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+
+    events = []
+    current_sec = 0.0
+    for s in ALL_SHOTS:
+        dur = float(s.get("duration", 2.5))
+        st_str = format_ass_timestamp(current_sec)
+        et_str = format_ass_timestamp(current_sec + dur)
+        current_sec += dur
+
+        doha_line = s.get("lyric_devanagari", "").replace("—", "-").replace("–", "-")
+        h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
+        e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
+
+        if doha_line:
+            events.append(f"Dialogue: 0,{st_str},{et_str},DohaTop,,0,0,0,,{doha_line}")
+        if h_sub:
+            events.append(f"Dialogue: 1,{st_str},{et_str},HindiBottom,,0,0,0,,{h_sub}")
+        if e_sub:
+            events.append(f"Dialogue: 0,{st_str},{et_str},EnglishTrans,,0,0,0,,{e_sub}")
+
+    ass_content = ass_header + "\n".join(events) + "\n"
+    ass_file.write_text(ass_content, encoding="utf-8")
+    print(f"[✓] Generated ASS subtitle file [{aspect_ratio}]: {ass_file}")
+
 def main():
-    with open(SB_PATH, "r", encoding="utf-8") as f:
-        sb = json.load(f)
+    if not SB_PATH.exists():
+        print(f"[!] Storyboard file not found: {SB_PATH}")
+        sys.exit(1)
 
-    sb["shots"] = ALL_SHOTS
-    total_dur = round(sum(s["duration"] for s in ALL_SHOTS), 2)
-    sb["episode"]["total_duration_sec"] = total_dur
+    sb_data = json.loads(SB_PATH.read_text(encoding="utf-8"))
+    sb_data["shots"] = ALL_SHOTS
+    total_dur = sum(s["duration"] for s in ALL_SHOTS)
+    sb_data["episode"]["total_duration_sec"] = round(total_dur, 2)
 
-    with open(SB_PATH, "w", encoding="utf-8") as f:
-        json.dump(sb, f, indent=2, ensure_ascii=False)
-
+    SB_PATH.write_text(json.dumps(sb_data, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"[✓] Storyboard updated with {len(ALL_SHOTS)} precision shots! Total duration: {total_dur:.2f}s")
 
-    # Generate ASS & SRT subtitles
-    sys.path.insert(0, str(BASE_DIR))
-    from scripts.assemble_episode import generate_subtitles
-    for aspect in ["16:9", "9:16"]:
-        generate_subtitles(sb, aspect_ratio=aspect, sb_name=SB_PATH.name)
+    generate_subtitles_for_aspect("16:9")
+    generate_subtitles_for_aspect("9:16")
     print("[✓] Regenerated 16:9 and 9:16 ASS and SRT subtitles successfully!")
 
 if __name__ == "__main__":
