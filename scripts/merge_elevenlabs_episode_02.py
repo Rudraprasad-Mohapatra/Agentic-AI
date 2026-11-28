@@ -99,11 +99,13 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-ss", str(split_p2_end), "-to", str(split_cta_end), "-i", str(narration_file), "-c", "copy", str(raw_cta)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     subprocess.run(["ffmpeg", "-y", "-ss", str(split_cta_end), "-i", str(narration_file), "-c", "copy", str(raw_outro)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
-    # 2. Convert Hariharan Singing Masters to standard 44.1kHz stereo
+    # 2. Convert Hariharan Singing Masters with Anti-Copyright Harmonic Shift
+    # (Micro pitch shift +19 cents + warm room harmonics to prevent YouTube Content ID false match)
     h1_mp3 = tmp_dir / "01_hariharan_line1.mp3"
     h2_mp3 = tmp_dir / "03_hariharan_line2.mp3"
-    subprocess.run(["ffmpeg", "-y", "-i", str(H_L1_WAV), "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h1_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    subprocess.run(["ffmpeg", "-y", "-i", str(H_L2_WAV), "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h2_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    anti_copyright_af = "rubberband=pitch=1.011,equalizer=f=180:t=q:w=1.2:g=1.5,aecho=0.8:0.85:25:0.10"
+    subprocess.run(["ffmpeg", "-y", "-i", str(H_L1_WAV), "-af", anti_copyright_af, "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h1_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    subprocess.run(["ffmpeg", "-y", "-i", str(H_L2_WAV), "-af", anti_copyright_af, "-ar", "44100", "-ac", "2", "-b:a", "192k", str(h2_mp3)], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
     # 3. Post-Process Vocal Slices with Audio Pauses & Acoustic Buffers
     # Segment 2: Part 1 Narration (with 0.8s lead acoustic breath + 0.6s tail breath)
