@@ -28,7 +28,7 @@ OUTPUT_DIR = BASE_DIR / "output"
 TMP_DIR = OUTPUT_DIR / ".tmp_assembly"
 
 VOICEOVER_FILE = AUDIO_DIR / "voiceover.mp3"
-BGM_FILE = AUDIO_DIR / "veena_bina_bgm.mp3" if (AUDIO_DIR / "veena_bina_bgm.mp3").exists() else AUDIO_DIR / "tanpura_flute_bgm.mp3"
+BGM_FILE = AUDIO_DIR / "tanpura_flute_bgm.mp3"
 SFX_FILE = AUDIO_DIR / "foley_sfx.mp3"
 LOGO_FILE = BASE_DIR / "assets" / "nexora_channel_badge.png"
 FINAL_OUTPUT_FILE = OUTPUT_DIR / "episode_01_doha_1_final.mp4"
@@ -310,7 +310,7 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
     return crossfaded_video
 
 def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = True) -> Path:
-    """Burns ASS subtitles, overlays transparent channel logo bug to conceal AI watermark, and mixes soothing Veena BGM."""
+    """Burns ASS subtitles, overlays transparent channel logo bug to conceal AI watermark, and mixes authentic Episode 1 Tanpura-Flute BGM."""
     sb_stem = Path(sb_name).stem if sb_name else "episode_01_doha_1"
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
@@ -392,13 +392,13 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
         video_chain = f"[0:v]{video_filter}[v_out]"
     filter_complex_parts.append(video_chain)
 
-    # Audio chain
+    # Audio chain (Episode 1 Authentic Architecture)
     if vo_idx is not None and bgm_idx is not None:
         fade_out_start = max(0.0, total_duration - 2.5)
         audio_chain = (
-            f"[{vo_idx}:a]volume=1.0[vo];"
-            f"[{bgm_idx}:a]volume=0.08,lowpass=f=4500,afade=t=in:ss=0:d=1.5,afade=t=out:st={fade_out_start:.2f}:d=2.5[bgm];"
-            f"[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2:normalize=0,alimiter=limit=0.98[a_out]"
+            f"[{vo_idx}:a]volume=1.05[vo];"
+            f"[{bgm_idx}:a]volume=0.12,lowpass=f=5000,afade=t=in:ss=0:d=1.5,afade=t=out:st={fade_out_start:.2f}:d=2.5[bgm];"
+            f"[vo][bgm]amix=inputs=2:duration=first:dropout_transition=2[a_out]"
         )
         filter_complex_parts.append(audio_chain)
         cmd.extend(["-filter_complex", ";".join(filter_complex_parts)])
@@ -457,7 +457,7 @@ def main():
     print(f" Storyboard: {sb_path.name}")
     print(f" Total Cuts: {len(storyboard_data.get('shots', []))} | Runtime: {total_dur:.2f}s")
     print(f" Target Format(s): {args.aspect}")
-    print(f" Background Music: {'ENABLED (Veena / Bina Soothing Track at 8% Vol)' if args.with_bgm else 'DISABLED (Pure Voiceover, Audio Unimpacted)'}")
+    print(f" Background Music: {'ENABLED (Episode 1 Tanpura-Flute Architecture)' if args.with_bgm else 'DISABLED (Pure Voiceover, Audio Unimpacted)'}")
     print("=" * 65)
 
     outputs = []
