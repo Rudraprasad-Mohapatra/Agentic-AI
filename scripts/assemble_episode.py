@@ -143,10 +143,10 @@ PlayResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,30,1
-Style: DohaTop,Arial,36,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,8,40,40,35,1
-Style: HindiBottom,Arial,32,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,40,40,45,1
-Style: EnglishTrans,Arial,22,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,15,1
+Style: Default,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,30,30,30,1
+Style: DohaTop,Arial,44,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2,8,40,40,35,1
+Style: HindiBottom,Arial,38,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.0,2.0,2,40,40,45,1
+Style: EnglishTrans,Arial,26,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2.5,1.5,2,40,40,15,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -163,10 +163,10 @@ PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
-Style: DohaTop,Arial,38,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2,8,60,60,330,1
-Style: HindiBottom,Arial,36,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,2,60,60,400,1
-Style: EnglishTrans,Arial,24,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,350,1
+Style: Default,Arial,36,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,40,40,40,1
+Style: DohaTop,Arial,48,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,4.0,2.5,8,50,50,320,1
+Style: HindiBottom,Arial,44,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2.5,2,50,50,410,1
+Style: EnglishTrans,Arial,30,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2.5,2.0,2,50,50,350,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
