@@ -400,8 +400,32 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
     run_cmd(cmd_xfade, f"Assembling {N} cinematic B-roll transitions [{aspect_tag}]")
     return crossfaded_video
 
-def resolve_voiceover_track(sb_stem: str) -> Path:
+def resolve_voiceover_track(sb_stem: str, storyboard_data: dict = None) -> Path:
     """Smart voiceover resolution across active episode and audio directories."""
+    # 0. Check explicit field in storyboard
+    if storyboard_data:
+        explicit_audio = (
+            storyboard_data.get("audio") or 
+            storyboard_data.get("audio_file") or 
+            storyboard_data.get("episode", {}).get("audio_file")
+        )
+        if explicit_audio:
+            for a_dir in ACTIVE_AUDIO_DIRS:
+                cand = a_dir / explicit_audio
+                if cand.exists():
+                    return cand
+
+    # 1. Episode local audio directory check (prioritize any local episode audio file)
+    if ACTIVE_AUDIO_DIRS:
+        ep_audio_dir = ACTIVE_AUDIO_DIRS[0]
+        if ep_audio_dir.exists():
+            audio_files = list(ep_audio_dir.glob("*.mp3")) + list(ep_audio_dir.glob("*.wav"))
+            if audio_files:
+                for af in audio_files:
+                    if any(kw in af.name.lower() for kw in ["chaupai", "voiceover", "narration", "master"]):
+                        return af
+                return audio_files[0]
+
     candidates = [
         f"voiceover_{sb_stem}.mp3",
         "voiceover.mp3",
@@ -421,13 +445,13 @@ def resolve_voiceover_track(sb_stem: str) -> Path:
     # Default fallback
     return LEGACY_AUDIO_DIR / "voiceover.mp3"
 
-def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = True) -> Path:
+def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = True, storyboard_data: dict = None) -> Path:
     """Burns ASS subtitles, channel watermark badge, and mixes authentic Tanpura-Flute BGM."""
     sb_stem = Path(sb_name).stem if sb_name else "episode"
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
 
-    vo_file = resolve_voiceover_track(sb_stem)
+    vo_file = resolve_voiceover_track(sb_stem, storyboard_data)
     vo_exists = vo_file.exists()
     bgm_exists = DEFAULT_BGM_FILE.exists()
     logo_file = DEFAULT_LOGO_FILE
@@ -537,7 +561,7 @@ def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_nam
     print("=" * 65)
     ass_path = generate_subtitles(storyboard_data, aspect_ratio=aspect, sb_name=sb_name)
     norm_video = normalize_and_concat_clips(storyboard_data, aspect_ratio=aspect)
-    out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name, use_bgm=use_bgm)
+    out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name, use_bgm=use_bgm, storyboard_data=storyboard_data)
     return out_video
 
 def resolve_target_storyboard(target: str) -> tuple[Path, Path]:
