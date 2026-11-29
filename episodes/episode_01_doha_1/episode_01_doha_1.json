@@ -1,0 +1,93 @@
+{
+  "series_title": "हनुमान चालीसा रहस्य (Hanuman Chalisa Decoded)",
+  "episode": {
+    "number": 1,
+    "title_hindi": "प्रारंभिक दोहा १: मन रूपी दर्पण की शुद्धि",
+    "title_english": "Opening Doha 1: Cleansing the Mirror of the Mind",
+    "doha_devanagari": "श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+    "doha_transliteration": "Shri Guru Charana Saroja Raja, Nija Manu Mukuru Sudhari.\nBaranau Raghubara Bimala Jasu, Jo Dayaku Phala Chari.",
+    "total_duration_sec": 56.14,
+    "aspect_ratio": "9:16 (1080x1920 vertical reel)",
+    "framerate": 30
+  },
+  "shots": [
+    {
+      "id": "01",
+      "file": "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4",
+      "duration": 6.61,
+      "lyric_devanagari": "श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+      "word_meaning": "श्रीगुरु (Revered Guru) | चरन (Feet) | सरोज (Lotus) | रज (Pollen/Dust) | निज (Own) | मनु (Mind) | मुकुरु (Mirror) | सुधारि (Cleansing)",
+      "narration_script": "आज हम जानेंगे हनुमान चालीसा के पहले दोहे का असली रहस्य और गहरा अर्थ।",
+      "subtitle_hindi": "हनुमान चालीसा के पहले दोहे का असली और गहरा रहस्य",
+      "subtitle_english": "The true meaning and deep mystery of Hanuman Chalisa's 1st Doha",
+      "subtitle_text": "हनुमान चालीसा के पहले दोहे का असली और गहरा रहस्य\nThe true meaning and deep mystery of Hanuman Chalisa's 1st Doha",
+      "keyframe_prompt": "Cinematic 35mm photograph of an ancient Vedic temple sanctum at sunrise with Lord Hanuman seated within. Soft volumetric golden morning sunlight rays stream through stone jali windows.",
+      "motion_prompt": "Slow cinematic camera dolly push forward into the tranquil morning temple sanctum towards Lord Hanuman."
+    },
+    {
+      "id": "02",
+      "file": "02_Lotus_petals_and_glowing_dust_90c23e31.mp4",
+      "duration": 10.64,
+      "lyric_devanagari": "श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।",
+      "word_meaning": "पहली पंक्ति (Line 1) | सरोज (Lotus Flower) | रज (Sacred Feet Dust/Pollen)",
+      "narration_script": "पहली पंक्ति: श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि। यहाँ सरोज यानी कमल, और रज यानी चरणों की पावन धूल।",
+      "subtitle_hindi": "पहली पंक्ति: सरोज यानी कमल, और रज यानी चरणों की पावन धूल",
+      "subtitle_english": "Line 1: Saroja means Lotus, and Raja means Sacred Dust",
+      "subtitle_text": "पहली पंक्ति: सरोज यानी कमल, और रज यानी चरणों की पावन धूल\nLine 1: Saroja means Lotus, and Raja means Sacred Dust",
+      "keyframe_prompt": "Extreme macro cinematic shot of a pristine, dewy pink lotus flower blossoming peacefully on sacred tranquil waters. Fine glowing golden particles of sacred pollen float in sunlight.",
+      "motion_prompt": "Macro slow motion shot tracking upward gently as glowing golden lotus dust lifts into a soft spiritual breeze."
+    },
+    {
+      "id": "03",
+      "file": "03_Pollen_cleaning_antique_bronze_m…_8e61dcb0.mp4",
+      "duration": 10.14,
+      "lyric_devanagari": "श्रीगुरु चरन सरोज रज, निज मनु मुकुरु सुधारि।",
+      "word_meaning": "मुकुरु (Mirror of the mind) | सुधारि (Cleansing/Polishing) | पूर्ण अर्थ (Full Merged Meaning of Line 1)",
+      "narration_script": "मुकुरु यानी दर्पण, और सुधारि यानी साफ़ करना। यानी गुरु के चरणों की धूल से अपने मन के दर्पण को स्वच्छ करना।",
+      "subtitle_hindi": "मुकुरु यानी दर्पण — गुरु चरणों की धूल से मन के दर्पण को स्वच्छ करना",
+      "subtitle_english": "Mukuru means Mirror — Cleansing the mind with Guru's dust",
+      "subtitle_text": "मुकुरु यानी दर्पण — गुरु चरणों की धूल से मन के दर्पण को स्वच्छ करना\nMukuru means Mirror — Cleansing the mind with Guru's dust",
+      "keyframe_prompt": "Cinematic visual metaphor of a circular antique Vedic bronze mirror (mukuru) resting upon an aged sandalwood table. Dust dissolving under divine pollen.",
+      "motion_prompt": "Smooth macro pan across the surface of the antique bronze mirror as an invisible divine ripple of golden pollen particles gently sweeps across the glass."
+    },
+    {
+      "id": "04",
+      "file": "04_God_Lord_Hanuman_looking_up_serenely_b0383910.mp4",
+      "duration": 10.21,
+      "lyric_devanagari": "बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+      "word_meaning": "दूसरी पंक्ति (Line 2) | बरनउँ (Singing/Narrating) | रघुबर बिमल जसु (Pure glory of Shri Ram)",
+      "narration_script": "दूसरी पंक्ति: बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि। बरनउँ यानी गुणगान, प्रभु श्री राम के निर्मल चरित्र का।",
+      "subtitle_hindi": "दूसरी पंक्ति: बरनउँ यानी गुणगान — प्रभु श्री राम का निर्मल चरित्र",
+      "subtitle_english": "Line 2: Baranau means Singing Praise — The pure glory of Shri Rama",
+      "subtitle_text": "दूसरी पंक्ति: बरनउँ यानी गुणगान — प्रभु श्री राम का निर्मल चरित्र\nLine 2: Baranau means Singing Praise — The pure glory of Shri Rama",
+      "keyframe_prompt": "Cinematic medium shot of Lord Hanuman kneeling in humble devotion (dasa-bhava), hands gently folded in Anjali mudra against his chest. Serene compassionate eyes.",
+      "motion_prompt": "Slow, majestic camera tilt up from Lord Hanuman's reverently folded hands to his serene, peaceful countenance."
+    },
+    {
+      "id": "05",
+      "file": "05_Glowing_sacred_symbols_orbit_a2fb7aeb.mp4",
+      "duration": 11.1,
+      "lyric_devanagari": "बरनउँ रघुबर बिमल जसु, जो दायकु फल चारि॥",
+      "word_meaning": "दायकु फल चारि (Bestowing 4 fruits) | पूर्ण अर्थ (Full Merged Meaning of Line 2: Dharma, Artha, Kama, Moksha)",
+      "narration_script": "दायकु फल चारि यानी चारों फल देने वाला। यह स्मरण हमें धर्म, अर्थ, काम और मोक्ष, जीवन के चारों फल प्रदान करता है।",
+      "subtitle_hindi": "दायकु फल चारि — यह यश हमें चारों फल: धर्म, अर्थ, काम और मोक्ष देता है",
+      "subtitle_english": "Dayaku Phala Chari — Bestowing the 4 fruits: Dharma, Artha, Kama, Moksha",
+      "subtitle_text": "दायकु फल चारि — यह यश हमें चारों फल: धर्म, अर्थ, काम और मोक्ष देता है\nDayaku Phala Chari — Bestowing the 4 fruits: Dharma, Artha, Kama, Moksha",
+      "keyframe_prompt": "Cinematic spiritual visualization of the Four Fruits of Life manifested as four ethereal radiant symbols arranged harmoniously around a sacred diya.",
+      "motion_prompt": "Slow rotational 360-degree orbit camera move around the four glowing sacred symbols as golden ribbons of divine light interweave between them."
+    },
+    {
+      "id": "06",
+      "file": "06_Temple_diya_flame_flickering_46fa37c6.mp4",
+      "duration": 7.45,
+      "lyric_devanagari": "अगला भाग: दोहा २ — बुद्धिहीन तनु जानिके,\nसुमिरौ पवन-कुमार...",
+      "word_meaning": "अगला भाग (Part 2: Doha 2) | बुद्धिहीन तनु जानिके (Knowing body devoid of wisdom)",
+      "narration_script": "अगले भाग में समझेंगे दोहा दो। चैनल को अभी सब्सक्राइब करें, जय श्री राम!",
+      "subtitle_hindi": "भाग २: बुद्धिहीन तनु जानिके... देखने के लिए सब्सक्राइब करें",
+      "subtitle_english": "Subscribe for Part 2: Doha 2 — Buddhiheen Tanu Janike",
+      "subtitle_text": "भाग २: बुद्धिहीन तनु जानिके... देखने के लिए सब्सक्राइब करें\nSubscribe for Part 2: Doha 2 — Buddhiheen Tanu Janike",
+      "keyframe_prompt": "Cinematic vertical outro card composition. Ornate ancient brass bell hanging in temple courtyard with burning ghee diyas casting warm golden light.",
+      "motion_prompt": "Gentle slow camera zoom out as the warm flame of the temple diya flickers softly and glowing embers drift upward into dusk sky."
+    }
+  ]
+}

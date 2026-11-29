@@ -1,0 +1,60 @@
+{
+  "series_title": "हनुमान चालीसा रहस्य (Hanuman Chalisa Decoded)",
+  "episode": {
+    "number": 3,
+    "title_hindi": "चौपाई १: जय हनुमान ज्ञान गुन सागर, जय कपीस तिहुँ लोक उजागर",
+    "title_english": "Chaupai 1: Ocean of Wisdom and Virtues, Illuminator of the Three Worlds",
+    "chaupai_devanagari": "जय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥",
+    "chaupai_transliteration": "Jaya Hanumāna Jñāna Guna Sāgara.\nJaya Kapīsa Tihu~ Loka Ujāgara.",
+    "total_duration_sec": 60.0,
+    "aspect_ratio": "9:16 (1080x1920 vertical reel, 16:9 widescreen letterbox)",
+    "framerate": 30
+  },
+  "shots": [
+    {
+      "id": "01a",
+      "parent_beat": "01",
+      "duration": 2.5,
+      "narration_script": "जय हनुमान ज्ञान गुन सागर (Devotional Recitation)",
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "जय हनुमान ज्ञान गुन सागर - अगाध ज्ञान और अनंत गुणों के महासागर",
+      "subtitle_english": "Victory to Lord Hanuman, the boundless ocean of wisdom and divine virtues",
+      "shot_scale": "Establishing Altar Push-in (Frame 1 Hook)",
+      "camera_vector": "Majestic slow dolly push forward into glowing sanctum",
+      "file": "hook_hanuman_sanctum_pushin.mp4"
+    },
+    {
+      "id": "outro_bell",
+      "parent_beat": "09",
+      "duration": 3.15,
+      "narration_script": "अगर यह अर्थ आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें,",
+      "lyric_devanagari": "अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...",
+      "subtitle_hindi": "अगर यह अर्थ आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें,",
+      "subtitle_english": "If this meaning touched your heart, share with loved ones,",
+      "shot_scale": "Kinetic Temple Bell Tolling",
+      "file": "outro_temple_bell_ghanta.mp4"
+    },
+    {
+      "id": "outro_diyas",
+      "parent_beat": "09",
+      "duration": 3.15,
+      "narration_script": "...और चैनल को सब्सक्राइब करें।",
+      "lyric_devanagari": "अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...",
+      "subtitle_hindi": "...और चैनल को सब्सक्राइब करें।",
+      "subtitle_english": "...and subscribe for upcoming Chaupais.",
+      "shot_scale": "Twilight Courtyard Sea of Lamps",
+      "file": "outro_temple_diyas_courtyard.mp4"
+    },
+    {
+      "id": "outro_flag",
+      "parent_beat": "09",
+      "duration": 2.56,
+      "narration_script": "जय श्री राम!",
+      "lyric_devanagari": "अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...",
+      "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_english": "Jai Shree Ram! Victory to Lord Hanuman!",
+      "shot_scale": "Epic Skyward Temple Dhwaja",
+      "file": "outro_saffron_flag_stars.mp4"
+    }
+  ]
+}

@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
 """
 scripts/assemble_episode.py
-Advanced Multi-Cut Production Assembly Script for Hanuman Chalisa Cinematic Series.
-Features:
-  - Supports multi-shot B-roll storyboards (14-22 dynamic cuts per episode).
-  - Normalizes clips to 1080x1920 (30fps) with centered 16:9 widescreen letterbox.
-  - Generates ASS & SRT subtitles with mobile safe-zone margins (Top: Y=330, Bottom: Y=1480).
-  - Enforces Spacing: 0 for 100% intact Devanagari ligatures (no dotted circle glyphs).
-  - Seamless film crossfades or dynamic fast-cuts between B-roll shots.
-  - Multi-track audio mixing: Voiceover (100%) + BGM (10%, looped) + optional Foley SFX.
-  - Smart clip resolver: Matches exact file, pattern prefix, or slices parent clip if present.
+Advanced Modular Multi-Cut Production Assembly Script for Hanuman Chalisa Cinematic Series.
+
+Supports:
+  1. Modular Episodic Architecture:
+     - episodes/episode_01_doha_1/
+     - episodes/episode_02_doha_2/
+     - episodes/episode_03_chaupai_01/ ... up to Episode 43!
+  2. Smart Asset Resolver:
+     - Checks episode's local raw_clips/ first.
+     - Automatically falls back to assets/common/clips/ for recurring visual anchors
+       (Hook: Hanuman sanctum push-in, Outro: Ghanta bell, Courtyard diyas, Saffron flag).
+     - Resolves BGM from assets/common/audio/ (Tanpura Flute) and branding from assets/common/branding/.
+     - Full backward compatibility with root storyboard JSON files and legacy assets/raw_clips/.
+  3. Formats:
+     - 16:9 Widescreen Landscape (1920x1080)
+     - 9:16 Vertical Reel (1080x1920 with centered letterbox and mobile safe zones)
+     - ASS & SRT dual-bilingual subtitles with intact Devanagari ligatures.
 """
 
 import os
@@ -21,20 +29,46 @@ import subprocess
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DEFAULT_STORYBOARD = BASE_DIR / "episode_01_doha_1_take2.json"
-RAW_CLIPS_DIR = BASE_DIR / "assets" / "raw_clips"
-AUDIO_DIR = BASE_DIR / "assets" / "audio"
-OUTPUT_DIR = BASE_DIR / "output"
-TMP_DIR = OUTPUT_DIR / ".tmp_assembly"
 
-VOICEOVER_FILE = AUDIO_DIR / "voiceover.mp3"
-BGM_FILE = AUDIO_DIR / "tanpura_flute_bgm.mp3"
-SFX_FILE = AUDIO_DIR / "foley_sfx.mp3"
-LOGO_FILE = BASE_DIR / "assets" / "nexora_channel_badge.png"
-FINAL_OUTPUT_FILE = OUTPUT_DIR / "episode_01_doha_1_final.mp4"
+# Centralized common asset directories
+ASSETS_DIR = BASE_DIR / "assets"
+COMMON_DIR = ASSETS_DIR / "common"
+COMMON_CLIPS_DIR = COMMON_DIR / "clips"
+COMMON_AUDIO_DIR = COMMON_DIR / "audio"
+COMMON_BRANDING_DIR = COMMON_DIR / "branding"
 
-SRT_FILE = OUTPUT_DIR / "episode_01_doha_1.srt"
-ASS_FILE = OUTPUT_DIR / "episode_01_doha_1.ass"
+# Legacy paths (guaranteed fallback)
+LEGACY_RAW_CLIPS_DIR = ASSETS_DIR / "raw_clips"
+LEGACY_AUDIO_DIR = ASSETS_DIR / "audio"
+LEGACY_OUTPUT_DIR = BASE_DIR / "output"
+DEFAULT_TMP_DIR = BASE_DIR / "output" / ".tmp_assembly"
+
+DEFAULT_BGM_FILE = COMMON_AUDIO_DIR / "tanpura_flute_bgm.mp3"
+if not DEFAULT_BGM_FILE.exists():
+    DEFAULT_BGM_FILE = LEGACY_AUDIO_DIR / "tanpura_flute_bgm.mp3"
+
+DEFAULT_LOGO_FILE = COMMON_BRANDING_DIR / "nexora_channel_badge.png"
+if not DEFAULT_LOGO_FILE.exists():
+    DEFAULT_LOGO_FILE = ASSETS_DIR / "nexora_channel_badge.png"
+
+# Active execution context (populated in main)
+ACTIVE_EPISODE_DIR = None
+ACTIVE_RAW_DIRS = []
+ACTIVE_AUDIO_DIRS = []
+ACTIVE_EXPORT_DIR = LEGACY_OUTPUT_DIR
+TMP_DIR = DEFAULT_TMP_DIR
+
+# Common filename aliases mapping
+COMMON_ALIASES = {
+    "hook_hanuman_sanctum_pushin.mp4": "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4",
+    "01_Camera_pushing_into_temple_sanctum_hanuman_ji_inside.mp4": "hook_hanuman_sanctum_pushin.mp4",
+    "outro_temple_bell_ghanta.mp4": "06a_temple_bell_tolling_dutch_angle.mp4",
+    "06a_temple_bell_tolling_dutch_angle.mp4": "outro_temple_bell_ghanta.mp4",
+    "outro_temple_diyas_courtyard.mp4": "06_Temple_diya_flame_flickering_46fa37c6.mp4",
+    "06_Temple_diya_flame_flickering_46fa37c6.mp4": "outro_temple_diyas_courtyard.mp4",
+    "outro_saffron_flag_stars.mp4": "ep2_09c_saffron_flag_twilight_stars.mp4",
+    "ep2_09c_saffron_flag_twilight_stars.mp4": "outro_saffron_flag_stars.mp4",
+}
 
 def run_cmd(cmd, desc=""):
     """Runs a shell command via subprocess and checks return code."""
@@ -63,15 +97,15 @@ def format_ass_timestamp(seconds: float) -> str:
 
 def generate_subtitles(storyboard_data: dict, aspect_ratio: str = "9:16", sb_name: str = ""):
     """Generates both .srt and .ass subtitle files from episode storyboard for given aspect ratio."""
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    ACTIVE_EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     shots = storyboard_data.get("shots", [])
 
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
-    sb_stem = Path(sb_name).stem if sb_name else "episode_01_doha_1"
+    sb_stem = Path(sb_name).stem if sb_name else "episode"
 
-    srt_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.srt"
-    ass_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.ass"
+    srt_file = ACTIVE_EXPORT_DIR / f"{sb_stem}_{aspect_tag}.srt"
+    ass_file = ACTIVE_EXPORT_DIR / f"{sb_stem}_{aspect_tag}.ass"
 
     # 1. Generate SRT File
     srt_lines = []
@@ -91,20 +125,28 @@ def generate_subtitles(storyboard_data: dict, aspect_ratio: str = "9:16", sb_nam
     srt_file.write_text("\n".join(srt_lines), encoding="utf-8")
     print(f"[✓] Generated SRT subtitle file [{aspect_ratio}]: {srt_file}")
 
-    # 2. Generate ASS File (16:9 landscape: 1920x1080 | 9:16 vertical: 1080x1920)
+    # Also mirror to legacy output directory if running inside an episode folder
+    if ACTIVE_EXPORT_DIR != LEGACY_OUTPUT_DIR:
+        LEGACY_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(srt_file, LEGACY_OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.srt")
+
+    # 2. Generate ASS File
     if is_16x9:
         ass_header = r"""[Script Info]
 Title: Hanuman Chalisa Subtitles (16:9 Landscape)
 ScriptType: v4.00+
 WrapStyle: 0
 ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
 PlayResX: 1920
 PlayResY: 1080
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: TopVerse,Nirmala UI,34,&H0037AFD4,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,8,140,140,55,1
-Style: BottomSub,Nirmala UI,30,&H00FFFFFF,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,2,120,120,65,1
+Style: Default,Arial,28,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,30,1
+Style: DohaTop,Arial,36,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,8,40,40,35,1
+Style: HindiBottom,Arial,32,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,40,40,45,1
+Style: EnglishTrans,Arial,22,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,1,2,40,40,15,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -115,42 +157,47 @@ Title: Hanuman Chalisa Subtitles (9:16 Vertical Safe Zones)
 ScriptType: v4.00+
 WrapStyle: 0
 ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
 PlayResX: 1080
 PlayResY: 1920
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: TopVerse,Nirmala UI,40,&H0037AFD4,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,8,120,120,320,1
-Style: BottomSub,Nirmala UI,32,&H00FFFFFF,&H00000000,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,2,2,120,120,380,1
+Style: Default,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,40,40,40,1
+Style: DohaTop,Arial,38,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2,8,60,60,330,1
+Style: HindiBottom,Arial,36,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3,2,2,60,60,400,1
+Style: EnglishTrans,Arial,24,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2,1,2,60,60,350,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
-    ass_events = []
+
+    events = []
     current_sec = 0.0
     for s in shots:
         dur = float(s.get("duration", 2.5))
-        start_str = format_ass_timestamp(current_sec)
-        end_str = format_ass_timestamp(current_sec + dur)
+        st_str = format_ass_timestamp(current_sec)
+        et_str = format_ass_timestamp(current_sec + dur)
         current_sec += dur
 
-        top_verse = s.get("lyric_devanagari", "").replace("—", "-").replace("–", "-").replace("\n", r"\N")
+        doha_line = s.get("lyric_devanagari", "").replace("—", "-").replace("–", "-")
         h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
         e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
-        bottom_text = rf"{{\b1\c&HFFFFFF&}}{h_sub}\N{{\b0\c&HE0E0E0&}}{e_sub}"
 
-        # Top Verse line
-        ass_events.append(
-            f"Dialogue: 0,{start_str},{end_str},TopVerse,,0,0,0,,{{\\c&H37AFD4&}}{top_verse}"
-        )
-        # Bottom Subtitle line
-        ass_events.append(
-            f"Dialogue: 0,{start_str},{end_str},BottomSub,,0,0,0,,{bottom_text}"
-        )
+        if doha_line:
+            events.append(f"Dialogue: 0,{st_str},{et_str},DohaTop,,0,0,0,,{doha_line}")
+        if h_sub:
+            events.append(f"Dialogue: 1,{st_str},{et_str},HindiBottom,,0,0,0,,{h_sub}")
+        if e_sub:
+            events.append(f"Dialogue: 0,{st_str},{et_str},EnglishTrans,,0,0,0,,{e_sub}")
 
-    full_ass = ass_header + "\n".join(ass_events) + "\n"
-    ass_file.write_text(full_ass, encoding="utf-8")
+    ass_content = ass_header + "\n".join(events) + "\n"
+    ass_file.write_text(ass_content, encoding="utf-8")
     print(f"[✓] Generated ASS subtitle file [{aspect_ratio}]: {ass_file}")
+
+    if ACTIVE_EXPORT_DIR != LEGACY_OUTPUT_DIR:
+        shutil.copy2(ass_file, LEGACY_OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.ass")
+
     return ass_file
 
 def get_clip_duration(file_path: Path) -> float:
@@ -168,29 +215,46 @@ def get_clip_duration(file_path: Path) -> float:
         return 0.0
 
 def find_or_create_clip(shot: dict, idx: int) -> Path:
-    """Finds exact multi-cut clip, matches explicit fallback clip, or creates an atmospheric placeholder."""
+    """
+    Finds exact clip using Multi-Tier Smart Resolution:
+      Tier 1: Episode-specific raw_clips/ folder.
+      Tier 2: assets/common/clips/ for series anchors (Hanuman sanctum, Ghanta, Courtyard Diyas, Flag).
+      Tier 3: assets/raw_clips/ (legacy flat folder fallback).
+      Tier 4: Common alias translation.
+      Tier 5: Glob pattern match.
+      Tier 6: Atmospheric placeholder fallback.
+    """
     shot_id = shot.get("id", f"{idx:02d}")
     default_filename = shot.get("file", f"{shot_id}.mp4")
     exist_src_name = shot.get("existing_source_file", "")
     target_dur = float(shot.get("duration", 2.5))
 
-    # 1. Exact match on shot's custom file
-    exact = RAW_CLIPS_DIR / default_filename
-    if exact.exists():
-        return exact
-
-    # 2. Match on explicit existing_source_file if declared in storyboard
+    candidate_filenames = [default_filename]
+    if default_filename in COMMON_ALIASES:
+        candidate_filenames.append(COMMON_ALIASES[default_filename])
     if exist_src_name:
-        exist_src = RAW_CLIPS_DIR / exist_src_name
-        if exist_src.exists():
-            return exist_src
+        candidate_filenames.append(exist_src_name)
+        if exist_src_name in COMMON_ALIASES:
+            candidate_filenames.append(COMMON_ALIASES[exist_src_name])
 
-    # 3. Exact glob match for shot_id (e.g. ep2_01b*.mp4 or 01a_*.mp4)
-    matches = list(RAW_CLIPS_DIR.glob(f"*{shot_id}*.mp4"))
-    if matches:
-        return sorted(matches)[0]
+    # 1. Search candidate directories for exact filenames
+    for raw_dir in ACTIVE_RAW_DIRS:
+        if not raw_dir.exists():
+            continue
+        for fn in candidate_filenames:
+            cand = raw_dir / fn
+            if cand.exists():
+                return cand
 
-    # 4. Atmospheric placeholder if raw AI clip not yet rendered
+    # 2. Search candidate directories using glob for shot_id
+    for raw_dir in ACTIVE_RAW_DIRS:
+        if not raw_dir.exists():
+            continue
+        matches = list(raw_dir.glob(f"*{shot_id}*.mp4"))
+        if matches:
+            return sorted(matches)[0]
+
+    # 3. Atmospheric placeholder if clip is not yet rendered
     placeholder_clip = TMP_DIR / f"ph_{shot_id}.mp4"
     if not placeholder_clip.exists():
         colors = ["0x2b1704", "0x3a2208", "0x1f140e", "0x2e1105", "0x141b2b", "0x241508"]
@@ -210,14 +274,11 @@ def find_or_create_clip(shot: dict, idx: int) -> Path:
     return placeholder_clip
 
 def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16") -> Path:
-    """
-    Normalizes multi-cut clips to either 16:9 widescreen (1920x1080) or 9:16 vertical (1080x1920).
-    Supports fast cutting (0.35s micro-dissolves) between B-roll shots.
-    """
+    """Normalizes multi-cut clips to either 16:9 widescreen or 9:16 vertical and crossfades them."""
     TMP_DIR.mkdir(parents=True, exist_ok=True)
     shots = storyboard_data.get("shots", [])
     N = len(shots)
-    XFADE_DUR = 0.35  # Tighter, faster cuts for viral pacing
+    XFADE_DUR = 0.35
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
 
@@ -277,7 +338,6 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
         run_cmd(cmd, f"Normalizing Shot {shot_id} [{aspect_tag}] ({req_dur:.2f}s)")
         normalized_files.append(norm_clip)
 
-    # Multi-clip crossfade transitions
     crossfaded_video = TMP_DIR / f"crossfaded_video_{aspect_tag}.mp4"
     cmd_xfade = ["ffmpeg", "-y"]
     for nf in normalized_files:
@@ -309,42 +369,52 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
     run_cmd(cmd_xfade, f"Assembling {N} cinematic B-roll transitions [{aspect_tag}]")
     return crossfaded_video
 
+def resolve_voiceover_track(sb_stem: str) -> Path:
+    """Smart voiceover resolution across active episode and audio directories."""
+    candidates = [
+        f"voiceover_{sb_stem}.mp3",
+        "voiceover.mp3",
+        "voiceover_master.mp3"
+    ]
+    if "02" in sb_stem or "doha_2" in sb_stem:
+        candidates.insert(0, "voiceover_episode_02_hariharan.mp3")
+
+    for a_dir in ACTIVE_AUDIO_DIRS:
+        if not a_dir.exists():
+            continue
+        for c in candidates:
+            cand = a_dir / c
+            if cand.exists():
+                return cand
+
+    # Default fallback
+    return LEGACY_AUDIO_DIR / "voiceover.mp3"
+
 def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = True) -> Path:
-    """Burns ASS subtitles, overlays transparent channel logo bug to conceal AI watermark, and mixes authentic Episode 1 Tanpura-Flute BGM."""
-    sb_stem = Path(sb_name).stem if sb_name else "episode_01_doha_1"
+    """Burns ASS subtitles, channel watermark badge, and mixes authentic Tanpura-Flute BGM."""
+    sb_stem = Path(sb_name).stem if sb_name else "episode"
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
 
-    # Dynamic voiceover matching
-    if (AUDIO_DIR / f"voiceover_{sb_stem}.mp3").exists():
-        vo_file = AUDIO_DIR / f"voiceover_{sb_stem}.mp3"
-    elif "02" in sb_stem and (AUDIO_DIR / "voiceover_episode_02_hariharan.mp3").exists():
-        vo_file = AUDIO_DIR / "voiceover_episode_02_hariharan.mp3"
-    elif ("experiment" in sb_stem or "hariharan" in sb_stem) and (AUDIO_DIR / "voiceover_hariharan_experiment.mp3").exists():
-        vo_file = AUDIO_DIR / "voiceover_hariharan_experiment.mp3"
-    else:
-        vo_file = VOICEOVER_FILE
-
+    vo_file = resolve_voiceover_track(sb_stem)
     vo_exists = vo_file.exists()
-    bgm_exists = BGM_FILE.exists()
-    sfx_exists = SFX_FILE.exists()
-    logo_exists = LOGO_FILE.exists()
+    bgm_exists = DEFAULT_BGM_FILE.exists()
+    logo_file = DEFAULT_LOGO_FILE
+    logo_exists = logo_file.exists()
 
-    final_output_file = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.mp4"
+    final_output_file = ACTIVE_EXPORT_DIR / f"{sb_stem}_{aspect_tag}.mp4"
 
     if ass_path is None:
-        ass_path = OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.ass"
+        ass_path = ACTIVE_EXPORT_DIR / f"{sb_stem}_{aspect_tag}.ass"
 
     if vo_exists:
         print(f"[✓] Found voiceover track: {vo_file.name}")
     if use_bgm and bgm_exists:
-        print(f"[✓] Background music enabled: {BGM_FILE.name}")
+        print(f"[✓] Background music enabled: {DEFAULT_BGM_FILE.name}")
     else:
-        print(f"[✓] Pure Voiceover Mode (No Background Music, Audio 100% Unimpacted)")
-    if sfx_exists:
-        print(f"[✓] Found Foley SFX track: {SFX_FILE.name}")
+        print(f"[✓] Pure Voiceover Mode (No Background Music)")
     if logo_exists:
-        print(f"[✓] Found channel watermark badge: {LOGO_FILE.name}")
+        print(f"[✓] Found channel watermark badge: {logo_file.name}")
 
     ass_path_escaped = ass_path.resolve().as_posix().replace(":", r"\:")
     video_filter = f"ass='{ass_path_escaped}'"
@@ -360,21 +430,19 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
         input_count += 1
 
     if use_bgm and bgm_exists:
-        cmd.extend(["-stream_loop", "-1", "-i", str(BGM_FILE)])
+        cmd.extend(["-stream_loop", "-1", "-i", str(DEFAULT_BGM_FILE)])
         bgm_idx = input_count
         input_count += 1
 
     logo_idx = None
     if logo_exists:
-        cmd.extend(["-i", str(LOGO_FILE)])
+        cmd.extend(["-i", str(logo_file)])
         logo_idx = input_count
         input_count += 1
 
     filter_complex_parts = []
 
-    # Video chain:
-    # In 16:9 (1920x1080): Logo scaled to 125x125 at x=1730:y=805 covers the watermark in bottom right
-    # In 9:16 (1080x1920): Logo scaled to 105x105 at x=955:y=1120 covers the watermark in active letterbox
+    # Watermark bug overlay
     if logo_idx is not None:
         if is_16x9:
             video_chain = (
@@ -392,7 +460,7 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
         video_chain = f"[0:v]{video_filter}[v_out]"
     filter_complex_parts.append(video_chain)
 
-    # Audio chain (Episode 1 Authentic Architecture)
+    # Audio chain (Tanpura-Flute BGM subtle mix)
     if vo_idx is not None and bgm_idx is not None:
         fade_out_start = max(0.0, total_duration - 2.5)
         audio_chain = (
@@ -405,7 +473,6 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
         cmd.extend(["-map", "[v_out]", "-map", "[a_out]"])
         cmd.extend(["-c:a", "aac", "-b:a", "320k"])
     elif vo_idx is not None:
-        # PURE UNIMPACTED AUDIO (Direct Voiceover, Zero BGM, Zero amix volume loss)
         cmd.extend(["-filter_complex", ";".join(filter_complex_parts)])
         cmd.extend(["-map", "[v_out]", "-map", f"{vo_idx}:a"])
         cmd.extend(["-c:a", "aac", "-b:a", "320k"])
@@ -425,6 +492,12 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
 
     run_cmd(cmd, f"Rendering master video [{aspect_ratio}] with multi-cut B-roll, channel logo, and typography")
     print(f"\n[✓] Exported Master Video: {final_output_file}")
+
+    # Mirror to legacy output directory if running inside an episode folder
+    if ACTIVE_EXPORT_DIR != LEGACY_OUTPUT_DIR:
+        LEGACY_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(final_output_file, LEGACY_OUTPUT_DIR / f"{sb_stem}_{aspect_tag}.mp4")
+
     return final_output_file
 
 def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_name: str = "", use_bgm: bool = True) -> Path:
@@ -436,41 +509,117 @@ def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_nam
     out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name, use_bgm=use_bgm)
     return out_video
 
+def resolve_target_storyboard(target: str) -> tuple[Path, Path]:
+    """
+    Resolves target argument into a storyboard JSON Path and optional episode directory Path.
+    Supports:
+      - Episode Number: '1', '2', '3'
+      - Episode Folder: 'episodes/episode_01_doha_1'
+      - JSON file: 'episode_02_doha_2_hariharan.json'
+    """
+    # 1. Number shortcut
+    if target.isdigit():
+        num = int(target)
+        matches = list((BASE_DIR / "episodes").glob(f"episode_{num:02d}*"))
+        if matches:
+            ep_dir = matches[0]
+            sb_file = ep_dir / "storyboard.json"
+            if not sb_file.exists():
+                sb_jsons = list(ep_dir.glob("*.json"))
+                if sb_jsons:
+                    sb_file = sb_jsons[0]
+            return sb_file, ep_dir
+
+    # 2. Episode directory path
+    p = Path(target)
+    if not p.is_absolute():
+        p = BASE_DIR / target
+
+    if p.is_dir():
+        sb_file = p / "storyboard.json"
+        if not sb_file.exists():
+            sb_jsons = [f for f in p.glob("*.json") if "timings" not in f.name and "segment" not in f.name]
+            if sb_jsons:
+                sb_file = sb_jsons[0]
+        return sb_file, p
+
+    # 3. Direct JSON path
+    if p.is_file():
+        # Check if parent is an episode directory
+        parent = p.parent
+        if parent.name.startswith("episode_"):
+            return p, parent
+        return p, None
+
+    # Fallback to default
+    default_sb = BASE_DIR / "episode_02_doha_2_hariharan.json"
+    if not default_sb.exists():
+        default_sb = BASE_DIR / "episode_01_doha_1_take2.json"
+    return default_sb, None
+
 def main():
+    global ACTIVE_EPISODE_DIR, ACTIVE_RAW_DIRS, ACTIVE_AUDIO_DIRS, ACTIVE_EXPORT_DIR, TMP_DIR
+
     parser = argparse.ArgumentParser(description="Assemble multi-cut episode of Hanuman Chalisa Series")
-    parser.add_argument("storyboard", nargs="?", default="episode_01_doha_1_take2.json", help="Storyboard JSON path")
+    parser.add_argument("target", nargs="?", default="2", help="Episode number ('1', '2'), folder ('episodes/episode_02_doha_2'), or JSON path")
     parser.add_argument("--aspect", choices=["9:16", "16:9", "both"], default="16:9", help="Export aspect ratio (default: 16:9)")
     parser.add_argument("--with-bgm", dest="with_bgm", action="store_true", default=True, help="Include background music (default: True)")
     parser.add_argument("--no-bgm", dest="with_bgm", action="store_false", help="Disable background music (pure voiceover only)")
     args = parser.parse_args()
 
-    sb_path = BASE_DIR / args.storyboard if not Path(args.storyboard).is_absolute() else Path(args.storyboard)
+    sb_path, ep_dir = resolve_target_storyboard(args.target)
     if not sb_path.exists():
-        sb_path = BASE_DIR / "episode_01_doha_1.json"
+        print(f"[!] Storyboard file not found: {sb_path}")
+        sys.exit(1)
 
-    with open(sb_path, "r", encoding="utf-8") as f:
-        storyboard_data = json.load(f)
+    ACTIVE_EPISODE_DIR = ep_dir
 
-    total_dur = float(storyboard_data.get("episode", {}).get("total_duration_sec", 56.14))
+    # Setup multi-tier search paths
+    ACTIVE_RAW_DIRS = []
+    ACTIVE_AUDIO_DIRS = []
+    if ep_dir:
+        ACTIVE_RAW_DIRS.append(ep_dir / "raw_clips")
+        ACTIVE_AUDIO_DIRS.append(ep_dir / "audio")
+        ACTIVE_EXPORT_DIR = ep_dir / "exports"
+        TMP_DIR = ep_dir / "exports" / ".tmp_assembly"
+    else:
+        ACTIVE_EXPORT_DIR = LEGACY_OUTPUT_DIR
+        TMP_DIR = DEFAULT_TMP_DIR
+
+    # Centralized common directories & legacy fallbacks
+    ACTIVE_RAW_DIRS.append(COMMON_CLIPS_DIR)
+    ACTIVE_RAW_DIRS.append(LEGACY_RAW_CLIPS_DIR)
+
+    ACTIVE_AUDIO_DIRS.append(COMMON_AUDIO_DIR)
+    ACTIVE_AUDIO_DIRS.append(LEGACY_AUDIO_DIR)
+
+    storyboard_data = json.loads(sb_path.read_text(encoding="utf-8"))
+    shots = storyboard_data.get("shots", [])
+    total_duration = sum(float(s.get("duration", 2.5)) for s in shots)
+    sb_name = sb_path.stem
+
     print("=" * 65)
-    print(f" Assembling Episode with Cinematic Multi-Shot Architecture")
-    print(f" Storyboard: {sb_path.name}")
-    print(f" Total Cuts: {len(storyboard_data.get('shots', []))} | Runtime: {total_dur:.2f}s")
-    print(f" Target Format(s): {args.aspect}")
-    print(f" Background Music: {'ENABLED (Episode 1 Tanpura-Flute Architecture)' if args.with_bgm else 'DISABLED (Pure Voiceover, Audio Unimpacted)'}")
+    print(" 🚀 Hanuman Chalisa Series Assembly Engine")
+    print(f" Target Storyboard: {sb_path.name}")
+    if ep_dir:
+        print(f" Episode Folder:    {ep_dir.name}")
+    print(f" Total Cuts:        {len(shots)} | Runtime: {total_duration:.2f}s")
+    print(f" Export Format(s):  {args.aspect}")
+    print(f" Background Music:  {'ENABLED (Episode 1 Tanpura-Flute)' if args.with_bgm else 'DISABLED (Pure Voiceover)'}")
     print("=" * 65)
 
-    outputs = []
-    if args.aspect in ["16:9", "both"]:
-        outputs.append(assemble_aspect(storyboard_data, total_dur, "16:9", sb_name=sb_path.name, use_bgm=args.with_bgm))
-    if args.aspect in ["9:16", "both"]:
-        outputs.append(assemble_aspect(storyboard_data, total_dur, "9:16", sb_name=sb_path.name, use_bgm=args.with_bgm))
+    if args.aspect == "both":
+        assemble_aspect(storyboard_data, total_duration, "16:9", sb_name=sb_name, use_bgm=args.with_bgm)
+        assemble_aspect(storyboard_data, total_duration, "9:16", sb_name=sb_name, use_bgm=args.with_bgm)
+    else:
+        assemble_aspect(storyboard_data, total_duration, args.aspect, sb_name=sb_name, use_bgm=args.with_bgm)
 
-    shutil.rmtree(TMP_DIR, ignore_errors=True)
     print("\n" + "=" * 65)
-    print(" SUCCESS! Multi-Cut Episode Assembled Successfully:")
-    for out in outputs:
-        print(f" -> {out}")
+    print(" SUCCESS! Episode Assembled Successfully:")
+    if args.aspect in ["16:9", "both"]:
+        print(f" -> {ACTIVE_EXPORT_DIR / f'{sb_name}_16x9.mp4'}")
+    if args.aspect in ["9:16", "both"]:
+        print(f" -> {ACTIVE_EXPORT_DIR / f'{sb_name}_9x16.mp4'}")
     print("=" * 65)
 
 if __name__ == "__main__":
