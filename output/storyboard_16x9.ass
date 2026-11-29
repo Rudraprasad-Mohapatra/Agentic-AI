@@ -16,66 +16,27 @@ Style: EnglishTrans,Arial,26,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:02.75,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:00.00,0:00:02.75,HindiBottom,,0,0,0,,जय हनुमान ज्ञान गुन सागर - अगाध ज्ञान और अनंत गुणों के महासागर
-Dialogue: 0,0:00:00.00,0:00:02.75,EnglishTrans,,0,0,0,,Victory to Lord Hanuman, the boundless ocean of wisdom and virtues
-Dialogue: 0,0:00:02.75,0:00:05.50,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:02.75,0:00:05.50,HindiBottom,,0,0,0,,जय कपीस तिहुँ लोक उजागर - तीनों लोकों को प्रकाशित करने वाले कपीश्वर
-Dialogue: 0,0:00:02.75,0:00:05.50,EnglishTrans,,0,0,0,,Hail the Lord of the Vanaras, whose glory illuminates all three worlds
-Dialogue: 0,0:00:05.50,0:00:09.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:05.50,0:00:09.50,HindiBottom,,0,0,0,,पिछले एपिसोड में: बल, बुद्धि और विद्या की पावन प्रार्थना
-Dialogue: 0,0:00:05.50,0:00:09.50,EnglishTrans,,0,0,0,,In the opening Doha: praying for strength, intellect, and true knowledge
-Dialogue: 0,0:00:09.50,0:00:13.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:09.50,0:00:13.50,HindiBottom,,0,0,0,,भगवान के समक्ष अहंकार त्यागकर आत्म-शक्ति माँगना
-Dialogue: 0,0:00:09.50,0:00:13.50,EnglishTrans,,0,0,0,,Shedding human ego before the Divine to receive spiritual strength
-Dialogue: 0,0:00:13.50,0:00:17.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:13.50,0:00:17.50,HindiBottom,,0,0,0,,अब चलिए, पहली चौपाई के गूढ़ रहस्य को समझते हैं...
-Dialogue: 0,0:00:13.50,0:00:17.50,EnglishTrans,,0,0,0,,Now let us understand the profound truth of the first Chaupai...
-Dialogue: 0,0:00:17.50,0:00:21.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:17.50,0:00:21.50,HindiBottom,,0,0,0,,'ज्ञान गुन सागर' यानी ज्ञान और अनेकों सद्गुणों का अथाह सागर
-Dialogue: 0,0:00:17.50,0:00:21.50,EnglishTrans,,0,0,0,,Jnana Guna Sagara - The bottomless ocean of supreme wisdom and virtues
-Dialogue: 0,0:00:21.50,0:00:26.00,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:21.50,0:00:26.00,HindiBottom,,0,0,0,,जैसे महासागर की गहराई अनंत है, वैसे ही आपका ज्ञान असीम है
-Dialogue: 0,0:00:21.50,0:00:26.00,EnglishTrans,,0,0,0,,Just as the ocean's depth is boundless, so is your divine wisdom
-Dialogue: 0,0:00:26.00,0:00:30.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:26.00,0:00:30.50,HindiBottom,,0,0,0,,हनुमान जी केवल अपार शारीरिक बल के स्वामी ही नहीं हैं...
-Dialogue: 0,0:00:26.00,0:00:30.50,EnglishTrans,,0,0,0,,Lord Hanuman is not merely the master of boundless physical power...
-Dialogue: 0,0:00:30.50,0:00:34.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:30.50,0:00:34.50,HindiBottom,,0,0,0,,...बल्कि ज्ञान, विवेक, और परम विनम्रता की साक्षात मूर्ति हैं
-Dialogue: 0,0:00:30.50,0:00:34.50,EnglishTrans,,0,0,0,,...but the living embodiment of wisdom, discernment, and humility
-Dialogue: 0,0:00:34.50,0:00:38.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:34.50,0:00:38.50,HindiBottom,,0,0,0,,प्रभु श्री राम के प्रति अनन्य और निष्काम भक्ति के प्रतीक
-Dialogue: 0,0:00:34.50,0:00:38.50,EnglishTrans,,0,0,0,,Endowed with supreme selfless devotion to Lord Rama
-Dialogue: 0,0:00:38.50,0:00:41.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:38.50,0:00:41.50,HindiBottom,,0,0,0,,जैसे अथाह सागर की थाह लेना असंभव है...
-Dialogue: 0,0:00:38.50,0:00:41.50,EnglishTrans,,0,0,0,,Just as it is impossible to measure the fathomless ocean...
-Dialogue: 0,0:00:41.50,0:00:45.00,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:41.50,0:00:45.00,HindiBottom,,0,0,0,,...वैसे ही मारुतिनंदन के ज्ञान और गुणों की कोई सीमा नहीं
-Dialogue: 0,0:00:41.50,0:00:45.00,EnglishTrans,,0,0,0,,...likewise, the virtues and wisdom of Hanuman know no bounds
-Dialogue: 0,0:00:45.00,0:00:48.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:45.00,0:00:48.00,HindiBottom,,0,0,0,,'कपीस' यानी वानरों के अधिपति और मन के विजेता
-Dialogue: 0,0:00:45.00,0:00:48.00,EnglishTrans,,0,0,0,,Kapisha - Lord of the Vanaras and conqueror of the restless senses
-Dialogue: 0,0:00:48.00,0:00:52.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:48.00,0:00:52.00,HindiBottom,,0,0,0,,'तिहुँ लोक' यानी तीनों लोक: स्वर्ग, पृथ्वी और पाताल
-Dialogue: 0,0:00:48.00,0:00:52.00,EnglishTrans,,0,0,0,,Tihu Loka - The Three Realms: Celestial, Mortal, and Subterranean
-Dialogue: 0,0:00:52.00,0:00:58.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:52.00,0:00:58.00,HindiBottom,,0,0,0,,स्वर्ग में देव, पृथ्वी पर भक्त, और पाताल में आपकी जयजयकार
-Dialogue: 0,0:00:52.00,0:00:58.00,EnglishTrans,,0,0,0,,Adored by celestial gods, mortals on earth, and beings of the deep
-Dialogue: 0,0:00:58.00,0:01:05.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:58.00,0:01:05.00,HindiBottom,,0,0,0,,सम्पूर्ण ब्रह्मांड में संकटमोचन का यश और गौरव जगमगा रहा है
-Dialogue: 0,0:00:58.00,0:01:05.00,EnglishTrans,,0,0,0,,Throughout the entire cosmos, his glory shines radiant and unvanquished
-Dialogue: 0,0:01:05.00,0:01:09.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:01:05.00,0:01:09.00,HindiBottom,,0,0,0,,असीम ज्ञान, श्रेष्ठ गुण, और अद्भुत भक्ति की वंदना
-Dialogue: 0,0:01:05.00,0:01:09.00,EnglishTrans,,0,0,0,,Praising his boundless wisdom, divine virtues, and singular devotion
-Dialogue: 0,0:01:09.00,0:01:12.80,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:01:09.00,0:01:12.80,HindiBottom,,0,0,0,,हनुमान जी के चरणों में ध्यान लगाने से अज्ञानता का नाश होता है
-Dialogue: 0,0:01:09.00,0:01:12.80,EnglishTrans,,0,0,0,,Meditating upon Lord Hanuman dissolves darkness and fear
-Dialogue: 0,0:01:12.80,0:01:15.50,DohaTop,,0,0,0,,अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...
-Dialogue: 1,0:01:12.80,0:01:15.50,HindiBottom,,0,0,0,,अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें,
-Dialogue: 0,0:01:12.80,0:01:15.50,EnglishTrans,,0,0,0,,If this sacred meaning touched your heart, share with loved ones,
-Dialogue: 0,0:01:15.50,0:01:18.50,DohaTop,,0,0,0,,अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...
-Dialogue: 1,0:01:15.50,0:01:18.50,HindiBottom,,0,0,0,,...और चैनल को सब्सक्राइब करें।
-Dialogue: 0,0:01:15.50,0:01:18.50,EnglishTrans,,0,0,0,,...and subscribe for upcoming Chaupais.
-Dialogue: 0,0:01:18.50,0:01:20.04,DohaTop,,0,0,0,,अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...
-Dialogue: 1,0:01:18.50,0:01:20.04,HindiBottom,,0,0,0,,जय श्री राम! जय वीर हनुमान!
-Dialogue: 0,0:01:18.50,0:01:20.04,EnglishTrans,,0,0,0,,Jai Shree Ram! Victory to Lord Hanuman!
+Dialogue: 0,0:00:00.00,0:00:08.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥
+Dialogue: 1,0:00:00.00,0:00:08.50,HindiBottom,,0,0,0,,जय हनुमान ज्ञान गुन सागर, जय कपीस तिहुँ लोक उजागर
+Dialogue: 0,0:00:00.00,0:00:08.50,EnglishTrans,,0,0,0,,Hail Hanuman, Ocean of Wisdom and Virtues; Hail the Lord who illuminates the Three Worlds
+Dialogue: 0,0:00:08.50,0:00:17.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥
+Dialogue: 1,0:00:08.50,0:00:17.50,HindiBottom,,0,0,0,,पिछले एपिसोड की प्रार्थना से पहली चौपाई के गूढ़ रहस्य में प्रवेश
+Dialogue: 0,0:00:08.50,0:00:17.50,EnglishTrans,,0,0,0,,Bridging the prayer of humility into the profound revelation of Chaupai 1
+Dialogue: 0,0:00:17.50,0:00:31.00,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
+Dialogue: 1,0:00:17.50,0:00:31.00,HindiBottom,,0,0,0,,'ज्ञान गुन सागर' यानी ज्ञान और अनेकों श्रेष्ठ गुणों का अथाह महासागर
+Dialogue: 0,0:00:17.50,0:00:31.00,EnglishTrans,,0,0,0,,Jnana Guna Sagara - The boundless ocean of supreme wisdom and divine virtues
+Dialogue: 0,0:00:31.00,0:00:45.00,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
+Dialogue: 1,0:00:31.00,0:00:45.00,HindiBottom,,0,0,0,,अथाह ज्ञान, असीम विवेक और हृदय में धड़कती 'सीता-राम' की अनन्य भक्ति
+Dialogue: 0,0:00:31.00,0:00:45.00,EnglishTrans,,0,0,0,,Infinite wisdom and the sacred name of Sita-Ram pulsing in his heart
+Dialogue: 0,0:00:45.00,0:00:55.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
+Dialogue: 1,0:00:45.00,0:00:55.00,HindiBottom,,0,0,0,,'कपीस' यानी वानरों के अधिपति और मन की दसों इन्द्रियों के परम विजेता
+Dialogue: 0,0:00:45.00,0:00:55.00,EnglishTrans,,0,0,0,,Kapisha - Lord of the Vanaras and conqueror of the restless senses
+Dialogue: 0,0:00:55.00,0:01:05.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
+Dialogue: 1,0:00:55.00,0:01:05.00,HindiBottom,,0,0,0,,स्वर्ग, पृथ्वी और पाताल-तीनों लोकों को आलोकित करने वाला दिव्य तेज
+Dialogue: 0,0:00:55.00,0:01:05.00,EnglishTrans,,0,0,0,,Illuminating the Three Worlds: Heaven, Earth, and the Netherworld
+Dialogue: 0,0:01:05.00,0:01:14.00,DohaTop,,0,0,0,,अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...
+Dialogue: 1,0:01:05.00,0:01:14.00,HindiBottom,,0,0,0,,यह चौपाई असीम ज्ञान और भक्ति की स्तुति करती है। अपनों के साथ शेयर करें,
+Dialogue: 0,0:01:05.00,0:01:14.00,EnglishTrans,,0,0,0,,Praising infinite wisdom and devotion. If this touched you, share with loved ones,
+Dialogue: 0,0:01:14.00,0:01:20.04,DohaTop,,0,0,0,,अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...
+Dialogue: 1,0:01:14.00,0:01:20.04,HindiBottom,,0,0,0,,...और चैनल को सब्सक्राइब करें। जय श्री राम! जय वीर हनुमान!
+Dialogue: 0,0:01:14.00,0:01:20.04,EnglishTrans,,0,0,0,,...and subscribe for upcoming Chaupais. Jai Shree Ram!
