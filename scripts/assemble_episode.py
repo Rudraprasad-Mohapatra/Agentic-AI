@@ -99,6 +99,7 @@ def generate_subtitles(storyboard_data: dict, aspect_ratio: str = "9:16", sb_nam
     """Generates both .srt and .ass subtitle files from episode storyboard for given aspect ratio."""
     ACTIVE_EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     shots = storyboard_data.get("shots", [])
+    custom_subtitles = storyboard_data.get("subtitles", [])
 
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
@@ -109,18 +110,30 @@ def generate_subtitles(storyboard_data: dict, aspect_ratio: str = "9:16", sb_nam
 
     # 1. Generate SRT File
     srt_lines = []
-    current_sec = 0.0
-    for idx, s in enumerate(shots, 1):
-        dur = float(s.get("duration", 2.5))
-        start_str = format_srt_timestamp(current_sec)
-        end_str = format_srt_timestamp(current_sec + dur)
-        current_sec += dur
+    if custom_subtitles:
+        for idx, sub in enumerate(custom_subtitles, 1):
+            st = float(sub.get("start", 0.0))
+            et = float(sub.get("end", st + 2.5))
+            start_str = format_srt_timestamp(st)
+            end_str = format_srt_timestamp(et)
+            h_sub = sub.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
+            e_sub = sub.get("subtitle_english", "").replace("—", "-").replace("–", "-")
+            srt_lines.append(f"{idx}")
+            srt_lines.append(f"{start_str} --> {end_str}")
+            srt_lines.append(f"{h_sub}\n{e_sub}\n")
+    else:
+        current_sec = 0.0
+        for idx, s in enumerate(shots, 1):
+            dur = float(s.get("duration", 2.5))
+            start_str = format_srt_timestamp(current_sec)
+            end_str = format_srt_timestamp(current_sec + dur)
+            current_sec += dur
 
-        h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
-        e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
-        srt_lines.append(f"{idx}")
-        srt_lines.append(f"{start_str} --> {end_str}")
-        srt_lines.append(f"{h_sub}\n{e_sub}\n")
+            h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
+            e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
+            srt_lines.append(f"{idx}")
+            srt_lines.append(f"{start_str} --> {end_str}")
+            srt_lines.append(f"{h_sub}\n{e_sub}\n")
 
     srt_file.write_text("\n".join(srt_lines), encoding="utf-8")
     print(f"[✓] Generated SRT subtitle file [{aspect_ratio}]: {srt_file}")
@@ -173,23 +186,41 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 
     events = []
-    current_sec = 0.0
-    for s in shots:
-        dur = float(s.get("duration", 2.5))
-        st_str = format_ass_timestamp(current_sec)
-        et_str = format_ass_timestamp(current_sec + dur)
-        current_sec += dur
+    if custom_subtitles:
+        for sub in custom_subtitles:
+            st = float(sub.get("start", 0.0))
+            et = float(sub.get("end", st + 2.5))
+            st_str = format_ass_timestamp(st)
+            et_str = format_ass_timestamp(et)
 
-        doha_line = s.get("lyric_devanagari", "").replace("—", "-").replace("–", "-")
-        h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
-        e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
+            top_verse = sub.get("lyric_devanagari", "").replace("—", "-").replace("–", "-")
+            h_sub = sub.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
+            e_sub = sub.get("subtitle_english", "").replace("—", "-").replace("–", "-")
 
-        if doha_line:
-            events.append(f"Dialogue: 0,{st_str},{et_str},DohaTop,,0,0,0,,{doha_line}")
-        if h_sub:
-            events.append(f"Dialogue: 1,{st_str},{et_str},HindiBottom,,0,0,0,,{h_sub}")
-        if e_sub:
-            events.append(f"Dialogue: 0,{st_str},{et_str},EnglishTrans,,0,0,0,,{e_sub}")
+            if top_verse:
+                events.append(f"Dialogue: 0,{st_str},{et_str},DohaTop,,0,0,0,,{top_verse}")
+            if h_sub:
+                events.append(f"Dialogue: 1,{st_str},{et_str},HindiBottom,,0,0,0,,{h_sub}")
+            if e_sub:
+                events.append(f"Dialogue: 0,{st_str},{et_str},EnglishTrans,,0,0,0,,{e_sub}")
+    else:
+        current_sec = 0.0
+        for s in shots:
+            dur = float(s.get("duration", 2.5))
+            st_str = format_ass_timestamp(current_sec)
+            et_str = format_ass_timestamp(current_sec + dur)
+            current_sec += dur
+
+            doha_line = s.get("lyric_devanagari", "").replace("—", "-").replace("–", "-")
+            h_sub = s.get("subtitle_hindi", "").replace("—", "-").replace("–", "-")
+            e_sub = s.get("subtitle_english", "").replace("—", "-").replace("–", "-")
+
+            if doha_line:
+                events.append(f"Dialogue: 0,{st_str},{et_str},DohaTop,,0,0,0,,{doha_line}")
+            if h_sub:
+                events.append(f"Dialogue: 1,{st_str},{et_str},HindiBottom,,0,0,0,,{h_sub}")
+            if e_sub:
+                events.append(f"Dialogue: 0,{st_str},{et_str},EnglishTrans,,0,0,0,,{e_sub}")
 
     ass_content = ass_header + "\n".join(events) + "\n"
     ass_file.write_text(ass_content, encoding="utf-8")

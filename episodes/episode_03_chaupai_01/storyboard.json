@@ -28,84 +28,210 @@
       "parent_beat": "02",
       "duration": 9.00,
       "narration_script": "पिछले एपिसोड में दोहे के माध्यम से तुलसीदास जी ने बल, बुद्धि, विद्या की प्रार्थना की थी... अब पहली चौपाई को समझते हैं...",
-      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥",
-      "subtitle_hindi": "पिछले एपिसोड की प्रार्थना से पहली चौपाई के गूढ़ रहस्य में प्रवेश",
-      "subtitle_english": "Bridging the prayer of humility into the profound revelation of Chaupai 1",
-      "shot_scale": "World 1: Humble Devotee at Hanuman's Feet",
-      "camera_vector": "Gentle crane up from folded hands of devotee to Hanuman's compassionate eyes",
-      "file": "ep3_02_devotee_at_hanuman_feet.mp4"
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "पिछले एपिसोड में: बल, बुद्धि और विद्या की पावन प्रार्थना",
+      "subtitle_english": "In the opening Doha: praying for strength, intellect, and divine knowledge",
+      "shot_scale": "World 1: Sacred Yantra Altar with Swirling Golden Pranic Light",
+      "camera_vector": "Cinematic gliding orbital tilt over carved stone mandala, shankha, kalash, diya, lotus and swirling golden ribbon",
+      "file": "ep3_02_sacred_altar_yantra_golden_prana.mp4"
     },
     {
       "id": "03",
       "parent_beat": "03",
       "duration": 13.50,
-      "narration_script": "'जय हनुमान ज्ञान गुन सागर' यानी ज्ञान और अनेकों श्रेष्ठ गुणों का अथाह सागर... यहाँ भाव यह है कि हनुमान जी केवल अपार बल के स्वामी ही नहीं...",
+      "narration_script": "जय हनुमान ज्ञान गुन सागर... ज्ञान गुन सागर यानी ज्ञान और अनेकों श्रेष्ठ गुणों का अथाह सागर... यहाँ भाव यह है कि हनुमान जी केवल अपार बल के स्वामी ही नहीं...",
       "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
-      "subtitle_hindi": "'ज्ञान गुन सागर' यानी ज्ञान और अनेकों श्रेष्ठ गुणों का अथाह महासागर",
-      "subtitle_english": "Jnana Guna Sagara - The boundless ocean of supreme wisdom and divine virtues",
-      "shot_scale": "World 2: Fathomless Golden Ocean of Wisdom",
-      "camera_vector": "Low-angle smooth glide across glowing golden waves and Sanskrit light ripples",
+      "subtitle_hindi": "ज्ञान गुन सागर: ज्ञान और श्रेष्ठ गुणों का अथाह महासागर",
+      "subtitle_english": "Ocean of Wisdom: infinite reservoir of divine knowledge and virtues",
+      "shot_scale": "World 2: Fathomless Golden Ocean of Wisdom & Rippling Mantras",
+      "camera_vector": "Expansive slow panoramic crane glide across liquid gold waters rippling with Sanskrit light",
       "file": "ep3_03_cosmic_ocean_of_wisdom_sagara.mp4"
     },
     {
       "id": "04",
       "parent_beat": "04",
       "duration": 14.00,
-      "narration_script": "...बल्कि ज्ञान, विवेक, विनम्रता और प्रभु श्री राम के प्रति अटूट भक्ति जैसे महान गुणों से परिपूर्ण हैं। जैसे सागर की गहराई को मापना कठिन है, वैसे ही उनके ज्ञान की कोई सीमा नहीं।",
+      "narration_script": "...बल्कि ज्ञान, विवेक, विनम्रता और प्रभु श्री राम के प्रति अटूट भक्ति जैसे महान गुणों से भी परिपूर्ण हैं। जैसे सागर की गहराई को मापना कठिन है, वैसे ही उनके ज्ञान और गुणों की कोई सीमा नहीं।",
       "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
-      "subtitle_hindi": "अथाह ज्ञान, असीम विवेक और हृदय में धड़कती 'सीता-राम' की अनन्य भक्ति",
-      "subtitle_english": "Infinite wisdom and the sacred name of Sita-Ram pulsing in his heart",
-      "shot_scale": "World 2: Hanuman Hovering in Padmasana Samadhi",
-      "camera_vector": "Slow reverent push-in toward Hanuman meditating above the golden waters",
+      "subtitle_hindi": "हनुमान जी: ज्ञान, विवेक, विनम्रता और अनन्य राम-भक्ति के प्रतीक",
+      "subtitle_english": "Embodiment of wisdom, humility, and supreme devotion to Sri Ram",
+      "shot_scale": "World 2: Hanuman in Padmasana Samadhi & Glowing Sita-Ram Relic",
+      "camera_vector": "Hypnotic slow push-in toward meditating Hanuman floating above golden waters, macro focus on glowing chest emblem",
       "file": "ep3_04_hanuman_meditating_above_golden_waters.mp4"
     },
     {
       "id": "05",
       "parent_beat": "05",
       "duration": 10.00,
-      "narration_script": "'जय कपीस तिहुँ लोक उजागर' यानी 'कपीस' यानी वानरों के स्वामी / मन और इन्द्रियों के विजेता... और 'तिहुँ लोक'...",
+      "narration_script": "जय कपीस तिहुँ लोक उजागर... कपीस यानी वानरों के स्वामी...",
       "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
-      "subtitle_hindi": "'कपीस' यानी वानरों के अधिपति और मन की दसों इन्द्रियों के परम विजेता",
-      "subtitle_english": "Kapisha - Lord of the Vanaras and conqueror of the restless senses",
-      "shot_scale": "World 3: Kapisha Heroic on Mount Kishkindha",
-      "camera_vector": "Cinematic 180-degree tracking arc around Hanuman holding upright golden gada",
+      "subtitle_hindi": "कपीस: वानरों के स्वामी और चंचल मन व इन्द्रियों के विजेता",
+      "subtitle_english": "Kapisha: Lord of the Vanaras, master over restless senses",
+      "shot_scale": "World 3: Heroic Kapisha on Kishkindha Mountain Pass",
+      "camera_vector": "Dynamic sweeping tracking arc around Lord Hanuman on mountain ridge as vertical golden beam rises",
       "file": "ep3_05_kapisha_vanara_king_kishkindha.mp4"
     },
     {
       "id": "06",
       "parent_beat": "06",
       "duration": 10.00,
-      "narration_script": "...यानी जिनकी महिमा तीनों लोकों—स्वर्ग, पृथ्वी और पाताल में प्रसिद्ध है। हनुमान जी की महिमा इतनी महान है कि तीनों लोकों में उनका यश और गौरव फैला हुआ है।",
+      "narration_script": "...और तिहुँ लोक उजागर यानी जिनकी महिमा तीनों लोकों — स्वर्ग, पृथ्वी और पाताल — में प्रसिद्ध है। हनुमान जी की महिमा इतनी महान है कि तीनों लोकों में उनका यश और गौरव फैला हुआ है।",
       "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
-      "subtitle_hindi": "स्वर्ग, पृथ्वी और पाताल—तीनों लोकों को आलोकित करने वाला दिव्य तेज",
-      "subtitle_english": "Illuminating the Three Worlds: Heaven, Earth, and the Netherworld",
-      "shot_scale": "World 3: The Light Piercing the Three Realms (त्रिलोक)",
-      "camera_vector": "Sweeping vertical tilt along cosmic column of light as parijata blossoms shower",
+      "subtitle_hindi": "तिहुँ लोक उजागर: स्वर्ग, पृथ्वी और पाताल में जगमगाती अमर कीर्ति",
+      "subtitle_english": "Illuminator of Three Worlds: Swarga, Prithvi, and Patala bathed in his light",
+      "shot_scale": "World 3: Celestial Radiance Piercing the Three Realms",
+      "camera_vector": "Majestic vertical tilt and slow crane pull-back following golden light column across cosmic realms",
       "file": "ep3_06_trailokya_three_realms_radiance.mp4"
     },
     {
-      "id": "07",
+      "id": "07a",
       "parent_beat": "07",
-      "duration": 9.00,
-      "narration_script": "यह चौपाई असीम ज्ञान, श्रेष्ठ गुणों और अद्भुत भक्ति की स्तुति करती है। अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें...",
-      "lyric_devanagari": "अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...",
-      "subtitle_hindi": "यह चौपाई असीम ज्ञान और भक्ति की स्तुति करती है। अपनों के साथ शेयर करें,",
-      "subtitle_english": "Praising infinite wisdom and devotion. If this touched you, share with loved ones,",
-      "shot_scale": "World 4: Tolling Temple Bell & Sea of Courtyard Diyas",
-      "camera_vector": "Dutch-angle bell swing into sweeping crane rise over twilight clay diyas",
+      "duration": 5.00,
+      "narration_script": "यह चौपाई असीम ज्ञान, श्रेष्ठ गुणों और अद्भुत भक्ति की स्तुति करती है...",
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "यह चौपाई असीम ज्ञान, श्रेष्ठ गुणों और अद्भुत भक्ति की स्तुति करती है",
+      "subtitle_english": "Praising infinite wisdom, divine virtues, and singular devotion",
+      "shot_scale": "World 4: Resonant Temple Bell Tolling (Outro Anchor)",
+      "camera_vector": "Dutch angle tracking swing with ringing bronze bell",
       "file": "outro_temple_bell_ghanta.mp4"
+    },
+    {
+      "id": "07b",
+      "parent_beat": "07",
+      "duration": 4.50,
+      "narration_script": "...अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें...",
+      "lyric_devanagari": "अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...",
+      "subtitle_hindi": "अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें,",
+      "subtitle_english": "If this sacred meaning touched your heart, share with loved ones,",
+      "shot_scale": "World 4: Twilight Courtyard Sea of Lamps (Outro Anchor)",
+      "camera_vector": "Slow sweeping crane rise over flickering courtyard clay lamps",
+      "file": "outro_temple_diyas_courtyard.mp4"
     },
     {
       "id": "08",
       "parent_beat": "08",
-      "duration": 6.04,
+      "duration": 5.54,
       "narration_script": "...और चैनल को सब्सक्राइब करें। जय श्री राम!",
-      "lyric_devanagari": "अगला भाग: चौपाई २ - राम दूत अतुलित बल धामा...",
+      "lyric_devanagari": "जय श्री राम! जय वीर हनुमान!",
       "subtitle_hindi": "...और चैनल को सब्सक्राइब करें। जय श्री राम! जय वीर हनुमान!",
       "subtitle_english": "...and subscribe for upcoming Chaupais. Jai Shree Ram!",
       "shot_scale": "World 4: Saffron Flag Fluttering into Evening Constellations",
       "camera_vector": "Dramatic upward tilt past waving saffron flag toward emerging stars",
       "file": "outro_saffron_flag_stars.mp4"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.00,
+      "end": 2.75,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "जय हनुमान ज्ञान गुन सागर - अगाध ज्ञान और अनंत गुणों के महासागर",
+      "subtitle_english": "Victory to Lord Hanuman, the boundless ocean of wisdom and virtues"
+    },
+    {
+      "start": 2.75,
+      "end": 5.50,
+      "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "जय कपीस तिहुँ लोक उजागर - तीनों लोकों को प्रकाशित करने वाले कपीश्वर",
+      "subtitle_english": "Hail the Lord of the Vanaras, whose glory illuminates all three worlds"
+    },
+    {
+      "start": 5.50,
+      "end": 14.50,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "पिछले एपिसोड में दोहे के माध्यम से बल, बुद्धि और विद्या की प्रार्थना की थी",
+      "subtitle_english": "In the opening Doha, we prayed for strength, intellect, and divine knowledge"
+    },
+    {
+      "start": 14.50,
+      "end": 17.50,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "अब पहली चौपाई के गूढ़ आध्यात्मिक रहस्य को समझते हैं...",
+      "subtitle_english": "Now let us decode the profound spiritual meaning of Chaupai 1..."
+    },
+    {
+      "start": 17.50,
+      "end": 20.20,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "जय हनुमान ज्ञान गुन सागर - ज्ञान और श्रेष्ठ गुणों के अथाह महासागर",
+      "subtitle_english": "Ocean of Wisdom - an infinite reservoir of divine knowledge and virtues"
+    },
+    {
+      "start": 20.20,
+      "end": 26.00,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "ज्ञान गुन सागर यानी ज्ञान और अनेकों श्रेष्ठ गुणों का अथाह सागर",
+      "subtitle_english": "Gyan Guna Sagara signifies an unfathomable ocean of sacred consciousness"
+    },
+    {
+      "start": 26.00,
+      "end": 30.50,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "यहाँ भाव यह है कि हनुमान जी केवल अपार बल के स्वामी ही नहीं...",
+      "subtitle_english": "Here it signifies that Lord Hanuman is not merely a master of physical power..."
+    },
+    {
+      "start": 30.50,
+      "end": 38.50,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "...बल्कि ज्ञान, विवेक, विनम्रता और प्रभु श्री राम की अनन्य भक्ति से परिपूर्ण हैं",
+      "subtitle_english": "...but is embodiment of wisdom, discernment, humility, and supreme devotion to Sri Ram"
+    },
+    {
+      "start": 38.50,
+      "end": 45.00,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर।",
+      "subtitle_hindi": "जैसे सागर की गहराई को मापना असंभव है, वैसे ही उनके गुणों की कोई सीमा नहीं",
+      "subtitle_english": "Just as the depth of an ocean cannot be measured, his virtues are limitless"
+    },
+    {
+      "start": 45.00,
+      "end": 47.80,
+      "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "जय कपीस तिहुँ लोक उजागर - कपीस यानी वानरों के स्वामी",
+      "subtitle_english": "Kapisha means Lord of the Vanaras, master of the restless senses"
+    },
+    {
+      "start": 47.80,
+      "end": 52.20,
+      "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "...और तिहुँ लोक उजागर यानी जिनका यश तीनों लोकों में प्रकाशित है",
+      "subtitle_english": "...and Tihu Loka Ujagara means his divine light illuminates the Three Worlds"
+    },
+    {
+      "start": 52.20,
+      "end": 58.00,
+      "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "स्वर्ग (देवलोक), पृथ्वी (मनुष्यलोक) और पाताल — तीनों लोकों में उनकी महिमा प्रसिद्ध है",
+      "subtitle_english": "In Heaven (Swarga), Earth (Prithvi), and Netherworld (Patala), his glory shines"
+    },
+    {
+      "start": 58.00,
+      "end": 65.00,
+      "lyric_devanagari": "जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "हनुमान जी की महिमा इतनी महान है कि सम्पूर्ण ब्रह्मांड में उनका प्रकाश फैला हुआ है",
+      "subtitle_english": "Lord Hanuman's radiance and grace illuminate every corner of the cosmos"
+    },
+    {
+      "start": 65.00,
+      "end": 72.80,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "यह चौपाई असीम ज्ञान, श्रेष्ठ गुणों, अद्भुत भक्ति और महान यश की स्तुति करती है",
+      "subtitle_english": "Praising boundless wisdom, divine virtues, and supreme devotion"
+    },
+    {
+      "start": 72.80,
+      "end": 78.80,
+      "lyric_devanagari": "जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥",
+      "subtitle_hindi": "अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें और सब्सक्राइब करें",
+      "subtitle_english": "If this sacred meaning touched your heart, share with loved ones and subscribe"
+    },
+    {
+      "start": 78.80,
+      "end": 80.04,
+      "lyric_devanagari": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_english": "Jai Shree Ram! Victory to Lord Hanuman!"
     }
   ]
 }
