@@ -1,0 +1,255 @@
+{
+  "series_title": "हनुमान चालीसा रहस्य (Hanuman Chalisa Decoded)",
+  "episode": {
+    "number": 4,
+    "title_hindi": "चौपाई २: रामदूत अतुलित बल धामा, अंजनि-पुत्र पवनसुत नामा (The Seashore Short-Film)",
+    "title_english": "Chaupai 2: Envoy of Ram, Abode of Boundless Strength, Son of Anjana and the Wind God",
+    "chaupai_devanagari": "रामदूत अतुलित बल धामा।\nअंजनि-पुत्र पवनसुत नामा॥",
+    "chaupai_transliteration": "Rāmadūta Atulita Bala Dhāmā.\nAñjani-Putra Pavanasuta Nāmā.",
+    "total_duration_sec": 73.33,
+    "audio_file": "Episode_04_chaupai_02_audio.mp3",
+    "aspect_ratio": "9:16 (1080x1920 vertical reel, 16:9 widescreen letterbox)",
+    "framerate": 30
+  },
+  "shots": [
+    {
+      "id": "01",
+      "parent_beat": "01",
+      "duration": 8.30,
+      "narration_script": "रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥ एपिसोड 4 में आपका स्वागत है!",
+      "lyric_devanagari": "रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "रामदूत अतुलित बल धामा, अंजनि-पुत्र पवनसुत नामा। एपिसोड 4 में आपका स्वागत है!",
+      "subtitle_english": "Hail the envoy of Ram, abode of boundless strength; son of Anjana, child of the Wind God",
+      "shot_scale": "Act 1: Temple Sanctum Living Threshold (Series Hook)",
+      "camera_vector": "Slow, majestic unbroken dolly push into glowing sanctum past brass lamps",
+      "file": "hook_hanuman_sanctum_pushin.mp4"
+    },
+    {
+      "id": "02",
+      "parent_beat": "02",
+      "duration": 7.70,
+      "narration_script": "पिछले एपिसोड में हमने हनुमान जी के असीम ज्ञान, श्रेष्ठ गुणों और तीनों लोकों में फैली उनकी महिमा को समझा था।",
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "पिछले एपिसोड में: असीम ज्ञान, श्रेष्ठ गुण और त्रिलोक-व्यापी महिमा",
+      "subtitle_english": "In the previous episode: boundless wisdom, supreme virtues, and cosmic glory",
+      "shot_scale": "Act 1: Southern Seashore Cliff Establishing (Eye-Line Setup)",
+      "camera_vector": "Wide 24mm tracking glide across dark basalt cliff overlooking roaring sea toward distant horizon",
+      "file": "ep4_02_hanuman_seashore_cliff_gaze.mp4"
+    },
+    {
+      "id": "03",
+      "parent_beat": "03",
+      "duration": 7.24,
+      "narration_script": "चलिए, अब दूसरी चौपाई का अर्थ समझते हैं। पहली पंक्ति है— 'रामदूत अतुलित बल धामा'...",
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "पहली पंक्ति: 'रामदूत अतुलित बल धामा' - प्रभु श्रीराम के पावन दूत",
+      "subtitle_english": "First line: 'Ramdoot Atulit Bal Dhama' - the sacred envoy of Lord Ram",
+      "shot_scale": "Act 1: Ram-Doot Mudrika Vow (Gaze-to-Subject Eye-Line Match)",
+      "camera_vector": "Low-angle smooth push-in as Hanuman kneels, presses glowing signet ring to heart center",
+      "file": "ep4_03_hanuman_ramdoot_mudrika_vow.mp4"
+    },
+    {
+      "id": "04",
+      "parent_beat": "04",
+      "duration": 7.76,
+      "narration_script": "यहाँ 'रामदूत' का अर्थ है प्रभु श्रीराम के दूत, और 'अतुलित बल धामा' यानी— जिसकी शक्ति की कोई तुलना नहीं की जा सकती...",
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "अतुलित बल धामा: जिसकी शक्ति अतुलनीय है, जो अपार बल के भंडार हैं",
+      "subtitle_english": "Atulit Bal Dhama: incomparable power, inexhaustible reservoir of divine strength",
+      "shot_scale": "Act 2: Mace Impact & Golden Ground Shockwave (Action-to-Reaction Link)",
+      "camera_vector": "Dynamic low floor scrape tracking as golden Gada plants into basalt, radiating light fractures",
+      "file": "ep4_04_atulit_bal_gada_shockwave.mp4"
+    },
+    {
+      "id": "05",
+      "parent_beat": "05",
+      "duration": 11.43,
+      "narration_script": "...जो अपार बल के भंडार हैं। इस पंक्ति में तुलसीदास जी हनुमान जी की इसी अद्भुत शक्ति और श्रीराम के प्रति उनके समर्पण को नमन करते हैं।",
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "तुलसीदास जी अद्भुत शक्ति और श्रीराम के प्रति अनन्य समर्पण को नमन करते हैं",
+      "subtitle_english": "Bowing to extraordinary strength united with pure surrender to Lord Ram",
+      "shot_scale": "Act 2: Weathered Knuckles to Resolute Eyes (Macro Consequence)",
+      "camera_vector": "Tight macro probe glide across knuckles gripping golden handle, tilting smoothly to serene eyes",
+      "file": "ep4_05_hanuman_dhama_strength_macro.mp4"
+    },
+    {
+      "id": "06",
+      "parent_beat": "06",
+      "duration": 8.57,
+      "narration_script": "दूसरी पंक्ति है— 'अंजनि-पुत्र पवनसुत नामा'। इसमें 'अंजनि-पुत्र' का अर्थ है माता अंजनी के लाडले पुत्र...",
+      "lyric_devanagari": "अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "अंजनि-पुत्र: माता अंजनी के वात्सल्य और तपस्या से पोषित लाडले पुत्र",
+      "subtitle_english": "Anjani-Putra: beloved son nurtured by Mother Anjana's love and penance",
+      "shot_scale": "Act 3: Maternal Grace & Glowing Tilak (Emotional Bridge)",
+      "camera_vector": "Gentle upward tilt in warm morning light as Hanuman closes eyes in reverent memory of his mother",
+      "file": "ep4_06_anjani_putra_maternal_blessing.mp4"
+    },
+    {
+      "id": "07",
+      "parent_beat": "07",
+      "duration": 9.00,
+      "narration_script": "...और 'पवनसुत' यानी— पवन देव के दिव्य आशीर्वाद से जन्मे, पवनपुत्र। इस प्रकार, यह चौपाई हनुमान जी के अतुलनीय बल...",
+      "lyric_devanagari": "अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "पवनसुत: पवन देव के दिव्य आशीर्वाद से जन्मे साक्षात् पवनपुत्र",
+      "subtitle_english": "Pawansut: born through the divine grace of the Wind God, master of air",
+      "shot_scale": "Act 3: Wind Vortex & Billowing Cape (Elemental Consequence)",
+      "camera_vector": "Sweeping orbital crane arc as surging winds whip golden dust and leaves into spiral vortex",
+      "file": "ep4_07_pawansut_wind_vortex_silhouette.mp4"
+    },
+    {
+      "id": "08",
+      "parent_beat": "08",
+      "duration": 5.50,
+      "narration_script": "...श्रीराम के प्रति उनकी अटूट भक्ति और उनके दिव्य जन्म की स्तुति है।",
+      "lyric_devanagari": "रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "अतुलनीय बल, अटूट राम-भक्ति और दिव्य जन्म की समग्र स्तुति",
+      "subtitle_english": "Supreme synthesis: unshakeable devotion, matchless strength, and divine heritage",
+      "shot_scale": "Act 3: Cliff-Edge Oceanic Stance (Climactic Synthesis)",
+      "camera_vector": "Heroic low-angle pedestal rise as golden aura flares, poised for the ocean leap",
+      "file": "ep4_08_supreme_synthesis_bhakti_strength.mp4"
+    },
+    {
+      "id": "09a",
+      "parent_beat": "09",
+      "duration": 3.50,
+      "narration_script": "अगर यह भाव आपके दिल को छू गया हो, तो इसे अपनों के साथ शेयर करें...",
+      "lyric_devanagari": "अगला भाग: चौपाई ३ - महाबीर बिक्रम बजरंगी...",
+      "subtitle_hindi": "अगर यह भाव आपके दिल को छू गया हो, तो इसे अपनों के साथ शेयर करें,",
+      "subtitle_english": "If this sacred meaning touched your heart, share with loved ones,",
+      "shot_scale": "Act 4: Resonant Temple Bell Tolling (Outro Anchor)",
+      "camera_vector": "Dutch angle tracking swing with ringing bronze bell",
+      "file": "outro_temple_bell_ghanta.mp4"
+    },
+    {
+      "id": "09b",
+      "parent_beat": "09",
+      "duration": 2.80,
+      "narration_script": "...और चैनल को सब्सक्राइब ज़रूर करें।",
+      "lyric_devanagari": "अगला भाग: चौपाई ३ - महाबीर बिक्रम बजरंगी...",
+      "subtitle_hindi": "...और चैनल को सब्सक्राइब ज़रूर करें।",
+      "subtitle_english": "...and make sure to subscribe for upcoming Chaupais.",
+      "shot_scale": "Act 4: Twilight Courtyard Sea of Lamps (Outro Anchor)",
+      "camera_vector": "Slow sweeping crane rise over flickering courtyard clay lamps",
+      "file": "outro_temple_diyas_courtyard.mp4"
+    },
+    {
+      "id": "10",
+      "parent_beat": "10",
+      "duration": 1.53,
+      "narration_script": "जय श्री राम!",
+      "lyric_devanagari": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_english": "Jai Shree Ram! Victory to Lord Hanuman!",
+      "shot_scale": "Act 4: Saffron Flag Fluttering into Evening Constellations",
+      "camera_vector": "Dramatic upward tilt past waving saffron flag toward emerging stars",
+      "file": "outro_saffron_flag_stars.mp4"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.00,
+      "end": 2.86,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "रामदूत अतुलित बल धामा - श्रीराम के अनन्य दूत और अपार बल के धाम",
+      "subtitle_english": "Ramdoot: envoy of Lord Ram and reservoir of incomparable strength"
+    },
+    {
+      "start": 2.86,
+      "end": 5.66,
+      "lyric_devanagari": "अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "अंजनि-पुत्र पवनसुत नामा - माता अंजनी के लाडले और पवनपुत्र",
+      "subtitle_english": "Anjani-Putra Pawansut: beloved son of Anjana, divine child of the Wind God"
+    },
+    {
+      "start": 5.66,
+      "end": 8.30,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "एपिसोड 4 में आपका स्वागत है!",
+      "subtitle_english": "Welcome to Episode 4 of Hanuman Chalisa Decoded!"
+    },
+    {
+      "start": 8.30,
+      "end": 16.00,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "पिछले एपिसोड में हमने हनुमान जी के असीम ज्ञान और महिमा को समझा था",
+      "subtitle_english": "In the previous episode, we understood his infinite wisdom and glory"
+    },
+    {
+      "start": 16.00,
+      "end": 19.18,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "चलिए, अब दूसरी चौपाई का गूढ़ आध्यात्मिक अर्थ समझते हैं...",
+      "subtitle_english": "Now, let us decode the profound spiritual meaning of Chaupai 2..."
+    },
+    {
+      "start": 19.18,
+      "end": 23.24,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "पहली पंक्ति है— 'रामदूत अतुलित बल धामा'",
+      "subtitle_english": "The first line proclaims: 'Ramdoot Atulit Bal Dhama'"
+    },
+    {
+      "start": 23.24,
+      "end": 27.80,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "यहाँ 'रामदूत' का अर्थ है प्रभु श्रीराम के पावन और समर्पित दूत...",
+      "subtitle_english": "Here 'Ramdoot' signifies the supreme, trusted emissary of Lord Ram..."
+    },
+    {
+      "start": 27.80,
+      "end": 35.18,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "...और 'अतुलित बल धामा' यानी— जिनकी शक्ति अतुलनीय है, जो अपार बल के भंडार हैं",
+      "subtitle_english": "...and 'Atulit Bal Dhama' means an inexhaustible reservoir of boundless strength"
+    },
+    {
+      "start": 35.18,
+      "end": 42.43,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा।",
+      "subtitle_hindi": "तुलसीदास जी हनुमान जी की इसी अद्भुत शक्ति और श्रीराम के प्रति समर्पण को नमन करते हैं",
+      "subtitle_english": "Bowing to extraordinary strength united with pure surrender to Lord Ram"
+    },
+    {
+      "start": 42.43,
+      "end": 46.50,
+      "lyric_devanagari": "अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "दूसरी पंक्ति है— 'अंजनि-पुत्र पवनसुत नामा'",
+      "subtitle_english": "The second line proclaims: 'Anjani-Putra Pawansut Nama'"
+    },
+    {
+      "start": 46.50,
+      "end": 51.00,
+      "lyric_devanagari": "अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "'अंजनि-पुत्र' का अर्थ है माता अंजनी के तप और वात्सल्य से पोषित लाडले पुत्र...",
+      "subtitle_english": "'Anjani-Putra' honors his mother Anjana's love and austere penance..."
+    },
+    {
+      "start": 51.00,
+      "end": 56.70,
+      "lyric_devanagari": "अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "...और 'पवनसुत' यानी— पवन देव के दिव्य आशीर्वाद से जन्मे, साक्षात् पवनपुत्र",
+      "subtitle_english": "...and 'Pawansut' signifies born through the divine blessings of the Wind God"
+    },
+    {
+      "start": 56.70,
+      "end": 65.50,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "यह चौपाई हनुमान जी के अतुलनीय बल, अटूट राम-भक्ति और उनके दिव्य जन्म की स्तुति है",
+      "subtitle_english": "Praising his incomparable strength, unshakeable devotion, and divine birth"
+    },
+    {
+      "start": 65.50,
+      "end": 72.18,
+      "lyric_devanagari": "रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥",
+      "subtitle_hindi": "अगर यह भाव आपके दिल को छू गया हो, तो अपनों के साथ शेयर करें और सब्सक्राइब ज़रूर करें",
+      "subtitle_english": "If this sacred meaning touched your heart, share with loved ones and subscribe"
+    },
+    {
+      "start": 72.18,
+      "end": 73.33,
+      "lyric_devanagari": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_english": "Jai Shree Ram! Victory to Lord Hanuman!"
+    }
+  ]
+}

@@ -16,51 +16,48 @@ Style: EnglishTrans,Arial,26,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:02.75,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:00.00,0:00:02.75,HindiBottom,,0,0,0,,जय हनुमान ज्ञान गुन सागर - अगाध ज्ञान और अनंत गुणों के महासागर
-Dialogue: 0,0:00:00.00,0:00:02.75,EnglishTrans,,0,0,0,,Victory to Lord Hanuman, the boundless ocean of wisdom and virtues
-Dialogue: 0,0:00:02.75,0:00:05.50,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:02.75,0:00:05.50,HindiBottom,,0,0,0,,जय कपीस तिहुँ लोक उजागर - तीनों लोकों को प्रकाशित करने वाले कपीश्वर
-Dialogue: 0,0:00:02.75,0:00:05.50,EnglishTrans,,0,0,0,,Hail the Lord of the Vanaras, whose glory illuminates all three worlds
-Dialogue: 0,0:00:05.50,0:00:14.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:05.50,0:00:14.50,HindiBottom,,0,0,0,,पिछले एपिसोड में दोहे के माध्यम से बल, बुद्धि और विद्या की प्रार्थना की थी
-Dialogue: 0,0:00:05.50,0:00:14.50,EnglishTrans,,0,0,0,,In the opening Doha, we prayed for strength, intellect, and divine knowledge
-Dialogue: 0,0:00:14.50,0:00:17.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:14.50,0:00:17.50,HindiBottom,,0,0,0,,अब पहली चौपाई के गूढ़ आध्यात्मिक रहस्य को समझते हैं...
-Dialogue: 0,0:00:14.50,0:00:17.50,EnglishTrans,,0,0,0,,Now let us decode the profound spiritual meaning of Chaupai 1...
-Dialogue: 0,0:00:17.50,0:00:20.20,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:17.50,0:00:20.20,HindiBottom,,0,0,0,,जय हनुमान ज्ञान गुन सागर - ज्ञान और श्रेष्ठ गुणों के अथाह महासागर
-Dialogue: 0,0:00:17.50,0:00:20.20,EnglishTrans,,0,0,0,,Ocean of Wisdom - an infinite reservoir of divine knowledge and virtues
-Dialogue: 0,0:00:20.20,0:00:26.00,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:20.20,0:00:26.00,HindiBottom,,0,0,0,,ज्ञान गुन सागर यानी ज्ञान और अनेकों श्रेष्ठ गुणों का अथाह सागर
-Dialogue: 0,0:00:20.20,0:00:26.00,EnglishTrans,,0,0,0,,Gyan Guna Sagara signifies an unfathomable ocean of sacred consciousness
-Dialogue: 0,0:00:26.00,0:00:30.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:26.00,0:00:30.50,HindiBottom,,0,0,0,,यहाँ भाव यह है कि हनुमान जी केवल अपार बल के स्वामी ही नहीं...
-Dialogue: 0,0:00:26.00,0:00:30.50,EnglishTrans,,0,0,0,,Here it signifies that Lord Hanuman is not merely a master of physical power...
-Dialogue: 0,0:00:30.50,0:00:38.50,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:30.50,0:00:38.50,HindiBottom,,0,0,0,,...बल्कि ज्ञान, विवेक, विनम्रता और प्रभु श्री राम की अनन्य भक्ति से परिपूर्ण हैं
-Dialogue: 0,0:00:30.50,0:00:38.50,EnglishTrans,,0,0,0,,...but is embodiment of wisdom, discernment, humility, and supreme devotion to Sri Ram
-Dialogue: 0,0:00:38.50,0:00:45.00,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर।
-Dialogue: 1,0:00:38.50,0:00:45.00,HindiBottom,,0,0,0,,जैसे सागर की गहराई को मापना असंभव है, वैसे ही उनके गुणों की कोई सीमा नहीं
-Dialogue: 0,0:00:38.50,0:00:45.00,EnglishTrans,,0,0,0,,Just as the depth of an ocean cannot be measured, his virtues are limitless
-Dialogue: 0,0:00:45.00,0:00:47.80,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:45.00,0:00:47.80,HindiBottom,,0,0,0,,जय कपीस तिहुँ लोक उजागर - कपीस यानी वानरों के स्वामी
-Dialogue: 0,0:00:45.00,0:00:47.80,EnglishTrans,,0,0,0,,Kapisha means Lord of the Vanaras, master of the restless senses
-Dialogue: 0,0:00:47.80,0:00:52.20,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:47.80,0:00:52.20,HindiBottom,,0,0,0,,...और तिहुँ लोक उजागर यानी जिनका यश तीनों लोकों में प्रकाशित है
-Dialogue: 0,0:00:47.80,0:00:52.20,EnglishTrans,,0,0,0,,...and Tihu Loka Ujagara means his divine light illuminates the Three Worlds
-Dialogue: 0,0:00:52.20,0:00:58.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:52.20,0:00:58.00,HindiBottom,,0,0,0,,स्वर्ग (देवलोक), पृथ्वी (मनुष्यलोक) और पाताल - तीनों लोकों में उनकी महिमा प्रसिद्ध है
-Dialogue: 0,0:00:52.20,0:00:58.00,EnglishTrans,,0,0,0,,In Heaven (Swarga), Earth (Prithvi), and Netherworld (Patala), his glory shines
-Dialogue: 0,0:00:58.00,0:01:05.00,DohaTop,,0,0,0,,जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:00:58.00,0:01:05.00,HindiBottom,,0,0,0,,हनुमान जी की महिमा इतनी महान है कि सम्पूर्ण ब्रह्मांड में उनका प्रकाश फैला हुआ है
-Dialogue: 0,0:00:58.00,0:01:05.00,EnglishTrans,,0,0,0,,Lord Hanuman's radiance and grace illuminate every corner of the cosmos
-Dialogue: 0,0:01:05.00,0:01:12.80,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:01:05.00,0:01:12.80,HindiBottom,,0,0,0,,यह चौपाई असीम ज्ञान, श्रेष्ठ गुणों, अद्भुत भक्ति और महान यश की स्तुति करती है
-Dialogue: 0,0:01:05.00,0:01:12.80,EnglishTrans,,0,0,0,,Praising boundless wisdom, divine virtues, and supreme devotion
-Dialogue: 0,0:01:12.80,0:01:18.80,DohaTop,,0,0,0,,जय हनुमान ज्ञान गुन सागर। जय कपीस तिहुँ लोक उजागर॥
-Dialogue: 1,0:01:12.80,0:01:18.80,HindiBottom,,0,0,0,,अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें और सब्सक्राइब करें
-Dialogue: 0,0:01:12.80,0:01:18.80,EnglishTrans,,0,0,0,,If this sacred meaning touched your heart, share with loved ones and subscribe
-Dialogue: 0,0:01:18.80,0:01:20.04,DohaTop,,0,0,0,,जय श्री राम! जय वीर हनुमान!
-Dialogue: 1,0:01:18.80,0:01:20.04,HindiBottom,,0,0,0,,जय श्री राम! जय वीर हनुमान!
-Dialogue: 0,0:01:18.80,0:01:20.04,EnglishTrans,,0,0,0,,Jai Shree Ram! Victory to Lord Hanuman!
+Dialogue: 0,0:00:00.00,0:00:02.86,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:00.00,0:00:02.86,HindiBottom,,0,0,0,,रामदूत अतुलित बल धामा - श्रीराम के अनन्य दूत और अपार बल के धाम
+Dialogue: 0,0:00:00.00,0:00:02.86,EnglishTrans,,0,0,0,,Ramdoot: envoy of Lord Ram and reservoir of incomparable strength
+Dialogue: 0,0:00:02.86,0:00:05.66,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:00:02.86,0:00:05.66,HindiBottom,,0,0,0,,अंजनि-पुत्र पवनसुत नामा - माता अंजनी के लाडले और पवनपुत्र
+Dialogue: 0,0:00:02.86,0:00:05.66,EnglishTrans,,0,0,0,,Anjani-Putra Pawansut: beloved son of Anjana, divine child of the Wind God
+Dialogue: 0,0:00:05.66,0:00:08.30,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:00:05.66,0:00:08.30,HindiBottom,,0,0,0,,एपिसोड 4 में आपका स्वागत है!
+Dialogue: 0,0:00:05.66,0:00:08.30,EnglishTrans,,0,0,0,,Welcome to Episode 4 of Hanuman Chalisa Decoded!
+Dialogue: 0,0:00:08.30,0:00:16.00,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:08.30,0:00:16.00,HindiBottom,,0,0,0,,पिछले एपिसोड में हमने हनुमान जी के असीम ज्ञान और महिमा को समझा था
+Dialogue: 0,0:00:08.30,0:00:16.00,EnglishTrans,,0,0,0,,In the previous episode, we understood his infinite wisdom and glory
+Dialogue: 0,0:00:16.00,0:00:19.18,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:16.00,0:00:19.18,HindiBottom,,0,0,0,,चलिए, अब दूसरी चौपाई का गूढ़ आध्यात्मिक अर्थ समझते हैं...
+Dialogue: 0,0:00:16.00,0:00:19.18,EnglishTrans,,0,0,0,,Now, let us decode the profound spiritual meaning of Chaupai 2...
+Dialogue: 0,0:00:19.18,0:00:23.24,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:19.18,0:00:23.24,HindiBottom,,0,0,0,,पहली पंक्ति है- 'रामदूत अतुलित बल धामा'
+Dialogue: 0,0:00:19.18,0:00:23.24,EnglishTrans,,0,0,0,,The first line proclaims: 'Ramdoot Atulit Bal Dhama'
+Dialogue: 0,0:00:23.24,0:00:27.80,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:23.24,0:00:27.80,HindiBottom,,0,0,0,,यहाँ 'रामदूत' का अर्थ है प्रभु श्रीराम के पावन और समर्पित दूत...
+Dialogue: 0,0:00:23.24,0:00:27.80,EnglishTrans,,0,0,0,,Here 'Ramdoot' signifies the supreme, trusted emissary of Lord Ram...
+Dialogue: 0,0:00:27.80,0:00:35.18,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:27.80,0:00:35.18,HindiBottom,,0,0,0,,...और 'अतुलित बल धामा' यानी- जिनकी शक्ति अतुलनीय है, जो अपार बल के भंडार हैं
+Dialogue: 0,0:00:27.80,0:00:35.18,EnglishTrans,,0,0,0,,...and 'Atulit Bal Dhama' means an inexhaustible reservoir of boundless strength
+Dialogue: 0,0:00:35.18,0:00:42.43,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
+Dialogue: 1,0:00:35.18,0:00:42.43,HindiBottom,,0,0,0,,तुलसीदास जी हनुमान जी की इसी अद्भुत शक्ति और श्रीराम के प्रति समर्पण को नमन करते हैं
+Dialogue: 0,0:00:35.18,0:00:42.43,EnglishTrans,,0,0,0,,Bowing to extraordinary strength united with pure surrender to Lord Ram
+Dialogue: 0,0:00:42.43,0:00:46.50,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:00:42.43,0:00:46.50,HindiBottom,,0,0,0,,दूसरी पंक्ति है- 'अंजनि-पुत्र पवनसुत नामा'
+Dialogue: 0,0:00:42.43,0:00:46.50,EnglishTrans,,0,0,0,,The second line proclaims: 'Anjani-Putra Pawansut Nama'
+Dialogue: 0,0:00:46.50,0:00:51.00,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:00:46.50,0:00:51.00,HindiBottom,,0,0,0,,'अंजनि-पुत्र' का अर्थ है माता अंजनी के तप और वात्सल्य से पोषित लाडले पुत्र...
+Dialogue: 0,0:00:46.50,0:00:51.00,EnglishTrans,,0,0,0,,'Anjani-Putra' honors his mother Anjana's love and austere penance...
+Dialogue: 0,0:00:51.00,0:00:56.70,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:00:51.00,0:00:56.70,HindiBottom,,0,0,0,,...और 'पवनसुत' यानी- पवन देव के दिव्य आशीर्वाद से जन्मे, साक्षात् पवनपुत्र
+Dialogue: 0,0:00:51.00,0:00:56.70,EnglishTrans,,0,0,0,,...and 'Pawansut' signifies born through the divine blessings of the Wind God
+Dialogue: 0,0:00:56.70,0:01:05.50,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:00:56.70,0:01:05.50,HindiBottom,,0,0,0,,यह चौपाई हनुमान जी के अतुलनीय बल, अटूट राम-भक्ति और उनके दिव्य जन्म की स्तुति है
+Dialogue: 0,0:00:56.70,0:01:05.50,EnglishTrans,,0,0,0,,Praising his incomparable strength, unshakeable devotion, and divine birth
+Dialogue: 0,0:01:05.50,0:01:12.18,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥
+Dialogue: 1,0:01:05.50,0:01:12.18,HindiBottom,,0,0,0,,अगर यह भाव आपके दिल को छू गया हो, तो अपनों के साथ शेयर करें और सब्सक्राइब ज़रूर करें
+Dialogue: 0,0:01:05.50,0:01:12.18,EnglishTrans,,0,0,0,,If this sacred meaning touched your heart, share with loved ones and subscribe
+Dialogue: 0,0:01:12.18,0:01:13.33,DohaTop,,0,0,0,,जय श्री राम! जय वीर हनुमान!
+Dialogue: 1,0:01:12.18,0:01:13.33,HindiBottom,,0,0,0,,जय श्री राम! जय वीर हनुमान!
+Dialogue: 0,0:01:12.18,0:01:13.33,EnglishTrans,,0,0,0,,Jai Shree Ram! Victory to Lord Hanuman!
