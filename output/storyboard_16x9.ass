@@ -16,48 +16,51 @@ Style: EnglishTrans,Arial,26,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:02.86,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:00.00,0:00:02.86,HindiBottom,,0,0,0,,रामदूत अतुलित बल धामा - श्रीराम के अनन्य दूत और अपार बल के धाम
-Dialogue: 0,0:00:00.00,0:00:02.86,EnglishTrans,,0,0,0,,Ramdoot: envoy of Lord Ram and reservoir of incomparable strength
-Dialogue: 0,0:00:02.86,0:00:05.66,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:00:02.86,0:00:05.66,HindiBottom,,0,0,0,,अंजनि-पुत्र पवनसुत नामा - माता अंजनी के लाडले और पवनपुत्र
-Dialogue: 0,0:00:02.86,0:00:05.66,EnglishTrans,,0,0,0,,Anjani-Putra Pawansut: beloved son of Anjana, divine child of the Wind God
-Dialogue: 0,0:00:05.66,0:00:08.30,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:00:05.66,0:00:08.30,HindiBottom,,0,0,0,,एपिसोड 4 में आपका स्वागत है!
-Dialogue: 0,0:00:05.66,0:00:08.30,EnglishTrans,,0,0,0,,Welcome to Episode 4 of Hanuman Chalisa Decoded!
-Dialogue: 0,0:00:08.30,0:00:16.00,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:08.30,0:00:16.00,HindiBottom,,0,0,0,,पिछले एपिसोड में हमने हनुमान जी के असीम ज्ञान और महिमा को समझा था
-Dialogue: 0,0:00:08.30,0:00:16.00,EnglishTrans,,0,0,0,,In the previous episode, we understood his infinite wisdom and glory
-Dialogue: 0,0:00:16.00,0:00:19.18,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:16.00,0:00:19.18,HindiBottom,,0,0,0,,चलिए, अब दूसरी चौपाई का गूढ़ आध्यात्मिक अर्थ समझते हैं...
-Dialogue: 0,0:00:16.00,0:00:19.18,EnglishTrans,,0,0,0,,Now, let us decode the profound spiritual meaning of Chaupai 2...
-Dialogue: 0,0:00:19.18,0:00:23.24,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:19.18,0:00:23.24,HindiBottom,,0,0,0,,पहली पंक्ति है- 'रामदूत अतुलित बल धामा'
-Dialogue: 0,0:00:19.18,0:00:23.24,EnglishTrans,,0,0,0,,The first line proclaims: 'Ramdoot Atulit Bal Dhama'
-Dialogue: 0,0:00:23.24,0:00:27.80,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:23.24,0:00:27.80,HindiBottom,,0,0,0,,यहाँ 'रामदूत' का अर्थ है प्रभु श्रीराम के पावन और समर्पित दूत...
-Dialogue: 0,0:00:23.24,0:00:27.80,EnglishTrans,,0,0,0,,Here 'Ramdoot' signifies the supreme, trusted emissary of Lord Ram...
-Dialogue: 0,0:00:27.80,0:00:35.18,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:27.80,0:00:35.18,HindiBottom,,0,0,0,,...और 'अतुलित बल धामा' यानी- जिनकी शक्ति अतुलनीय है, जो अपार बल के भंडार हैं
-Dialogue: 0,0:00:27.80,0:00:35.18,EnglishTrans,,0,0,0,,...and 'Atulit Bal Dhama' means an inexhaustible reservoir of boundless strength
-Dialogue: 0,0:00:35.18,0:00:42.43,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा।
-Dialogue: 1,0:00:35.18,0:00:42.43,HindiBottom,,0,0,0,,तुलसीदास जी हनुमान जी की इसी अद्भुत शक्ति और श्रीराम के प्रति समर्पण को नमन करते हैं
-Dialogue: 0,0:00:35.18,0:00:42.43,EnglishTrans,,0,0,0,,Bowing to extraordinary strength united with pure surrender to Lord Ram
-Dialogue: 0,0:00:42.43,0:00:46.50,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:00:42.43,0:00:46.50,HindiBottom,,0,0,0,,दूसरी पंक्ति है- 'अंजनि-पुत्र पवनसुत नामा'
-Dialogue: 0,0:00:42.43,0:00:46.50,EnglishTrans,,0,0,0,,The second line proclaims: 'Anjani-Putra Pawansut Nama'
-Dialogue: 0,0:00:46.50,0:00:51.00,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:00:46.50,0:00:51.00,HindiBottom,,0,0,0,,'अंजनि-पुत्र' का अर्थ है माता अंजनी के तप और वात्सल्य से पोषित लाडले पुत्र...
-Dialogue: 0,0:00:46.50,0:00:51.00,EnglishTrans,,0,0,0,,'Anjani-Putra' honors his mother Anjana's love and austere penance...
-Dialogue: 0,0:00:51.00,0:00:56.70,DohaTop,,0,0,0,,अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:00:51.00,0:00:56.70,HindiBottom,,0,0,0,,...और 'पवनसुत' यानी- पवन देव के दिव्य आशीर्वाद से जन्मे, साक्षात् पवनपुत्र
-Dialogue: 0,0:00:51.00,0:00:56.70,EnglishTrans,,0,0,0,,...and 'Pawansut' signifies born through the divine blessings of the Wind God
-Dialogue: 0,0:00:56.70,0:01:05.50,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:00:56.70,0:01:05.50,HindiBottom,,0,0,0,,यह चौपाई हनुमान जी के अतुलनीय बल, अटूट राम-भक्ति और उनके दिव्य जन्म की स्तुति है
-Dialogue: 0,0:00:56.70,0:01:05.50,EnglishTrans,,0,0,0,,Praising his incomparable strength, unshakeable devotion, and divine birth
-Dialogue: 0,0:01:05.50,0:01:12.18,DohaTop,,0,0,0,,रामदूत अतुलित बल धामा। अंजनि-पुत्र पवनसुत नामा॥
-Dialogue: 1,0:01:05.50,0:01:12.18,HindiBottom,,0,0,0,,अगर यह भाव आपके दिल को छू गया हो, तो अपनों के साथ शेयर करें और सब्सक्राइब ज़रूर करें
-Dialogue: 0,0:01:05.50,0:01:12.18,EnglishTrans,,0,0,0,,If this sacred meaning touched your heart, share with loved ones and subscribe
-Dialogue: 0,0:01:12.18,0:01:13.33,DohaTop,,0,0,0,,जय श्री राम! जय वीर हनुमान!
-Dialogue: 1,0:01:12.18,0:01:13.33,HindiBottom,,0,0,0,,जय श्री राम! जय वीर हनुमान!
-Dialogue: 0,0:01:12.18,0:01:13.33,EnglishTrans,,0,0,0,,Jai Shree Ram! Victory to Lord Hanuman!
+Dialogue: 0,0:00:00.00,0:00:02.20,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:00.00,0:00:02.20,HindiBottom,,0,0,0,,महाबीर बिक्रम बजरंगी - अद्भुत पराक्रम और वज्र-तुल्य बलशाली
+Dialogue: 0,0:00:00.00,0:00:02.20,EnglishTrans,,0,0,0,,Mahavir Bikram Bajrangi: heroic, mighty, and thunderbolt-bodied
+Dialogue: 0,0:00:02.20,0:00:04.90,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:02.20,0:00:04.90,HindiBottom,,0,0,0,,कुमति निवार सुमति के संगी - कुबुद्धि हरने वाले और सद्बुद्धि के संगी
+Dialogue: 0,0:00:02.20,0:00:04.90,EnglishTrans,,0,0,0,,Kumati Nivar Sumati Ke Sangi: dispeller of delusion, companion of wisdom
+Dialogue: 0,0:00:04.90,0:00:07.60,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:04.90,0:00:07.60,HindiBottom,,0,0,0,,एपिसोड 5 में आपका स्वागत है!
+Dialogue: 0,0:00:04.90,0:00:07.60,EnglishTrans,,0,0,0,,Welcome to Episode 5 of Hanuman Chalisa Decoded!
+Dialogue: 0,0:00:07.60,0:00:16.50,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:07.60,0:00:16.50,HindiBottom,,0,0,0,,पिछले एपिसोड में हमने उनके अतुलनीय बल, राम-भक्ति और दिव्य स्वरूप को समझा
+Dialogue: 0,0:00:07.60,0:00:16.50,EnglishTrans,,0,0,0,,Previously, we understood his matchless strength and surrender to Sri Ram
+Dialogue: 0,0:00:16.50,0:00:19.30,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:16.50,0:00:19.30,HindiBottom,,0,0,0,,अब तीसरी चौपाई के गूढ़ आध्यात्मिक अर्थ को समझते हैं...
+Dialogue: 0,0:00:16.50,0:00:19.30,EnglishTrans,,0,0,0,,Now let us decode the sacred meaning of Chaupai 3...
+Dialogue: 0,0:00:19.30,0:00:24.20,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:19.30,0:00:24.20,HindiBottom,,0,0,0,,'महाबीर' यानी महान वीर, जो हर असंभव कार्य को संभव करते हैं...
+Dialogue: 0,0:00:19.30,0:00:24.20,EnglishTrans,,0,0,0,,'Mahavir' signifies the supreme warrior who conquers every impossibility...
+Dialogue: 0,0:00:24.20,0:00:27.10,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:24.20,0:00:27.10,HindiBottom,,0,0,0,,...'बिक्रम' यानी अद्भुत पराक्रम और अदम्य शौर्य,
+Dialogue: 0,0:00:24.20,0:00:27.10,EnglishTrans,,0,0,0,,...'Bikram' denotes extraordinary prowess and fearless courage,
+Dialogue: 0,0:00:27.10,0:00:31.10,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:27.10,0:00:31.10,HindiBottom,,0,0,0,,...और 'बजरंगी' यानी वज्र के समान अजेय और बलशाली शरीर वाले!
+Dialogue: 0,0:00:27.10,0:00:31.10,EnglishTrans,,0,0,0,,...and 'Bajrangi' means radiant with the invincible strength of a thunderbolt!
+Dialogue: 0,0:00:31.10,0:00:38.40,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:31.10,0:00:38.40,HindiBottom,,0,0,0,,तुलसीदास जी उनके अद्भुत साहस, शक्ति और दिव्य पराक्रम को नमन करते हैं
+Dialogue: 0,0:00:31.10,0:00:38.40,EnglishTrans,,0,0,0,,Tulsidas ji bows to his extraordinary courage, strength, and heroic glory
+Dialogue: 0,0:00:38.40,0:00:41.10,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:38.40,0:00:41.10,HindiBottom,,0,0,0,,दूसरी पंक्ति है- 'कुमति निवार सुमति के संगी'
+Dialogue: 0,0:00:38.40,0:00:41.10,EnglishTrans,,0,0,0,,The second line proclaims: 'Kumati Nivar Sumati Ke Sangi'
+Dialogue: 0,0:00:41.10,0:00:44.00,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:41.10,0:00:44.00,HindiBottom,,0,0,0,,यहाँ 'कुमति' का अर्थ है बुरी, भ्रमित या गलत मार्ग दिखाने वाली बुद्धि...
+Dialogue: 0,0:00:41.10,0:00:44.00,EnglishTrans,,0,0,0,,Here 'Kumati' refers to clouded, misguided thinking steeped in ignorance...
+Dialogue: 0,0:00:44.00,0:00:47.20,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:44.00,0:00:47.20,HindiBottom,,0,0,0,,...और 'सुमति' यानी अच्छी, निर्मल और सही मार्ग दिखाने वाली सद्बुद्धि!
+Dialogue: 0,0:00:44.00,0:00:47.20,EnglishTrans,,0,0,0,,...while 'Sumati' means pure, discerning intellect aligned with truth!
+Dialogue: 0,0:00:47.20,0:00:54.20,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:47.20,0:00:54.20,HindiBottom,,0,0,0,,तुलसीदास जी प्रार्थना करते हैं- हमारी कुमति दूर करें और सुमति का मार्ग दिखाएँ
+Dialogue: 0,0:00:47.20,0:00:54.20,EnglishTrans,,0,0,0,,Praying to Hanuman: dispel our delusion and guide us toward clarity
+Dialogue: 0,0:00:54.20,0:01:00.40,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:54.20,0:01:00.40,HindiBottom,,0,0,0,,यह चौपाई उनके पराक्रम और सद्बुद्धि प्रदान करने वाले स्वरूप की पावन स्तुति है
+Dialogue: 0,0:00:54.20,0:01:00.40,EnglishTrans,,0,0,0,,Praising both his invincible valor and his grace of awakened wisdom
+Dialogue: 0,0:01:00.40,0:01:06.50,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:01:00.40,0:01:06.50,HindiBottom,,0,0,0,,अगर यह भाव आपके दिल तक पहुँचा, तो अपनों से शेयर करें और सब्सक्राइब करें
+Dialogue: 0,0:01:00.40,0:01:06.50,EnglishTrans,,0,0,0,,If this sacred meaning touched your heart, share with loved ones and subscribe
+Dialogue: 0,0:01:06.50,0:01:07.87,DohaTop,,0,0,0,,जय श्री राम! जय वीर हनुमान!
+Dialogue: 1,0:01:06.50,0:01:07.87,HindiBottom,,0,0,0,,जय श्री राम! जय वीर हनुमान!
+Dialogue: 0,0:01:06.50,0:01:07.87,EnglishTrans,,0,0,0,,Jai Shree Ram! Victory to Lord Hanuman!

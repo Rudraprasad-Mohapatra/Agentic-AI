@@ -647,6 +647,11 @@ def main():
     ACTIVE_RAW_DIRS.append(COMMON_CLIPS_DIR)
     ACTIVE_RAW_DIRS.append(LEGACY_RAW_CLIPS_DIR)
 
+    # Cross-episode reusable library fallback (episodes/*/raw_clips)
+    for sib_raw in sorted((BASE_DIR / "episodes").glob("*/raw_clips")):
+        if sib_raw not in ACTIVE_RAW_DIRS and sib_raw.is_dir():
+            ACTIVE_RAW_DIRS.append(sib_raw)
+
     ACTIVE_AUDIO_DIRS.append(COMMON_AUDIO_DIR)
     ACTIVE_AUDIO_DIRS.append(LEGACY_AUDIO_DIR)
 

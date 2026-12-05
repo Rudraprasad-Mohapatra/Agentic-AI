@@ -1,0 +1,347 @@
+{
+  "series_title": "हनुमान चालीसा रहस्य (Hanuman Chalisa Decoded)",
+  "episode": {
+    "number": 5,
+    "title_hindi": "चौपाई ३: महाबीर बिक्रम बजरंगी, कुमति निवार सुमति के संगी",
+    "title_english": "Chaupai 3: Heroic Vajra-Bodied Warrior & Dispeller of Ignorance",
+    "chaupai_devanagari": "महाबीर बिक्रम बजरंगी।\nकुमति निवार सुमति के संगी॥",
+    "chaupai_transliteration": "Mahābīra Bikrama Bajarangī.\nKumati Nivāra Sumati Ke Sangī.",
+    "total_duration_sec": 67.87,
+    "audio_file": "Episode_05_chaupai_03_audio.mp3",
+    "aspect_ratio": "9:16 (1080x1920 vertical reel, 16:9 widescreen letterbox)",
+    "framerate": 30
+  },
+  "shots": [
+    {
+      "id": "01a",
+      "parent_beat": "01",
+      "duration": 3.80,
+      "narration_script": "महाबीर बिक्रम बजरंगी।",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "महाबीर बिक्रम बजरंगी - अद्भुत पराक्रम और वज्र-तुल्य बलशाली",
+      "subtitle_english": "Mahavir Bikram Bajrangi: heroic, mighty, and thunderbolt-bodied",
+      "shot_scale": "Act 1: Fresh Storm-Aura Opening Hook (Zero Sanctum Reuse)",
+      "camera_vector": "Orbital tracking arc as celestial wind & embers swirl around Hanuman",
+      "file": "ep4_07_pawansut_wind_vortex_silhouette.mp4"
+    },
+    {
+      "id": "01b",
+      "parent_beat": "01",
+      "duration": 3.80,
+      "narration_script": "कुमति निवार सुमति के संगी॥ एपिसोड 5 में आपका स्वागत है!",
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "कुमति निवार सुमति के संगी। एपिसोड 5 में आपका स्वागत है!",
+      "subtitle_english": "Dispeller of delusion, companion of pure wisdom. Welcome to Episode 5!",
+      "shot_scale": "Act 1: Skyward Thunderbolt Ascent (Opening Hook Part 2)",
+      "camera_vector": "Heroic low-angle ascent with blazing golden halo and Gada",
+      "file": "ep4_08_supreme_synthesis_bhakti_strength.mp4"
+    },
+    {
+      "id": "02a",
+      "parent_beat": "02",
+      "duration": 4.50,
+      "narration_script": "पिछले एपिसोड में हमने हनुमान जी के अतुलनीय बल, प्रभु श्रीराम के प्रति उनके समर्पण...",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "पिछले एपिसोड में: अतुलनीय बल और प्रभु श्रीराम के प्रति समर्पण",
+      "subtitle_english": "In the previous episode: matchless strength and pure surrender to Lord Ram",
+      "shot_scale": "Ep 4 Continuity Recap (Ram-Doot Mudrika Pledge)",
+      "camera_vector": "Hanuman kneeling pressing glowing signet ring to heart center",
+      "file": "ep4_03_hanuman_ramdoot_mudrika_vow.mp4"
+    },
+    {
+      "id": "02b",
+      "parent_beat": "02",
+      "duration": 4.50,
+      "narration_script": "...और उनके दिव्य स्वरूप को समझा।",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "...और उनके दिव्य, करुणामय स्वरूप को समझा",
+      "subtitle_english": "...and understood his serene, divine countenance",
+      "shot_scale": "Serene Anjali Mudra Close-Medium (Existing Ep 1 Anchor)",
+      "camera_vector": "Slow reverent push-in amidst floating golden light particles",
+      "file": "04_God_Lord_Hanuman_looking_up_serenely_b0383910.mp4"
+    },
+    {
+      "id": "03",
+      "parent_beat": "03",
+      "duration": 7.60,
+      "narration_script": "अब तीसरी चौपाई को समझते हैं— 'महाबीर बिक्रम बजरंगी'। 'महावीर' यानी महान वीर...",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "महाबीर: अदम्य साहस और अतुल्य वीरता के महानायक",
+      "subtitle_english": "Mahavir: the supreme hero of boundless courage and valor",
+      "shot_scale": "Heroic Low-Angle Cliff Valor (Reused Ep 3 Kapisha Anchor)",
+      "camera_vector": "Tracking arc around Lord Hanuman holding golden Gada atop ancient mountain cliff",
+      "file": "ep3_05_kapisha_vanara_king_kishkindha.mp4"
+    },
+    {
+      "id": "04a",
+      "parent_beat": "04",
+      "duration": 3.40,
+      "narration_script": "'बिक्रम' यानी अद्भुत पराक्रम...",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "बिक्रम: अद्भुत पराक्रम और दिव्य शौर्य",
+      "subtitle_english": "Bikram: extraordinary prowess and fearless heroic feats",
+      "shot_scale": "Vajra Golden Gada Macro (Reused Ep 2 Anchor)",
+      "camera_vector": "Low-angle tracking upward along glowing carved golden Gada",
+      "file": "ep2_04a_golden_gada_vajra_strength.mp4"
+    },
+    {
+      "id": "04b",
+      "parent_beat": "04",
+      "duration": 3.60,
+      "fit_duration": true,
+      "narration_script": "और 'बजरंगी' यानी— वज्र के समान बलशाली शरीर वाले।",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "बजरंगी: वज्र के समान अजेय और बलशाली शरीर वाले",
+      "subtitle_english": "Bajrangi: invincible body forged with thunderbolt strength",
+      "shot_scale": "Vajra Shockwave Ground Strike (Reused Ep 4 Anchor)",
+      "camera_vector": "Dynamic floor-scrape impact as Gada fractures stone with lightning-gold fissures",
+      "file": "ep4_04_atulit_bal_gada_shockwave.mp4"
+    },
+    {
+      "id": "05a",
+      "parent_beat": "05",
+      "duration": 3.60,
+      "narration_script": "इन शब्दों के माध्यम से तुलसीदास जी हनुमान जी के अद्भुत साहस, शक्ति...",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "तुलसीदास जी उनके अद्भुत साहस, शक्ति...",
+      "subtitle_english": "Bowing to his extraordinary courage, strength...",
+      "shot_scale": "Protective Golden Aura Dome (Reused Ep 2 Anchor)",
+      "camera_vector": "Monumental cliff-top hero radiating vast protective golden dome",
+      "file": "ep2_07c_hanuman_golden_protective_aura.mp4"
+    },
+    {
+      "id": "05b",
+      "parent_beat": "05",
+      "duration": 3.60,
+      "narration_script": "...और पराक्रम को नमन करते हैं।",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "...और दिव्य पराक्रम को नमन करते हैं",
+      "subtitle_english": "...and supreme valor with deep reverence",
+      "shot_scale": "Hero Face Reverent Close-Up (Reused Ep 2 Anchor)",
+      "camera_vector": "Slow push-in on Hanuman's powerful yet deeply peaceful gaze",
+      "file": "ep2_08a_hanuman_close_face_serene_grace.mp4"
+    },
+    {
+      "id": "06a",
+      "parent_beat": "06",
+      "duration": 2.80,
+      "narration_script": "'कुमति निवार सुमति के संगी'...",
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "कुमति निवार सुमति के संगी",
+      "subtitle_english": "Dispeller of dark ignorance, constant companion of wisdom",
+      "shot_scale": "Churning Dark Clouds of Kumati (Reused Ep 2 Anchor)",
+      "camera_vector": "Tilt skyward across dark storm clouds as golden dawn ray pierces darkness",
+      "file": "ep2_06a_dark_storm_clouds_churning_kalesa.mp4"
+    },
+    {
+      "id": "06b",
+      "parent_beat": "06",
+      "duration": 2.80,
+      "narration_script": "'कुमति' यानी बुरी या गलत बुद्धि...",
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "कुमति: अज्ञान, भ्रम और गलत मार्ग पर ले जाने वाली बुद्धि",
+      "subtitle_english": "Kumati: clouded, deluded thinking that obscures truth",
+      "shot_scale": "Clouded Dusty Mirror Metaphor (Reused Ep 1 Anchor)",
+      "camera_vector": "Macro dolly across dust-clouded antique mirror clearing into light",
+      "file": "03a_clouded_dusty_bronze_mirror.mp4"
+    },
+    {
+      "id": "07a",
+      "parent_beat": "07",
+      "duration": 3.20,
+      "narration_script": "'सुमति' यानी अच्छी और सही बुद्धि।",
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "सुमति: निर्मल, विवेकपूर्ण और सन्मार्ग पर ले जाने वाली सद्बुद्धि",
+      "subtitle_english": "Sumati: pure discernment and awakened intellect",
+      "shot_scale": "Sacred Fire Dissolving Dark Smoke (Reused Ep 2 Anchor)",
+      "camera_vector": "High-frame-rate push-in on sacred flame vaporizing dark smoke",
+      "file": "ep2_06b_havan_flame_vaporizing_dark_smoke.mp4"
+    },
+    {
+      "id": "07b",
+      "parent_beat": "07",
+      "duration": 3.40,
+      "narration_script": "तुलसीदास जी हनुमान जी से प्रार्थना करते हैं— हमारी कुमति को दूर करें...",
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "हे हनुमान जी, हमारी कुमति को दूर करें...",
+      "subtitle_english": "O Lord Hanuman, remove our ignorance and dark thoughts...",
+      "shot_scale": "Devotee Illuminated in Sanctum (Reused Ep 1 Anchor)",
+      "camera_vector": "Golden light streaming from Hanuman's chest onto praying devotee",
+      "file": "05c_golden_blessing_light_devotee.mp4"
+    },
+    {
+      "id": "07c",
+      "parent_beat": "07",
+      "duration": 3.60,
+      "narration_script": "...और हमें सुमति का मार्ग दिखाएँ!",
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "...और हमें सुमति व सन्मार्ग का प्रकाश दिखाएँ!",
+      "subtitle_english": "...and illuminate our path with true wisdom!",
+      "shot_scale": "Golden Sunrise over Sacred Spires (Reused Ep 1 Anchor)",
+      "camera_vector": "Serene aerial pan across golden morning spires and river",
+      "file": "04c_ayodhya_temple_spires_sunrise.mp4"
+    },
+    {
+      "id": "08",
+      "parent_beat": "08",
+      "duration": 6.20,
+      "narration_script": "इस प्रकार, यह चौपाई हनुमान जी के पराक्रम और सद्बुद्धि प्रदान करने वाले स्वरूप की स्तुति है।",
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "पराक्रम और सद्बुद्धि प्रदान करने वाले हनुमान जी के दिव्य स्वरूप की स्तुति",
+      "subtitle_english": "Supreme synthesis: heroic valor united with the grace of awakened wisdom",
+      "shot_scale": "Meditating Wisdom Synthesis (Reused Ep 3 Anchor)",
+      "camera_vector": "Hypnotic slow push-in toward Hanuman meditating calmly above golden waters",
+      "file": "ep3_04_hanuman_meditating_above_golden_waters.mp4"
+    },
+    {
+      "id": "09a",
+      "parent_beat": "09",
+      "duration": 2.60,
+      "narration_script": "अगर यह भाव आपके दिल तक पहुँचा...",
+      "lyric_devanagari": "अगला भाग: चौपाई ४ - कंचन बरन बिराज सुबेसा...",
+      "subtitle_hindi": "अगर यह भाव आपके दिल तक पहुँचा, तो इसे अपनों के साथ शेयर करें,",
+      "subtitle_english": "If this sacred meaning touched your heart, share with loved ones,",
+      "shot_scale": "Act 4: Resonant Temple Bell Tolling (Outro Anchor)",
+      "camera_vector": "Dutch angle tracking swing with ringing bronze bell",
+      "file": "outro_temple_bell_ghanta.mp4"
+    },
+    {
+      "id": "09b",
+      "parent_beat": "09",
+      "duration": 2.50,
+      "narration_script": "...इसे अपनों के साथ शेयर करें और चैनल को सब्सक्राइब करें।",
+      "lyric_devanagari": "अगला भाग: चौपाई ४ - कंचन बरन बिराज सुबेसा...",
+      "subtitle_hindi": "...और चैनल को सब्सक्राइब करें।",
+      "subtitle_english": "...and subscribe for upcoming Chaupais.",
+      "shot_scale": "Act 4: Twilight Courtyard Sea of Lamps (Outro Anchor)",
+      "camera_vector": "Slow sweeping crane rise over flickering courtyard clay lamps",
+      "file": "outro_temple_diyas_courtyard.mp4"
+    },
+    {
+      "id": "10",
+      "parent_beat": "10",
+      "duration": 2.37,
+      "narration_script": "जय श्री राम!",
+      "lyric_devanagari": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_english": "Jai Shree Ram! Victory to Lord Hanuman!",
+      "shot_scale": "Act 4: Saffron Flag Fluttering into Evening Constellations",
+      "camera_vector": "Dramatic upward tilt past waving saffron flag toward emerging stars",
+      "file": "outro_saffron_flag_stars.mp4"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.00,
+      "end": 2.20,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "महाबीर बिक्रम बजरंगी - अद्भुत पराक्रम और वज्र-तुल्य बलशाली",
+      "subtitle_english": "Mahavir Bikram Bajrangi: heroic, mighty, and thunderbolt-bodied"
+    },
+    {
+      "start": 2.20,
+      "end": 4.90,
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "कुमति निवार सुमति के संगी - कुबुद्धि हरने वाले और सद्बुद्धि के संगी",
+      "subtitle_english": "Kumati Nivar Sumati Ke Sangi: dispeller of delusion, companion of wisdom"
+    },
+    {
+      "start": 4.90,
+      "end": 7.60,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "एपिसोड 5 में आपका स्वागत है!",
+      "subtitle_english": "Welcome to Episode 5 of Hanuman Chalisa Decoded!"
+    },
+    {
+      "start": 7.60,
+      "end": 16.50,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "पिछले एपिसोड में हमने उनके अतुलनीय बल, राम-भक्ति और दिव्य स्वरूप को समझा",
+      "subtitle_english": "Previously, we understood his matchless strength and surrender to Sri Ram"
+    },
+    {
+      "start": 16.50,
+      "end": 19.30,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "अब तीसरी चौपाई के गूढ़ आध्यात्मिक अर्थ को समझते हैं...",
+      "subtitle_english": "Now let us decode the sacred meaning of Chaupai 3..."
+    },
+    {
+      "start": 19.30,
+      "end": 24.20,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "'महाबीर' यानी महान वीर, जो हर असंभव कार्य को संभव करते हैं...",
+      "subtitle_english": "'Mahavir' signifies the supreme warrior who conquers every impossibility..."
+    },
+    {
+      "start": 24.20,
+      "end": 27.10,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "...'बिक्रम' यानी अद्भुत पराक्रम और अदम्य शौर्य,",
+      "subtitle_english": "...'Bikram' denotes extraordinary prowess and fearless courage,"
+    },
+    {
+      "start": 27.10,
+      "end": 31.10,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "...और 'बजरंगी' यानी वज्र के समान अजेय और बलशाली शरीर वाले!",
+      "subtitle_english": "...and 'Bajrangi' means radiant with the invincible strength of a thunderbolt!"
+    },
+    {
+      "start": 31.10,
+      "end": 38.40,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी।",
+      "subtitle_hindi": "तुलसीदास जी उनके अद्भुत साहस, शक्ति और दिव्य पराक्रम को नमन करते हैं",
+      "subtitle_english": "Tulsidas ji bows to his extraordinary courage, strength, and heroic glory"
+    },
+    {
+      "start": 38.40,
+      "end": 41.10,
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "दूसरी पंक्ति है- 'कुमति निवार सुमति के संगी'",
+      "subtitle_english": "The second line proclaims: 'Kumati Nivar Sumati Ke Sangi'"
+    },
+    {
+      "start": 41.10,
+      "end": 44.00,
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "यहाँ 'कुमति' का अर्थ है बुरी, भ्रमित या गलत मार्ग दिखाने वाली बुद्धि...",
+      "subtitle_english": "Here 'Kumati' refers to clouded, misguided thinking steeped in ignorance..."
+    },
+    {
+      "start": 44.00,
+      "end": 47.20,
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "...और 'सुमति' यानी अच्छी, निर्मल और सही मार्ग दिखाने वाली सद्बुद्धि!",
+      "subtitle_english": "...while 'Sumati' means pure, discerning intellect aligned with truth!"
+    },
+    {
+      "start": 47.20,
+      "end": 54.20,
+      "lyric_devanagari": "कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "तुलसीदास जी प्रार्थना करते हैं- हमारी कुमति दूर करें और सुमति का मार्ग दिखाएँ",
+      "subtitle_english": "Praying to Hanuman: dispel our delusion and guide us toward clarity"
+    },
+    {
+      "start": 54.20,
+      "end": 60.40,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "यह चौपाई उनके पराक्रम और सद्बुद्धि प्रदान करने वाले स्वरूप की पावन स्तुति है",
+      "subtitle_english": "Praising both his invincible valor and his grace of awakened wisdom"
+    },
+    {
+      "start": 60.40,
+      "end": 66.50,
+      "lyric_devanagari": "महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥",
+      "subtitle_hindi": "अगर यह भाव आपके दिल तक पहुँचा, तो अपनों से शेयर करें और सब्सक्राइब करें",
+      "subtitle_english": "If this sacred meaning touched your heart, share with loved ones and subscribe"
+    },
+    {
+      "start": 66.50,
+      "end": 67.87,
+      "lyric_devanagari": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_hindi": "जय श्री राम! जय वीर हनुमान!",
+      "subtitle_english": "Jai Shree Ram! Victory to Lord Hanuman!"
+    }
+  ]
+}

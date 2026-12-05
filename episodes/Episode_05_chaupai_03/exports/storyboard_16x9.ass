@@ -1,0 +1,66 @@
+[Script Info]
+Title: Hanuman Chalisa Subtitles (16:9 Landscape)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,32,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,30,30,30,1
+Style: DohaTop,Arial,44,&H0000D7FF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.5,2,8,40,40,35,1
+Style: HindiBottom,Arial,38,&H0000FFFF,&H000000FF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,3.0,2.0,2,40,40,45,1
+Style: EnglishTrans,Arial,26,&H00E0E0E0,&H000000FF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,2.5,1.5,2,40,40,15,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.20,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:00.00,0:00:02.20,HindiBottom,,0,0,0,,महाबीर बिक्रम बजरंगी - अद्भुत पराक्रम और वज्र-तुल्य बलशाली
+Dialogue: 0,0:00:00.00,0:00:02.20,EnglishTrans,,0,0,0,,Mahavir Bikram Bajrangi: heroic, mighty, and thunderbolt-bodied
+Dialogue: 0,0:00:02.20,0:00:04.90,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:02.20,0:00:04.90,HindiBottom,,0,0,0,,कुमति निवार सुमति के संगी - कुबुद्धि हरने वाले और सद्बुद्धि के संगी
+Dialogue: 0,0:00:02.20,0:00:04.90,EnglishTrans,,0,0,0,,Kumati Nivar Sumati Ke Sangi: dispeller of delusion, companion of wisdom
+Dialogue: 0,0:00:04.90,0:00:07.60,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:04.90,0:00:07.60,HindiBottom,,0,0,0,,एपिसोड 5 में आपका स्वागत है!
+Dialogue: 0,0:00:04.90,0:00:07.60,EnglishTrans,,0,0,0,,Welcome to Episode 5 of Hanuman Chalisa Decoded!
+Dialogue: 0,0:00:07.60,0:00:16.50,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:07.60,0:00:16.50,HindiBottom,,0,0,0,,पिछले एपिसोड में हमने उनके अतुलनीय बल, राम-भक्ति और दिव्य स्वरूप को समझा
+Dialogue: 0,0:00:07.60,0:00:16.50,EnglishTrans,,0,0,0,,Previously, we understood his matchless strength and surrender to Sri Ram
+Dialogue: 0,0:00:16.50,0:00:19.30,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:16.50,0:00:19.30,HindiBottom,,0,0,0,,अब तीसरी चौपाई के गूढ़ आध्यात्मिक अर्थ को समझते हैं...
+Dialogue: 0,0:00:16.50,0:00:19.30,EnglishTrans,,0,0,0,,Now let us decode the sacred meaning of Chaupai 3...
+Dialogue: 0,0:00:19.30,0:00:24.20,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:19.30,0:00:24.20,HindiBottom,,0,0,0,,'महाबीर' यानी महान वीर, जो हर असंभव कार्य को संभव करते हैं...
+Dialogue: 0,0:00:19.30,0:00:24.20,EnglishTrans,,0,0,0,,'Mahavir' signifies the supreme warrior who conquers every impossibility...
+Dialogue: 0,0:00:24.20,0:00:27.10,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:24.20,0:00:27.10,HindiBottom,,0,0,0,,...'बिक्रम' यानी अद्भुत पराक्रम और अदम्य शौर्य,
+Dialogue: 0,0:00:24.20,0:00:27.10,EnglishTrans,,0,0,0,,...'Bikram' denotes extraordinary prowess and fearless courage,
+Dialogue: 0,0:00:27.10,0:00:31.10,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:27.10,0:00:31.10,HindiBottom,,0,0,0,,...और 'बजरंगी' यानी वज्र के समान अजेय और बलशाली शरीर वाले!
+Dialogue: 0,0:00:27.10,0:00:31.10,EnglishTrans,,0,0,0,,...and 'Bajrangi' means radiant with the invincible strength of a thunderbolt!
+Dialogue: 0,0:00:31.10,0:00:38.40,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी।
+Dialogue: 1,0:00:31.10,0:00:38.40,HindiBottom,,0,0,0,,तुलसीदास जी उनके अद्भुत साहस, शक्ति और दिव्य पराक्रम को नमन करते हैं
+Dialogue: 0,0:00:31.10,0:00:38.40,EnglishTrans,,0,0,0,,Tulsidas ji bows to his extraordinary courage, strength, and heroic glory
+Dialogue: 0,0:00:38.40,0:00:41.10,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:38.40,0:00:41.10,HindiBottom,,0,0,0,,दूसरी पंक्ति है- 'कुमति निवार सुमति के संगी'
+Dialogue: 0,0:00:38.40,0:00:41.10,EnglishTrans,,0,0,0,,The second line proclaims: 'Kumati Nivar Sumati Ke Sangi'
+Dialogue: 0,0:00:41.10,0:00:44.00,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:41.10,0:00:44.00,HindiBottom,,0,0,0,,यहाँ 'कुमति' का अर्थ है बुरी, भ्रमित या गलत मार्ग दिखाने वाली बुद्धि...
+Dialogue: 0,0:00:41.10,0:00:44.00,EnglishTrans,,0,0,0,,Here 'Kumati' refers to clouded, misguided thinking steeped in ignorance...
+Dialogue: 0,0:00:44.00,0:00:47.20,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:44.00,0:00:47.20,HindiBottom,,0,0,0,,...और 'सुमति' यानी अच्छी, निर्मल और सही मार्ग दिखाने वाली सद्बुद्धि!
+Dialogue: 0,0:00:44.00,0:00:47.20,EnglishTrans,,0,0,0,,...while 'Sumati' means pure, discerning intellect aligned with truth!
+Dialogue: 0,0:00:47.20,0:00:54.20,DohaTop,,0,0,0,,कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:47.20,0:00:54.20,HindiBottom,,0,0,0,,तुलसीदास जी प्रार्थना करते हैं- हमारी कुमति दूर करें और सुमति का मार्ग दिखाएँ
+Dialogue: 0,0:00:47.20,0:00:54.20,EnglishTrans,,0,0,0,,Praying to Hanuman: dispel our delusion and guide us toward clarity
+Dialogue: 0,0:00:54.20,0:01:00.40,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:00:54.20,0:01:00.40,HindiBottom,,0,0,0,,यह चौपाई उनके पराक्रम और सद्बुद्धि प्रदान करने वाले स्वरूप की पावन स्तुति है
+Dialogue: 0,0:00:54.20,0:01:00.40,EnglishTrans,,0,0,0,,Praising both his invincible valor and his grace of awakened wisdom
+Dialogue: 0,0:01:00.40,0:01:06.50,DohaTop,,0,0,0,,महाबीर बिक्रम बजरंगी। कुमति निवार सुमति के संगी॥
+Dialogue: 1,0:01:00.40,0:01:06.50,HindiBottom,,0,0,0,,अगर यह भाव आपके दिल तक पहुँचा, तो अपनों से शेयर करें और सब्सक्राइब करें
+Dialogue: 0,0:01:00.40,0:01:06.50,EnglishTrans,,0,0,0,,If this sacred meaning touched your heart, share with loved ones and subscribe
+Dialogue: 0,0:01:06.50,0:01:07.87,DohaTop,,0,0,0,,जय श्री राम! जय वीर हनुमान!
+Dialogue: 1,0:01:06.50,0:01:07.87,HindiBottom,,0,0,0,,जय श्री राम! जय वीर हनुमान!
+Dialogue: 0,0:01:06.50,0:01:07.87,EnglishTrans,,0,0,0,,Jai Shree Ram! Victory to Lord Hanuman!
