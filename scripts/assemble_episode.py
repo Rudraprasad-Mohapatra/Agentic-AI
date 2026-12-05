@@ -330,7 +330,8 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
         clip_durations.append(req_dur)
         raw_dur = get_clip_duration(raw_clip)
 
-        if raw_dur > 0 and raw_dur < req_dur:
+        fit_dur = bool(s.get("fit_duration", False))
+        if raw_dur > 0 and (raw_dur < req_dur or fit_dur):
             slow_factor = req_dur / raw_dur
             setpts_filter = f"setpts={slow_factor:.4f}*PTS,"
         else:
