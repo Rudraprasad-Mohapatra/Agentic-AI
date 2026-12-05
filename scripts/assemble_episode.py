@@ -502,8 +502,9 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
     if logo_idx is not None:
         if is_16x9:
             video_chain = (
-                f"[{logo_idx}:v]scale=125:125[logo];"
-                f"[0:v][logo]overlay=x=1730:y=805[v_logo];"
+                f"[0:v]delogo=x=1688:y=848:w=160:h=150[v_clean];"
+                f"[{logo_idx}:v]scale=190:190[logo];"
+                f"[v_clean][logo]overlay=x=1680:y=822[v_logo];"
                 f"[v_logo]{video_filter}[v_out]"
             )
         else:
