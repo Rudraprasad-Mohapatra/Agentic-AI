@@ -58,10 +58,12 @@
    - Large, bold Devanagari typography with a dark, heavy drop shadow and soft outer glow to ensure 100% contrast against firelight or dark stone.
    - Clean regular dash `-` (never wide em-dash `—` or en-dash `–`).
    - `Spacing: 0` in ASS subtitle files to prevent broken Devanagari ligatures (no dotted circles `◌`).
-2. **Reels & Shorts Safe Zones:**
-   - **Top Doha Area:** $Y \in [280, 420]$ (keeps clear of top search and header bars).
-   - **Bottom Subtitle Area:** $Y \in [1350, 1500]$ in 9:16 vertical (keeps clear of the bottom caption, username pill, sound name, and seek bar at $Y > 1650$).
-   - **Right Margin Safe Zone:** Keep subtitle text centered with margins $\ge 120\text{px}$ from right edge to prevent occlusion by the Like, Comment, Share, and Remix buttons.
+2. **Reels & Shorts Safe Zones (Top-Stacked Standard for All Upcoming Episodes):**
+   - **Why Top-Only in 9:16:** Bottom areas ($Y > 1280$) are heavily occluded by YouTube Shorts / Instagram Reels profile icons, channel names, captions, music pills, and seek bars. All three subtitle layers (`DohaTop` + `HindiBottom` meaning + `EnglishTrans`) MUST stack inside the unobstructed top black canvas ($Y \in [240, 580]$) above the centered video frame ($Y \in [656, 1264]$).
+   - **Verse Header (`DohaTop`):** $Y \approx 245$ (`Alignment=8`, 48pt Bold Gold `#FFD700`, clear of top search headers).
+   - **Hindi Meaning (`HindiBottom`):** $Y \approx 355$ (`Alignment=8`, 42pt Bold Yellow `#FFFF00`, positioned directly beneath the verse).
+   - **English Meaning (`EnglishTrans`):** $Y \approx 485$ (`Alignment=8`, 29pt Silver-White `#E0E0E0`, clean buffer above $Y = 656$ video border).
+   - **16:9 Widescreen Exception:** Keep standard bottom subtitles in `16:9` landscape where no mobile profile/caption UI blocks the bottom edge.
 
 ---
 
@@ -127,7 +129,7 @@ Before approving any episode for final export, verify:
 - [ ] **6. Physical Grit:** Can you see dust, smoke, stone grain, flame embers, or water ripples in every shot?
 - [ ] **7. Audio Ducking:** Is the background tune ducked to 10–15% when the AI voice speaks?
 - [ ] **8. Narrator Pacing:** Are there 0.3s breathing pauses between spoken sentences?
-- [ ] **9. Mobile Safe Zones:** Are top subtitles at $Y \in [280, 420]$ and bottom subtitles at $Y \in [1350, 1500]$, clear of Reels/Shorts side buttons?
+- [ ] **9. Mobile Safe Zones:** In `9:16`, are `DohaTop`, Hindi meaning, and English translation all stacked cleanly in the Top Safe Zone ($Y \in [240, 580]$ above the video), leaving the bottom UI overlay zone ($Y > 1280$) 100% clear?
 - [ ] **10. Gut Check:** Would a stranger scrolling Instagram Reels stop instantly at second 1 and watch to the end? If no, **re-cut it.**
 - [ ] **11. Short-Film Continuity Check:** Do consecutive shots share a visual link (Eye-Line Match, Action-to-Reaction, or Elemental Bridge) inside the same consistent setting, with zero random B-roll cutaways?
 
