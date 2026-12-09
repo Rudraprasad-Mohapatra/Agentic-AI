@@ -2,4 +2,5 @@ __pycache__/
 *.pyc
 output/.tmp*
 output/test_start_check/
+nasha_mukt_yuva_film/exports/.tmp*
 .vscode/

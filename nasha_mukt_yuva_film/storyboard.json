@@ -1,0 +1,113 @@
+{
+  "project_title": "EK GALAT AADAT - NASHA MUKT YUVA",
+  "campaign": "Nasha Mukt Yuva for Viksit Bharat - Reel Competition (MY Bharat)",
+  "isolation_scope": "standalone_competition_film",
+  "format": {
+    "aspect_ratio": "9:16",
+    "resolution": "1080x1920",
+    "framerate": 30,
+    "codec": "H.264",
+    "total_duration_sec": 64.0
+  },
+  "ai_clips_required": 6,
+  "post_edit_cards": 3,
+  "segments": [
+    {
+      "id": "00_opening_collab",
+      "type": "post_edit_graphic",
+      "start_sec": 0.0,
+      "duration": 4.0,
+      "title": "Opening Campaign Collaboration Card",
+      "on_screen_text": "NASHA MUKT YUVA FOR VIKSIT BHARAT | @nashamuktyuva x @mybharatgov | #NashaMuktYuva",
+      "vo_text": "एक गलत आदत... और पूरा परिवार बिखर जाता है।",
+      "file": "00_opening_collab_card.mp4"
+    },
+    {
+      "id": "01_first_excuse",
+      "type": "ai_video_clip",
+      "start_sec": 4.0,
+      "duration": 8.04,
+      "raw_resolution": "720x1280",
+      "raw_fps": 24,
+      "title": "The First Excuse & Occasional Lie",
+      "vo_text": "शुरुआत कभी दोस्तों की मस्ती में होती है... तो कभी किसी दर्द को भुलाने में। और झूठ बस एक— मैं तो ऑकेज़नल ड्रिंकर हूँ।",
+      "file": "clip_01_first_excuse.mp4"
+    },
+    {
+      "id": "02_the_spiral",
+      "type": "ai_video_clip",
+      "start_sec": 12.04,
+      "duration": 8.04,
+      "raw_resolution": "720x1280",
+      "raw_fps": 24,
+      "title": "Empty Wallet, Failing Health & Ignoring Warnings",
+      "vo_text": "एक नशे से दूसरा, और दूसरे से तीसरा... पैसा ख़त्म हुआ, सेहत गिरती गई— पर वो हँसकर टाल देता... थोड़ा लेने से कुछ नहीं होता।",
+      "file": "clip_02_the_spiral.mp4"
+    },
+    {
+      "id": "03_parents_pain",
+      "type": "ai_video_clip",
+      "start_sec": 20.08,
+      "duration": 8.04,
+      "raw_resolution": "720x1280",
+      "raw_fps": 24,
+      "title": "Parents Crying Silently at Home",
+      "vo_text": "ये नशा इंसान को अंदर से खोखला कर, घर तोड़ देता है। माँ-बाप छुपकर रोते रहे— क्या ये हमारी ही परवरिश की कमी थी?",
+      "file": "clip_03_parents_pain.mp4"
+    },
+    {
+      "id": "04_social_shame",
+      "type": "ai_video_clip",
+      "start_sec": 28.12,
+      "duration": 8.04,
+      "raw_resolution": "720x1280",
+      "raw_fps": 24,
+      "title": "Street Shame & Sabzi Dukaan Taunts",
+      "vo_text": "नशे में बदतमीज़ी और तमाशों ने सबकी नाक काट दी। सब्ज़ी की दुकान हो या मोहल्ला— घरवालों को नज़रें झुकाकर चलना पड़ा।",
+      "file": "clip_04_social_shame.mp4"
+    },
+    {
+      "id": "05_isolated_family_ruin",
+      "type": "ai_video_clip",
+      "start_sec": 36.16,
+      "duration": 8.04,
+      "raw_resolution": "720x1280",
+      "raw_fps": 24,
+      "editing_note": "Scale 106% on first 2s to crop Kodak film borders.",
+      "title": "Children at School & Total Isolation",
+      "vo_text": "स्कूल में बच्चे ताने सुनते रहे... न भाई-बहन, न पत्नी, न दोस्त— कोई साथ न रहा। जो किसी का न हुआ, वो नशा किसे ख़ुश रखेगा?",
+      "file": "clip_05_isolated_family_ruin.mp4"
+    },
+    {
+      "id": "06_odisha_reality_card",
+      "type": "post_edit_graphic",
+      "start_sec": 44.20,
+      "duration": 6.50,
+      "title": "Odisha Simulia Hooch Tragedy 2-Line Reality Check",
+      "on_screen_text": "DEC 2026 REALITY CHECK: Odisha ke Simulia mein zehreeli sharaab ne 41 zindagiyan chheen lin — aur saikdon ghar ek raat mein ujaad diye.",
+      "vo_text": "देखिए, हाल ही में ओडिशा के सिमुलिया में ज़हरीली शराब ने इकतालीस ज़िंदगियाँ छीन लीं... और सैकड़ों घर एक रात में उजाड़ दिए।",
+      "file": "06_odisha_reality_card.mp4"
+    },
+    {
+      "id": "07_better_future",
+      "type": "ai_video_clip",
+      "start_sec": 50.70,
+      "duration": 6.04,
+      "raw_resolution": "720x1280",
+      "raw_fps": 24,
+      "title": "Choosing a Better Future & Family Dignity",
+      "vo_text": "अभी भी वक़्त है। अपने परिवार की मुस्कान के लिए... एक बेहतर भविष्य चुनिए।",
+      "file": "clip_06_better_future.mp4"
+    },
+    {
+      "id": "08_closing_end_card",
+      "type": "post_edit_graphic",
+      "start_sec": 56.74,
+      "duration": 7.26,
+      "title": "Final End Card & 14446 Helpline",
+      "on_screen_text": "NASHA MUKT YUVA - VIKSIT BHARAT | National De-Addiction Helpline: 14446 | #NashaMuktYuva",
+      "vo_text": "मदद माँगना हिम्मत है। एक चार चार चार छह पर कॉल करें। नशा नहीं... ज़िंदगी चुनें।",
+      "file": "08_closing_end_card.mp4"
+    }
+  ]
+}
