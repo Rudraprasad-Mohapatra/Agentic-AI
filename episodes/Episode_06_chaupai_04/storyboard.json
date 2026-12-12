@@ -18,15 +18,13 @@
       "id": "01",
       "parent_beat": "01",
       "duration": 4.60,
-      "enhance_gold": true,
-      "zoom_enhance": true,
       "narration_script": "कंचन बरन बिराज सुबेसा। कानन कुंडल कुंचित केसा॥",
       "lyric_devanagari": "",
       "subtitle_hindi": "",
       "subtitle_english": "",
-      "shot_scale": "Act 1: Golden Kanchan Complexion Opener (9:16 Full-Screen)",
-      "camera_vector": "Gentle push-in with golden-hour glow above liquid gold ripples",
-      "file": "ep3_04_hanuman_meditating_above_golden_waters.mp4"
+      "shot_scale": "Act 1: Animated Devanagari Chaupai Typography Opener (9:16 Full-Screen)",
+      "camera_vector": "Audio-synced word-by-word golden illumination over drifting sacred embers",
+      "file": "ep6_01_chaupai_text_hook.mp4"
     },
     {
       "id": "02",
