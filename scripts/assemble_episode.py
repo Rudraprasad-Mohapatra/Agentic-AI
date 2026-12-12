@@ -304,8 +304,8 @@ def find_or_create_clip(shot: dict, idx: int) -> Path:
         subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return placeholder_clip
 
-def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16") -> Path:
-    """Normalizes multi-cut clips to either 16:9 widescreen or 9:16 vertical and crossfades them."""
+def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16", fullscreen_9x16: bool = False) -> Path:
+    """Normalizes multi-cut clips to either 16:9 widescreen or 9:16 vertical (letterbox or full-screen) and crossfades them."""
     TMP_DIR.mkdir(parents=True, exist_ok=True)
     shots = storyboard_data.get("shots", [])
     N = len(shots)
@@ -328,7 +328,8 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
             req_dur += XFADE_DUR
 
         clip_durations.append(req_dur)
-        raw_dur = get_clip_duration(raw_clip)
+        start_offset = float(s.get("start_offset", 0.0))
+        raw_dur = max(0.2, get_clip_duration(raw_clip) - start_offset)
 
         fit_dur = bool(s.get("fit_duration", False))
         if raw_dur > 0 and (raw_dur < req_dur or fit_dur):
@@ -337,12 +338,34 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
         else:
             setpts_filter = ""
 
+        enhance_gold = bool(s.get("enhance_gold", False))
+        gold_filter = ",eq=contrast=1.05:saturation=1.16,colorbalance=rs=0.05:gs=0.02:bs=-0.04,unsharp=5:5:0.6" if enhance_gold else ""
+
         if is_16x9:
             vf_chain = (
                 f"{setpts_filter}"
                 "tpad=stop_mode=clone:stop=-1,"
                 "scale=1920:1080:force_original_aspect_ratio=increase,"
-                "crop=1920:1080,"
+                f"crop=1920:1080{gold_filter},"
+                "fps=30,setsar=1"
+            )
+        elif fullscreen_9x16:
+            crop_x_off = int(s.get("crop_x_offset", 0))
+            zoom_enh = bool(s.get("zoom_enhance", False))
+            if zoom_enh:
+                zoom_filter = (
+                    f"scale='trunc(iw*(1+0.07*t/{req_dur:.3f})/2)*2':"
+                    f"'trunc(ih*(1+0.07*t/{req_dur:.3f})/2)*2':eval=frame,"
+                )
+            else:
+                zoom_filter = ""
+            vf_chain = (
+                f"{setpts_filter}"
+                "tpad=stop_mode=clone:stop=-1,"
+                "scale=1080:1920:force_original_aspect_ratio=increase,"
+                f"{zoom_filter}"
+                f"crop=1080:1920:'max(0,min(iw-1080,(iw-1080)/2+{crop_x_off}))':'max(0,min(ih-1920,(ih-1920)/2))'"
+                f"{gold_filter},"
                 "fps=30,setsar=1"
             )
         else:
@@ -351,12 +374,14 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
                 "tpad=stop_mode=clone:stop=-1,"
                 "scale=1080:608:force_original_aspect_ratio=increase,"
                 "crop=1080:608,"
-                "pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,"
+                f"pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black{gold_filter},"
                 "fps=30,setsar=1"
             )
 
-        cmd = [
-            "ffmpeg", "-y",
+        cmd = ["ffmpeg", "-y"]
+        if start_offset > 0:
+            cmd.extend(["-ss", f"{start_offset:.3f}"])
+        cmd.extend([
             "-i", str(raw_clip),
             "-vf", vf_chain,
             "-t", f"{req_dur:.3f}",
@@ -366,7 +391,7 @@ def normalize_and_concat_clips(storyboard_data: dict, aspect_ratio: str = "9:16"
             "-pix_fmt", "yuv420p",
             "-an",
             str(norm_clip)
-        ]
+        ])
         run_cmd(cmd, f"Normalizing Shot {shot_id} [{aspect_tag}] ({req_dur:.2f}s)")
         normalized_files.append(norm_clip)
 
@@ -446,8 +471,8 @@ def resolve_voiceover_track(sb_stem: str, storyboard_data: dict = None) -> Path:
     # Default fallback
     return LEGACY_AUDIO_DIR / "voiceover.mp3"
 
-def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = True, storyboard_data: dict = None) -> Path:
-    """Burns ASS subtitles, channel watermark badge, and mixes authentic Tanpura-Flute BGM."""
+def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect_ratio: str = "9:16", ass_path: Path = None, sb_name: str = "", use_bgm: bool = True, storyboard_data: dict = None, burn_subs: bool = True, fullscreen_9x16: bool = False) -> Path:
+    """Optionally burns ASS subtitles, channel watermark badge, and mixes authentic Tanpura-Flute BGM."""
     sb_stem = Path(sb_name).stem if sb_name else "episode"
     is_16x9 = (aspect_ratio == "16:9")
     aspect_tag = "16x9" if is_16x9 else "9x16"
@@ -472,8 +497,13 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
     if logo_exists:
         print(f"[✓] Found channel watermark badge: {logo_file.name}")
 
-    ass_path_escaped = ass_path.resolve().as_posix().replace(":", r"\:")
-    video_filter = f"ass='{ass_path_escaped}'"
+    if burn_subs and ass_path is not None and ass_path.exists():
+        ass_path_escaped = ass_path.resolve().as_posix().replace(":", r"\:")
+        video_filter = f"ass='{ass_path_escaped}'"
+        print(f"[✓] Subtitles enabled: {ass_path.name}")
+    else:
+        video_filter = ""
+        print(f"[✓] Clean Visual Mode (No Subtitles)")
 
     cmd = ["ffmpeg", "-y", "-i", str(video_path)]
     input_count = 1
@@ -498,23 +528,51 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
 
     filter_complex_parts = []
 
-    # Watermark bug overlay
+    # Watermark bug overlay + optional subtitles
     if logo_idx is not None:
         if is_16x9:
-            video_chain = (
-                f"[0:v]delogo=x=1688:y=848:w=160:h=150[v_clean];"
-                f"[{logo_idx}:v]scale=190:190[logo];"
-                f"[v_clean][logo]overlay=x=1680:y=822[v_logo];"
-                f"[v_logo]{video_filter}[v_out]"
-            )
+            sub_tail = f";[v_logo]{video_filter}[v_out]" if video_filter else ""
+            out_lbl = "v_logo" if not video_filter else "v_out"
+            if video_filter:
+                video_chain = (
+                    f"[0:v]delogo=x=1688:y=848:w=160:h=150[v_clean];"
+                    f"[{logo_idx}:v]scale=190:190[logo];"
+                    f"[v_clean][logo]overlay=x=1680:y=822[v_logo]"
+                    f"{sub_tail}"
+                )
+            else:
+                video_chain = (
+                    f"[0:v]delogo=x=1688:y=848:w=160:h=150[v_clean];"
+                    f"[{logo_idx}:v]scale=190:190[logo];"
+                    f"[v_clean][logo]overlay=x=1680:y=822[v_out]"
+                )
+        elif fullscreen_9x16:
+            # Top-right clean safe placement for edge-to-edge 9:16 Reels/Shorts
+            if video_filter:
+                video_chain = (
+                    f"[{logo_idx}:v]scale=92:92[logo];"
+                    f"[0:v][logo]overlay=x=950:y=160[v_logo];"
+                    f"[v_logo]{video_filter}[v_out]"
+                )
+            else:
+                video_chain = (
+                    f"[{logo_idx}:v]scale=92:92[logo];"
+                    f"[0:v][logo]overlay=x=950:y=160[v_out]"
+                )
         else:
-            video_chain = (
-                f"[{logo_idx}:v]scale=105:105[logo];"
-                f"[0:v][logo]overlay=x=955:y=1120[v_logo];"
-                f"[v_logo]{video_filter}[v_out]"
-            )
+            if video_filter:
+                video_chain = (
+                    f"[{logo_idx}:v]scale=105:105[logo];"
+                    f"[0:v][logo]overlay=x=955:y=1120[v_logo];"
+                    f"[v_logo]{video_filter}[v_out]"
+                )
+            else:
+                video_chain = (
+                    f"[{logo_idx}:v]scale=105:105[logo];"
+                    f"[0:v][logo]overlay=x=955:y=1120[v_out]"
+                )
     else:
-        video_chain = f"[0:v]{video_filter}[v_out]"
+        video_chain = f"[0:v]{video_filter}[v_out]" if video_filter else "[0:v]null[v_out]"
     filter_complex_parts.append(video_chain)
 
     # Audio chain (Tanpura-Flute BGM subtle mix)
@@ -557,13 +615,13 @@ def burn_subtitles_and_mix_audio(video_path: Path, total_duration: float, aspect
 
     return final_output_file
 
-def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_name: str = "", use_bgm: bool = True) -> Path:
+def assemble_aspect(storyboard_data: dict, total_dur: float, aspect: str, sb_name: str = "", use_bgm: bool = True, burn_subs: bool = True, fullscreen_9x16: bool = False) -> Path:
     print(f"\n" + "=" * 65)
     print(f" >>> ASSEMBLING CINEMATIC FORMAT: {aspect} ({sb_name}) <<<")
     print("=" * 65)
-    ass_path = generate_subtitles(storyboard_data, aspect_ratio=aspect, sb_name=sb_name)
-    norm_video = normalize_and_concat_clips(storyboard_data, aspect_ratio=aspect)
-    out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name, use_bgm=use_bgm, storyboard_data=storyboard_data)
+    ass_path = generate_subtitles(storyboard_data, aspect_ratio=aspect, sb_name=sb_name) if burn_subs else None
+    norm_video = normalize_and_concat_clips(storyboard_data, aspect_ratio=aspect, fullscreen_9x16=fullscreen_9x16)
+    out_video = burn_subtitles_and_mix_audio(norm_video, total_dur, aspect_ratio=aspect, ass_path=ass_path, sb_name=sb_name, use_bgm=use_bgm, storyboard_data=storyboard_data, burn_subs=burn_subs, fullscreen_9x16=fullscreen_9x16)
     return out_video
 
 def resolve_target_storyboard(target: str) -> tuple[Path, Path]:
@@ -622,6 +680,8 @@ def main():
     parser.add_argument("--aspect", choices=["9:16", "16:9", "both"], default="16:9", help="Export aspect ratio (default: 16:9)")
     parser.add_argument("--with-bgm", dest="with_bgm", action="store_true", default=True, help="Include background music (default: True)")
     parser.add_argument("--no-bgm", dest="with_bgm", action="store_false", help="Disable background music (pure voiceover only)")
+    parser.add_argument("--fullscreen", dest="fullscreen", action="store_true", default=None, help="Full-screen edge-to-edge 9:16 vertical crop (no black bars)")
+    parser.add_argument("--no-subs", dest="no_subs", action="store_true", default=None, help="Do not burn subtitles onto the video")
     args = parser.parse_args()
 
     sb_path, ep_dir = resolve_target_storyboard(args.target)
@@ -656,6 +716,9 @@ def main():
     ACTIVE_AUDIO_DIRS.append(LEGACY_AUDIO_DIR)
 
     storyboard_data = json.loads(sb_path.read_text(encoding="utf-8"))
+    ep_meta = storyboard_data.get("episode", {})
+    fullscreen_9x16 = bool(args.fullscreen if args.fullscreen is not None else ep_meta.get("fullscreen_9x16", False))
+    burn_subs = bool((not args.no_subs) if args.no_subs is not None else ep_meta.get("burn_subtitles", True))
     shots = storyboard_data.get("shots", [])
     total_duration = sum(float(s.get("duration", 2.5)) for s in shots)
     sb_name = sb_path.stem
@@ -666,15 +729,16 @@ def main():
     if ep_dir:
         print(f" Episode Folder:    {ep_dir.name}")
     print(f" Total Cuts:        {len(shots)} | Runtime: {total_duration:.2f}s")
-    print(f" Export Format(s):  {args.aspect}")
+    print(f" Export Format(s):  {args.aspect}" + (" (FULL-SCREEN 9:16)" if fullscreen_9x16 else ""))
+    print(f" Subtitles:         {'ENABLED' if burn_subs else 'DISABLED (Pure Clean Visuals)'}")
     print(f" Background Music:  {'ENABLED (Episode 1 Tanpura-Flute)' if args.with_bgm else 'DISABLED (Pure Voiceover)'}")
     print("=" * 65)
 
     if args.aspect == "both":
-        assemble_aspect(storyboard_data, total_duration, "16:9", sb_name=sb_name, use_bgm=args.with_bgm)
-        assemble_aspect(storyboard_data, total_duration, "9:16", sb_name=sb_name, use_bgm=args.with_bgm)
+        assemble_aspect(storyboard_data, total_duration, "16:9", sb_name=sb_name, use_bgm=args.with_bgm, burn_subs=burn_subs, fullscreen_9x16=fullscreen_9x16)
+        assemble_aspect(storyboard_data, total_duration, "9:16", sb_name=sb_name, use_bgm=args.with_bgm, burn_subs=burn_subs, fullscreen_9x16=fullscreen_9x16)
     else:
-        assemble_aspect(storyboard_data, total_duration, args.aspect, sb_name=sb_name, use_bgm=args.with_bgm)
+        assemble_aspect(storyboard_data, total_duration, args.aspect, sb_name=sb_name, use_bgm=args.with_bgm, burn_subs=burn_subs, fullscreen_9x16=fullscreen_9x16)
 
     print("\n" + "=" * 65)
     print(" SUCCESS! Episode Assembled Successfully:")
